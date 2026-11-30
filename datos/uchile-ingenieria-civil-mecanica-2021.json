@@ -22,11 +22,11 @@
     "sctTotal": 354
   },
   "fuente": {
-    "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18&c_plan=5",
-    "url_alterna": "https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica",
+    "url": "https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica",
+    "url_alterna": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18",
     "consultado": "2026-11-30",
     "tipo": "oficial",
-    "nota": "Transcripción de la malla 2021 aportada por el dueño (imagen MallaCivilMecanica2021.jpg). Los códigos FI-xx y ELE-xx son internos del catálogo: agrupan actividades de formación integral y electivos que la malla no individualiza."
+    "nota": "Transcripción de la malla 2021 aportada por el dueño (imagen MallaCivilMecanica2021.jpg). La ficha oficial de la carrera y el catálogo Ucampus se usan como referencia; la imagen no se redistribuye. Los códigos FI-xx y ELE-xx son internos del catálogo: agrupan actividades de formación integral y electivos que la malla no individualiza."
   },
   "licencia": "CC-BY-4.0",
   "nota": "Malla completa de 11 semestres. Los requisitos se transcribieron de la propia malla; los créditos son SCT-Chile.",

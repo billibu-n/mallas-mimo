@@ -130,6 +130,16 @@ La vista **Malla → Catálogo** lista el índice, filtra por universidad y carr
 
 La importación descarga el JSON, lo convierte al esquema `mimo.malla` documentado en [`docs/ESQUEMA.md`](https://github.com/billibu-n/Mimo/blob/t/beta-10/docs/ESQUEMA.md) y reemplaza la malla actual después de confirmar y de guardar un respaldo, igual que la importación desde archivo.
 
+## Fuentes oficiales
+
+| Malla | Fuente |
+|---|---|
+| UChile · Ingeniería Civil Mecánica 2021 | [Ficha de la carrera](https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica) · [catálogo Ucampus](https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18) · imagen `MallaCivilMecanica2021.jpg` aportada por el dueño |
+| UChile · Ingeniería Civil en Computación | [Ucampus FCFM, plan 5](https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=41&c_plan=5) |
+| UChile · Psicología | [Ucampus FACSO, plan 7](https://ucampus.uchile.cl/m/facso_catalogo/mallas?carr_codigo=286) |
+| UdeC · Ingeniería Civil Informática | [Malla de la Facultad de Ingeniería](https://fi.udec.cl/pregrado/ingenieria-civil-informatica/malla/) · [PDF 2025](https://admision.udec.cl/wp-content/uploads/2025/09/Ing-Civil-Informatica.pdf) |
+| USACH · Ingeniería Civil en Informática | [PDF oficial 2026](https://informatica.usach.cl/wp-content/uploads/2026/10/16113_ING-CIVIL-INFORMATICA-PLAN-COMUN_.pdf) |
+
 ## Atribución y derechos
 
 Este catálogo se inspira en el trabajo de **Rodrigo Palacios (“Sbleit”)** en [Mallapp](https://mallapp.cl/), una aplicación chilena para explorar mallas universitarias. Su sitio fue estudiado como referencia de producto y de experiencia de uso.
@@ -137,6 +147,13 @@ Este catálogo se inspira en el trabajo de **Rodrigo Palacios (“Sbleit”)** e
 - Sitio: <https://mallapp.cl/>
 - Contacto del autor: <https://sbleit.net/>
 - GitHub del autor: <https://github.com/SbleitZ>
+
+Cómo citar la referencia de producto:
+
+```text
+Palacios, Rodrigo (“Sbleit”). Mallapp. https://mallapp.cl/ (consultado el 2026-11-30).
+Contacto: https://sbleit.net/
+```
 
 **No se usaron los datos de Mallapp.** Su `robots.txt` deshabilita `/api/`, no se consumió ese endpoint y no se raspeó el sitio. Los datos de este repositorio son una compilación propia desde las fuentes oficiales que aparecen en `fuente.url` de cada malla. La atribución reconoce la referencia de producto, no una transferencia de datos ni de licencia.
 
