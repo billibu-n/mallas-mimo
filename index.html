@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mallas de Chile · catálogo abierto</title>
+<meta name="description" content="Catálogo abierto de mallas universitarias chilenas en JSON, CSV y Excel, para explorar e importar en Mimo.">
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<a class="salto" href="#catalogo">Saltar al catálogo</a>
+<header class="cabecera">
+  <div class="cabecera__texto">
+    <p class="eyebrow">Catálogo abierto · datos CC BY 4.0</p>
+    <h1>Mallas de Chile</h1>
+    <p class="intro">Planes de estudio universitarios en JSON, CSV y Excel. Explora, filtra y descarga una malla para importarla en <a href="https://github.com/billibu-n/Mimo">Mimo</a>.</p>
+    <p class="enlaces">
+      <a class="boton boton--claro" href="https://github.com/billibu-n/mallas-mimo">Ver el repositorio</a>
+      <a class="boton boton--fantasma" href="catalogo/mallas.xlsx">Descargar todo en Excel</a>
+    </p>
+  </div>
+  <dl class="cifras" id="cifras" aria-live="polite">
+    <div><dt>Mallas</dt><dd id="cifra-mallas">—</dd></div>
+    <div><dt>Universidades</dt><dd id="cifra-universidades">—</dd></div>
+    <div><dt>Cursos</dt><dd id="cifra-cursos">—</dd></div>
+  </dl>
+</header>
+
+<main id="catalogo">
+  <section class="filtros" aria-label="Filtros del catálogo">
+    <label class="buscador">
+      <span>Buscar</span>
+      <input id="buscar" type="search" placeholder="Carrera, universidad o plan…" autocomplete="off">
+    </label>
+    <label>
+      <span>Universidad</span>
+      <select id="universidad"><option value="">Todas</option></select>
+    </label>
+    <label>
+      <span>Carrera</span>
+      <select id="carrera"><option value="">Todas</option></select>
+    </label>
+    <label>
+      <span>Orden</span>
+      <select id="orden">
+        <option value="universidad">Universidad y carrera</option>
+        <option value="carrera">Carrera (A–Z)</option>
+        <option value="cursos">Más cursos primero</option>
+        <option value="semestres">Menos semestres primero</option>
+        <option value="anio">Plan más reciente</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="contador" id="contador" role="status" aria-live="polite">Cargando catálogo…</p>
+  <div class="rejilla" id="lista"></div>
+  <div class="vacio" id="vacio" hidden>
+    <h2>No hay mallas que coincidan</h2>
+    <p>Prueba con otra universidad, otra carrera o borra la búsqueda.</p>
+    <button class="boton" type="button" id="limpiar">Limpiar filtros</button>
+  </div>
+  <div class="vacio" id="error" hidden>
+    <h2>No se pudo cargar el catálogo</h2>
+    <p id="error-texto">Revisa tu conexión y vuelve a intentarlo.</p>
+    <button class="boton" type="button" id="reintentar">Reintentar</button>
+  </div>
+</main>
+
+<footer class="pie">
+  <p><strong>Referencia de producto:</strong> <a href="https://mallapp.cl/">Mallapp</a>, de Rodrigo Palacios (“Sbleit”) · <a href="https://sbleit.net/">sbleit.net</a>. No se usaron sus datos ni su API; los planes se compilaron desde fuentes oficiales.</p>
+  <p><strong>Licencias:</strong> código <a href="LICENSE">MIT</a> · datos <a href="LICENSE-DATOS">CC BY 4.0</a>. Los planes pertenecen a sus universidades.</p>
+  <p><a href="catalogo/indice.json">Índice JSON</a> · <a href="catalogo/indice.csv">Índice CSV</a> · <a href="catalogo/mallas.csv">Todos los cursos (CSV)</a></p>
+</footer>
+
+<script src="assets/catalogo.js"></script>
+</body>
+</html>

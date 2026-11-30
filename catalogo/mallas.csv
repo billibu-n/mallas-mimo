@@ -1,0 +1,241 @@
+﻿malla_id;universidad;carrera;codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;Sin requisitos;obligatorio;Biología
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;1;3;;Sin requisitos;obligatorio;Computación
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;Sin requisitos;obligatorio;Innovación
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI1000;Introducción a la Física Clásica;1;6;;Sin requisitos;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA1001;Introducción al Cálculo;1;6;;Sin requisitos;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA1101;Introducción al Álgebra;1;6;;Sin requisitos;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CC1002;Introducción a la Programación;2;6;;Sin requisitos;obligatorio;Computación
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;CD1100;obligatorio;Innovación
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-01;Formación Integral DR/EH/FG/EL/FT;2;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI1100;Introducción a la Física Moderna;2;6;;FI1000, MA1101, MA1001;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA1002;Cálculo Diferencial e Integral;2;6;;MA1001;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA1102;Álgebra Lineal;2;6;;MA1101;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-02;Formación Integral DR/EH/FG/EL/FT;3;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2001;Mecánica;3;6;;FI1100, MA1102, MA1002;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2003;Métodos Experimentales;3;6;;FI1100, MA1002;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IQ2211;Química;3;6;;Sin requisitos;obligatorio;Química
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA2001;Cálculo en Varias Variables;3;6;;MA1002, MA1102;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;MA1002, MA1102;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CD2201;Módulo Interdisciplinario;4;3;;CD1201;obligatorio;Innovación
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2002;Electromagnetismo;4;6;;MA2001, MA2601, FI2003;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2004;Termodinámica / Termodinámica Química;4;6;;IQ2211, FI2001, MA2001;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IN2201;Economía;4;6;;MA2001;obligatorio;Gestión
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;MA2001, MA2601;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3130;Mecánica Estática;4;3;;FI2001;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-03;Formación Integral EH/FG;5;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA3403;Probabilidades y Estadística;5;6;;MA2001;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA3701;Optimización / Modelamiento y Optimización;5;6;;MA2002;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3110;Ciencia de los Materiales;5;6;;FI2004;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3120;Dibujo Mecánico;5;3;;CD2201;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3140;Mecánica de Fluidos;5;6;;MA2002, FI2003, FI2004;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-04;Formación Integral EH/FG;6;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3210;Materiales para la Ingeniería;6;6;;ME3110;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3220;Taller Mecánico;6;3;;ME3120;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3230;Mecánica de Sólidos;6;6;;ME3130, MA2002;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3240;Termotecnia;6;6;;ME3140;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3250;Cinemática y Dinámica de Mecanismos;6;6;;MA2601, FI2001;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-05;Formación Integral EH/FG;7;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4110;Procesos de Manufactura;7;6;;ME3210;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4130;Vibraciones Mecánicas;7;6;;ME3230;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4140;Transferencia de Calor;7;6;;ME3240;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4150;Automatización y Control;7;6;;ME3250;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4160;Gestión de Activos Físicos;7;6;;MA3701, MA3403;obligatorio;Gestión
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-06;Formación Integral EH/FG;8;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4220;Planos de Ingeniería;8;3;;ME3220, ME4150;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4230;Elementos de Máquinas;8;6;;ME3230;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4240;Máquinas;8;6;;ME4140;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4250;Mecatrónica;8;3;;FI2002, ME4150;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4262;Evaluación de Proyectos en Ingeniería;8;6;;IN2201;obligatorio;Gestión
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IN4273;Gestión de Operaciones;9;6;;MA3701;obligatorio;Gestión
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4901;Práctica Profesional I;9;7;;ME4110 o ME4130 o ME4140 o ME4150 o ME4160;practica;Práctica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5110;Proyecto en Materiales y Manufactura;9;6;;ME4262, ME4110;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5120;Diseño de Sistemas Mecánicos;9;6;;ME4130, ME4220, ME4230;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5140;Ingeniería en Termofluidos;9;6;;ME4240, ME4262;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5150;Robótica;9;6;;ME4150;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-01;Electivo de Especialidad;10;6;;;electivo;Electivo
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-02;Electivo de Especialidad;10;6;;;electivo;Electivo
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5210;Manufactura Avanzada;10;6;;IN4273, ME4110;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5220;Proyecto en Ingeniería Mecánica;10;6;;ME5120, ME5140;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5240;Laboratorio de Energía;10;3;;ME4240;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME6908;Introducción al Trabajo de Título;10;3;;270 créditos aprobados (CR 270);tesis;Titulación
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;EI2090;Examen de Suficiencia en Inglés II;11;0;;Sin requisitos;obligatorio;Inglés
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-03;Electivo de Especialidad;11;6;;;electivo;Electivo
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-07;Formación Integral de Especialidad;11;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5902;Práctica Profesional II;11;14;;ME4901;practica;Práctica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME6909;Trabajo de Título;11;21;;ME6908;tesis;Titulación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;;obligatorio;Biología
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;;obligatorio;Innovación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;EI1090;Examen de Suficiencia en Inglés I;1;0;;;obligatorio;Inglés
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI1000;Introducción a la Física Clásica;1;6;;;obligatorio;Física
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA1001;Introducción al Cálculo;1;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA1101;Introducción al Álgebra;1;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC1002;Introducción a la Programación;2;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;;obligatorio;Innovación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;EI2090;Examen de Suficiencia en Inglés II;2;0;;;obligatorio;Inglés
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI1100;Introducción a la Física Moderna;2;6;;;obligatorio;Física
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA1002;Cálculo Diferencial e Integral;2;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA1102;Álgebra Lineal;2;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3001;Algoritmos y Estructuras de Datos;3;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3101;Matemáticas Discretas para la Computación;3;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI2001;Mecánica;3;6;;;obligatorio;Física
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI2003;Métodos Experimentales;3;6;;;obligatorio;Física
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;IQ2211;Química;3;6;;;obligatorio;Química
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA2001;Cálculo en Varias Variables;3;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3002;Metodologías de Diseño y Programación;4;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3102;Teoría de la Computación;4;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3201;Bases de Datos;4;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3301;Programación de Software de Sistemas;4;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3501;Modelación y Computación Gráfica para Ingenieros;4;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC5205;Minería de Datos;4;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CD2201;Módulo Interdisciplinario;4;3;;;obligatorio;Innovación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI2002;Electromagnetismo;4;6;;;obligatorio;Física
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;IN2201;Economía;4;6;;;obligatorio;Gestión
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA3403;Probabilidades y Estadística;4;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4101;Lenguajes de Programación;5;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4102;Diseño y Análisis de Algoritmos;5;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4302;Sistemas Operativos;5;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4401;Ingeniería de Software;5;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4901;Práctica Profesional I;5;7;;;practica;Práctica
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4303;Redes;6;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4402;Formulación, Evaluación y Gestión de Proyectos;6;6;;;obligatorio;Gestión
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC5901;Práctica Profesional II;6;7;;;practica;Práctica
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC5402;Proyecto de Software;7;12;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC6907;Introducción al Trabajo de Título;7;6;;;tesis;Titulación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC6910;Trabajo de Memoria de Título;8;21;;;tesis;Titulación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC6919;Trabajo de Título;8;24;;;tesis;Titulación
+uchile-psicologia;Universidad de Chile;Psicología;PSI001;Filosofía;1;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI002;Psicología;1;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI003;Métodos de la Investigación Social;1;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI004;Historia Social de Chile;1;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI005;Psicobiología;1;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI006;Epistemología de las Ciencias Sociales;2;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI007;Psicología de la Personalidad;2;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI008;Procesos Psicológicos Básicos;2;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI009;Estadística 1;2;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI010;Procesos Básicos de Aprendizaje;2;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI011;Teorías y Sistemas Psicológicos;3;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI012;Psicopatología;3;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI013;Psicología del Desarrollo 1;3;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI014;Estadística 2;3;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI015;Psicología Social 1;3;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI016;Neurofisiología;3;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI017;Introducción a la Evaluación Psicológica;4;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI018;Psiquiatría;4;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI019;Psicología del Desarrollo 2;4;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI020;Metodología Cualitativa;4;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI021;Psicología Social 2;4;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI022;Neurociencia Cognitiva;4;4;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI023;Psicología del Trabajo y las Organizaciones;5;6;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI024;Psicología Clínica;5;6;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI025;Psicología Educacional;5;6;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI026;Psicología Jurídica;5;6;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI027;Psicología Comunitaria;5;6;;No publicado en la malla de origen;obligatorio;Psicología
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-01;Física I;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-02;Álgebra I Aplicado a la Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-03;Cálculo I Aplicado a la Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-04;Introducción a la Programación;1;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-05;Introducción a la Ingeniería Informática;1;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-06;Física II;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-07;Álgebra II Aplicado a la Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-08;Cálculo II Aplicado a la Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-09;Programación de Computadores;2;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-10;Introducción a la Innovación en Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-11;Cálculo III;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-12;Ecuaciones Diferenciales Ordinarias;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-13;Lógica;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-14;Desarrollo Orientado a Objetos;3;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-15;Sistemas Computacionales y Arquitectura de Computadores;3;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-16;Matemáticas Discretas;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-17;Cálculo Numérico;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-18;Proyecto de Programación;4;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-19;Estadística y Probabilidades;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-20;Economía;4;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-21;Estructura de Datos;4;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-22;Gestión de Empresas;5;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-23;Práctica Laboral;5;;6;No publicado en la malla de origen;practica;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-24;Base de Datos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-25;Sistemas Operativos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-26;Inglés Comunicativo 1 Nivel Principiante;5;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-27;Sustentabilidad y Responsabilidad Social en Ingeniería;5;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-28;Electivo 1;5;;6;No publicado en la malla de origen;electivo;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-29;Redes de Computadores;6;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-30;Ingeniería de Software;6;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-31;Inglés Comunicativo 2 Nivel Elemental;6;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-32;Análisis de Algoritmos;6;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-33;Optimización;6;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-34;Complementario 1;6;;6;No publicado en la malla de origen;complementario;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-35;Análisis de Datos;7;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-36;Diseño de Software;7;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-37;Seguridad Informática;7;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-38;Inteligencia Artificial;7;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-39;Inglés Comunicativo 3 Nivel Básico;7;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-40;Complementario 2;7;;6;No publicado en la malla de origen;complementario;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-41;Testing y Aseguramiento de la Calidad de Software;8;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-42;Sistemas Distribuidos y Paralelismo;8;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-43;Inglés Comunicativo 4 Nivel Básico Alto;8;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-44;Práctica Profesional;8;;6;No publicado en la malla de origen;practica;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-45;Electivo 2;8;;6;No publicado en la malla de origen;electivo;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-46;Electivo 3;8;;6;No publicado en la malla de origen;electivo;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-47;Complementario 3;8;;6;No publicado en la malla de origen;complementario;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-48;Proyecto Informático;9;;6;No publicado en la malla de origen;obligatorio;Computación
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-49;Formulación y Evaluación de Proyectos;9;;6;No publicado en la malla de origen;obligatorio;Transversal
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-50;Electivo 4;9;;6;No publicado en la malla de origen;electivo;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-51;Electivo 5;9;;6;No publicado en la malla de origen;electivo;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-52;Electivo 6;9;;6;No publicado en la malla de origen;electivo;Ingeniería
+udec-ingenieria-civil-informatica;Universidad de Concepción;Ingeniería Civil Informática;UDEC-ICI-53;Memoria de Título;10;;6;No publicado en la malla de origen;tesis;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-01;Cálculo I para Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-02;Álgebra I para Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-03;Física I para Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-04;Introducción a la Ingeniería Informática;1;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-05;Introducción al Diseño en Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-06;Cálculo II para Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-07;Álgebra II para Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-08;Física II para Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-09;Formación Integral I;2;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-10;Fundamentos de Programación para Informática;2;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-11;Inglés I;2;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-12;Cálculo III para Ingeniería;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-13;Electricidad, Magnetismo y Ondas;3;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-14;Teoría de la Computación;3;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-15;Diseño de Algoritmos y Estructura de Datos;3;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-16;Fundamentos de Economía para Ingeniería;3;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-17;Inglés II;3;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-18;Ecuaciones Diferenciales y Métodos Numéricos;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-19;Seminario de Especialidades;4;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-20;Arquitectura de Computadores;4;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-21;Paradigmas de Programación;4;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-22;Taller de Diseño en Ingeniería;4;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-23;Inglés III;4;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-24;Estadística Computacional;5;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-25;Fundamentos de Ingeniería de Software;5;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-26;Sistemas Operativos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-27;Base de Datos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-28;Taller de Programación;5;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-29;Estadística Inferencial para Informática;6;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-30;Redes de Comunicación;6;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-31;Fundamentos de la Especialidad;6;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-32;Evaluación de Proyectos;6;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-33;Formación Integral II;6;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-34;Optimización en Ingeniería;6;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-35;Fundamentos de Experiencia de Usuario;7;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-36;Sistemas Computacionales de Gran Escala;7;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-37;Ingeniería Informática y Sostenibilidad;7;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-38;Técnicas de Ingeniería de Software;7;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-39;Innovación y Emprendimiento;7;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-40;Tópicos de Gestión I;7;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-41;Taller de Experiencia;8;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-42;Calidad y Seguridad de Software;8;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-43;Bases de Datos Avanzadas;8;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-44;Arquitectura de Soluciones Computacionales;8;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-45;Tópicos de Gestión II;8;;6;No publicado en la malla de origen;obligatorio;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-46;Electivo;8;;6;No publicado en la malla de origen;electivo;Ingeniería
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-47;Seminario de Titulación;9;;6;No publicado en la malla de origen;tesis;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-48;Tópicos de Especialidad I;9;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-49;Tópicos de Especialidad II;9;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-50;Proyecto de Especialidad;9;;6;No publicado en la malla de origen;obligatorio;Computación
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-51;Seminario Laboral;9;;6;No publicado en la malla de origen;practica;Transversal
+usach-ingenieria-civil-informatica;Universidad de Santiago de Chile;Ingeniería Civil en Informática;USACH-ICI-52;Trabajo de Titulación;10;;6;No publicado en la malla de origen;tesis;Transversal

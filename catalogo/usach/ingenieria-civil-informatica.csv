@@ -1,0 +1,53 @@
+﻿codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+USACH-ICI-01;Cálculo I para Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-02;Álgebra I para Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-03;Física I para Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-04;Introducción a la Ingeniería Informática;1;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-05;Introducción al Diseño en Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-06;Cálculo II para Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-07;Álgebra II para Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-08;Física II para Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-09;Formación Integral I;2;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-10;Fundamentos de Programación para Informática;2;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-11;Inglés I;2;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-12;Cálculo III para Ingeniería;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-13;Electricidad, Magnetismo y Ondas;3;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+USACH-ICI-14;Teoría de la Computación;3;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-15;Diseño de Algoritmos y Estructura de Datos;3;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-16;Fundamentos de Economía para Ingeniería;3;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-17;Inglés II;3;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-18;Ecuaciones Diferenciales y Métodos Numéricos;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-19;Seminario de Especialidades;4;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-20;Arquitectura de Computadores;4;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-21;Paradigmas de Programación;4;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-22;Taller de Diseño en Ingeniería;4;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-23;Inglés III;4;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-24;Estadística Computacional;5;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-25;Fundamentos de Ingeniería de Software;5;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-26;Sistemas Operativos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-27;Base de Datos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-28;Taller de Programación;5;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-29;Estadística Inferencial para Informática;6;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-30;Redes de Comunicación;6;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-31;Fundamentos de la Especialidad;6;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-32;Evaluación de Proyectos;6;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-33;Formación Integral II;6;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-34;Optimización en Ingeniería;6;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+USACH-ICI-35;Fundamentos de Experiencia de Usuario;7;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-36;Sistemas Computacionales de Gran Escala;7;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-37;Ingeniería Informática y Sostenibilidad;7;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-38;Técnicas de Ingeniería de Software;7;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-39;Innovación y Emprendimiento;7;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-40;Tópicos de Gestión I;7;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-41;Taller de Experiencia;8;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-42;Calidad y Seguridad de Software;8;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-43;Bases de Datos Avanzadas;8;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-44;Arquitectura de Soluciones Computacionales;8;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+USACH-ICI-45;Tópicos de Gestión II;8;;6;No publicado en la malla de origen;obligatorio;Transversal
+USACH-ICI-46;Electivo;8;;6;No publicado en la malla de origen;electivo;Ingeniería
+USACH-ICI-47;Seminario de Titulación;9;;6;No publicado en la malla de origen;tesis;Transversal
+USACH-ICI-48;Tópicos de Especialidad I;9;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-49;Tópicos de Especialidad II;9;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-50;Proyecto de Especialidad;9;;6;No publicado en la malla de origen;obligatorio;Computación
+USACH-ICI-51;Seminario Laboral;9;;6;No publicado en la malla de origen;practica;Transversal
+USACH-ICI-52;Trabajo de Titulación;10;;6;No publicado en la malla de origen;tesis;Transversal

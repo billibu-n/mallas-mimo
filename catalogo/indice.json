@@ -1,0 +1,154 @@
+{
+  "schema": "mallas-cl/indice",
+  "version": 1,
+  "generado": "2026-11-30",
+  "licencia": "CC-BY-4.0",
+  "total": 5,
+  "universidades": [
+    {
+      "id": "uchile",
+      "nombre": "Universidad de Chile",
+      "sigla": "UChile",
+      "pais": "Chile",
+      "mallas": 3
+    },
+    {
+      "id": "udec",
+      "nombre": "Universidad de Concepción",
+      "sigla": "UdeC",
+      "pais": "Chile",
+      "mallas": 1
+    },
+    {
+      "id": "usach",
+      "nombre": "Universidad de Santiago de Chile",
+      "sigla": "USACH",
+      "pais": "Chile",
+      "mallas": 1
+    }
+  ],
+  "carreras": [
+    {
+      "nombre": "Ingeniería Civil Informática",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil Mecánica",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil en Computación",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil en Informática",
+      "mallas": 1
+    },
+    {
+      "nombre": "Psicología",
+      "mallas": 1
+    }
+  ],
+  "mallas": [
+    {
+      "id": "uchile-ingenieria-civil-mecanica-2021",
+      "nombre": "Ingeniería Civil Mecánica",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil Mecánica",
+      "anio": 2021,
+      "semestres": 11,
+      "cursos": 65,
+      "sctTotal": 354,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "archivo": "uchile/ingenieria-civil-mecanica-2021.json",
+      "csv": "uchile/ingenieria-civil-mecanica-2021.csv",
+      "xlsx": "uchile/ingenieria-civil-mecanica-2021.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18&c_plan=5",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-computacion",
+      "nombre": "Ingeniería Civil en Computación",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil en Computación",
+      "anio": 2023,
+      "semestres": 8,
+      "cursos": 43,
+      "sctTotal": 275,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "archivo": "uchile/ingenieria-civil-computacion.json",
+      "csv": "uchile/ingenieria-civil-computacion.csv",
+      "xlsx": "uchile/ingenieria-civil-computacion.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=41&c_plan=5",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-psicologia",
+      "nombre": "Psicología",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Psicología",
+      "anio": 2024,
+      "semestres": 5,
+      "cursos": 27,
+      "sctTotal": 130,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "archivo": "uchile/psicologia.json",
+      "csv": "uchile/psicologia.csv",
+      "xlsx": "uchile/psicologia.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/facso_catalogo/mallas?carr_codigo=286",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "udec-ingenieria-civil-informatica",
+      "nombre": "Ingeniería Civil Informática",
+      "universidad": "Universidad de Concepción",
+      "universidadId": "udec",
+      "carrera": "Ingeniería Civil Informática",
+      "anio": 2025,
+      "semestres": 10,
+      "cursos": 53,
+      "sctTotal": null,
+      "sctTotalEstimado": 318,
+      "creditosOficiales": false,
+      "archivo": "udec/ingenieria-civil-informatica.json",
+      "csv": "udec/ingenieria-civil-informatica.csv",
+      "xlsx": "udec/ingenieria-civil-informatica.xlsx",
+      "fuente": {
+        "url": "https://fi.udec.cl/pregrado/ingenieria-civil-informatica/malla/",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "usach-ingenieria-civil-informatica",
+      "nombre": "Ingeniería Civil en Informática",
+      "universidad": "Universidad de Santiago de Chile",
+      "universidadId": "usach",
+      "carrera": "Ingeniería Civil en Informática",
+      "anio": 2026,
+      "semestres": 10,
+      "cursos": 52,
+      "sctTotal": null,
+      "sctTotalEstimado": 312,
+      "creditosOficiales": false,
+      "archivo": "usach/ingenieria-civil-informatica.json",
+      "csv": "usach/ingenieria-civil-informatica.csv",
+      "xlsx": "usach/ingenieria-civil-informatica.xlsx",
+      "fuente": {
+        "url": "https://informatica.usach.cl/wp-content/uploads/2026/10/16113_ING-CIVIL-INFORMATICA-PLAN-COMUN_.pdf",
+        "tipo": "oficial"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+﻿codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+UDEC-ICI-01;Física I;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-02;Álgebra I Aplicado a la Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-03;Cálculo I Aplicado a la Ingeniería;1;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-04;Introducción a la Programación;1;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-05;Introducción a la Ingeniería Informática;1;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+UDEC-ICI-06;Física II;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-07;Álgebra II Aplicado a la Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-08;Cálculo II Aplicado a la Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-09;Programación de Computadores;2;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-10;Introducción a la Innovación en Ingeniería;2;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-11;Cálculo III;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-12;Ecuaciones Diferenciales Ordinarias;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-13;Lógica;3;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-14;Desarrollo Orientado a Objetos;3;;6;No publicado en la malla de origen;obligatorio;Ingeniería
+UDEC-ICI-15;Sistemas Computacionales y Arquitectura de Computadores;3;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-16;Matemáticas Discretas;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-17;Cálculo Numérico;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-18;Proyecto de Programación;4;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-19;Estadística y Probabilidades;4;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-20;Economía;4;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-21;Estructura de Datos;4;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-22;Gestión de Empresas;5;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-23;Práctica Laboral;5;;6;No publicado en la malla de origen;practica;Transversal
+UDEC-ICI-24;Base de Datos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-25;Sistemas Operativos;5;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-26;Inglés Comunicativo 1 Nivel Principiante;5;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-27;Sustentabilidad y Responsabilidad Social en Ingeniería;5;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-28;Electivo 1;5;;6;No publicado en la malla de origen;electivo;Ingeniería
+UDEC-ICI-29;Redes de Computadores;6;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-30;Ingeniería de Software;6;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-31;Inglés Comunicativo 2 Nivel Elemental;6;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-32;Análisis de Algoritmos;6;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-33;Optimización;6;;6;No publicado en la malla de origen;obligatorio;Ciencias básicas
+UDEC-ICI-34;Complementario 1;6;;6;No publicado en la malla de origen;complementario;Ingeniería
+UDEC-ICI-35;Análisis de Datos;7;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-36;Diseño de Software;7;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-37;Seguridad Informática;7;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-38;Inteligencia Artificial;7;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-39;Inglés Comunicativo 3 Nivel Básico;7;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-40;Complementario 2;7;;6;No publicado en la malla de origen;complementario;Ingeniería
+UDEC-ICI-41;Testing y Aseguramiento de la Calidad de Software;8;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-42;Sistemas Distribuidos y Paralelismo;8;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-43;Inglés Comunicativo 4 Nivel Básico Alto;8;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-44;Práctica Profesional;8;;6;No publicado en la malla de origen;practica;Transversal
+UDEC-ICI-45;Electivo 2;8;;6;No publicado en la malla de origen;electivo;Ingeniería
+UDEC-ICI-46;Electivo 3;8;;6;No publicado en la malla de origen;electivo;Ingeniería
+UDEC-ICI-47;Complementario 3;8;;6;No publicado en la malla de origen;complementario;Ingeniería
+UDEC-ICI-48;Proyecto Informático;9;;6;No publicado en la malla de origen;obligatorio;Computación
+UDEC-ICI-49;Formulación y Evaluación de Proyectos;9;;6;No publicado en la malla de origen;obligatorio;Transversal
+UDEC-ICI-50;Electivo 4;9;;6;No publicado en la malla de origen;electivo;Ingeniería
+UDEC-ICI-51;Electivo 5;9;;6;No publicado en la malla de origen;electivo;Ingeniería
+UDEC-ICI-52;Electivo 6;9;;6;No publicado en la malla de origen;electivo;Ingeniería
+UDEC-ICI-53;Memoria de Título;10;;6;No publicado en la malla de origen;tesis;Transversal

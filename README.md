@@ -1,0 +1,156 @@
+# mallas-mimo
+
+Catálogo estático de mallas universitarias chilenas, en JSON, CSV y Excel, publicado en GitHub Pages y pensado para que [Mimo](https://github.com/billibu-n/Mimo) pueda explorarlo e importar una malla sin depender de archivos sueltos.
+
+- **Catálogo publicado:** <https://billibu-n.github.io/mallas-mimo/>
+- **Índice para máquinas:** <https://billibu-n.github.io/mallas-mimo/catalogo/indice.json>
+- **Excel de todo el catálogo:** <https://billibu-n.github.io/mallas-mimo/catalogo/mallas.xlsx>
+- **CSV de todo el catálogo:** <https://billibu-n.github.io/mallas-mimo/catalogo/mallas.csv>
+
+## Qué hay en esta primera versión
+
+| Universidad | Carrera | Plan | Semestres | Cursos | SCT | Créditos |
+|---|---|---|---:|---:|---:|---|
+| Universidad de Chile | Ingeniería Civil Mecánica | 2021 | 11 | 65 | 354 | oficiales |
+| Universidad de Chile | Ingeniería Civil en Computación | 2023 (v5) | 8 | 43 | 275 | oficiales |
+| Universidad de Chile | Psicología | 2024 (v7) | 5 | 27 | 130 | oficiales, malla parcial |
+| Universidad de Concepción | Ingeniería Civil Informática | 2025 | 10 | 53 | 318 | estimados |
+| Universidad de Santiago de Chile | Ingeniería Civil en Informática | 2026 | 10 | 52 | 312 | estimados |
+
+Esta es una **muestra mínima representativa**, no un censo. Se eligieron tres universidades y cuatro carreras para probar el catálogo, los filtros y la importación. La idea es ampliarla con nuevos planes y universidades; el procedimiento está en [Cómo agregar una malla](#cómo-agregar-una-malla).
+
+### Límites que conviene saber
+
+- **Ingeniería Civil Mecánica (UChile)** es la malla completa de la imagen 2021 aportada por el dueño del repositorio: 11 semestres, requisitos explícitos y actividades de formación integral y electivos agrupados con códigos internos `FI-xx` y `ELE-xx`.
+- **Ingeniería Civil en Computación (UChile)** incluye solo los 43 cursos obligatorios con código. La fuente oficial no publica los prerrequisitos por curso y no se incluyen electivos ni formación integral.
+- **Psicología (UChile)** incluye solo los 27 cursos con código. Quedan fuera las actividades genéricas (formación profesional, prácticas, seminarios, líneas y optativos) que la malla no individualiza; por eso los 130 SCT no son el total de la carrera.
+- **UdeC y USACH** publican la malla como PDF con nombres y semestres, pero **sin códigos de curso ni créditos SCT**. Los códigos `UDEC-ICI-xx` y `USACH-ICI-xx` son internos de este catálogo y los 6 SCT por curso son una **estimación**, marcada como tal en el JSON (`sct: null`, `sct_estimado: 6`) y en el Excel.
+- Ninguna malla reemplaza a la malla oficial de la universidad. Si hay diferencias, manda la fuente oficial.
+
+## Formato
+
+### JSON de una malla
+
+```json
+{
+  "schema": "mallas-cl/catalogo",
+  "version": 1,
+  "id": "uchile-ingenieria-civil-mecanica-2021",
+  "nombre": "Ingeniería Civil Mecánica",
+  "universidad": {"id": "uchile", "nombre": "Universidad de Chile", "sigla": "UChile", "pais": "Chile"},
+  "carrera": {"nombre": "Ingeniería Civil Mecánica", "grado": "Licenciatura en Ciencias de la Ingeniería", "titulo": "Ingeniero Civil Mecánico"},
+  "plan": {"anio": 2021, "version": "Malla 2021", "semestres": 11, "jornada": "diurna", "sctTotal": 354, "creditosOficiales": true},
+  "fuente": {"url": "https://...", "consultado": "2026-11-30", "tipo": "oficial", "nota": "..."},
+  "licencia": "CC-BY-4.0",
+  "cursos": [{
+    "codigo": "MA1001",
+    "nombre": "Introducción al Cálculo",
+    "semestre": 1,
+    "sct": 6,
+    "requisitos": [],
+    "requisitos_o": [],
+    "requisitos_texto": "Sin requisitos",
+    "tipo": "obligatorio",
+    "area": "Matemática"
+  }]
+}
+```
+
+Campos de curso:
+
+| Campo | Tipo | Nota |
+|---|---|---|
+| `codigo` | texto | único dentro de la malla |
+| `codigo_alt` | texto | código alternativo oficial, si la malla publica dos |
+| `nombre` | texto | nombre de la asignatura |
+| `semestre` | entero | 1..N; es el nivel que dibuja Mimo |
+| `sct` | entero o `null` | créditos SCT oficiales |
+| `sct_estimado` | entero | solo si `sct` es `null`; se usa para ordenar y sumar, no es oficial |
+| `requisitos` | lista | códigos que se exigen todos |
+| `requisitos_o` | lista de listas | grupos donde basta uno |
+| `requisitos_texto` | texto | requisito no ligado a un curso (por ejemplo, “270 créditos”) |
+| `tipo` | texto | `obligatorio`, `electivo`, `practica`, `tesis`, `formacion-integral`, `complementario` |
+| `area` | texto | agrupación para el CSV y el resumen |
+
+### CSV
+
+Cada malla tiene su `.csv` y el catálogo completo está en `catalogo/mallas.csv`. Los CSV van en **UTF-8 con BOM** y separador **`;`** para que Excel en español los abra en columnas. Columnas:
+
+```text
+codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+```
+
+### Excel
+
+Cada malla tiene su `.xlsx` con dos hojas: **Malla** (tabla filtrable, fila congelada y fuente enlazada) y **Resumen** (cursos y SCT por semestre). `catalogo/mallas.xlsx` trae el índice y una hoja por malla.
+
+Los Excel se generan con `openpyxl`; no se editan a mano.
+
+## Estructura del repositorio
+
+```text
+datos/                 fuente de verdad, un JSON por malla
+catalogo/              lo que se publica (JSON, CSV y XLSX)
+  indice.json          índice de universidades, carreras y mallas
+  indice.csv
+  mallas.csv
+  mallas.xlsx
+  <universidad>/<slug>.{json,csv,xlsx}
+scripts/construir.py   valida datos/ y regenera catalogo/
+scripts/validar.py     verificación para CI
+assets/                catálogo web (HTML, CSS y JS sin bundler)
+index.html             catálogo navegable de GitHub Pages
+```
+
+## Cómo agregar una malla
+
+1. Copia un JSON de `datos/` y ajusta `id`, `universidad`, `carrera`, `plan`, `fuente` y `cursos`.
+2. Usa códigos oficiales cuando existan. Si la fuente no los publica, inventa un prefijo estable (`UDEC-ICI-01`) y déjalo anotado en `fuente.nota`.
+3. Si la fuente no publica SCT, deja `"sct": null` y agrega `"sct_estimado": 6`. No mezcles ambos.
+4. Ejecuta:
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 scripts/construir.py
+python3 scripts/validar.py
+```
+
+5. Revisa que el `.xlsx` abra en Excel o LibreOffice y que el JSON valide.
+6. Haz un commit con la malla nueva y los archivos generados.
+
+## Integración con Mimo
+
+Mimo es una SPA en JavaScript vanilla que corre desde `file://` y dentro de Tauri. El catálogo se consume con `fetch` desde GitHub Pages; el único punto de configuración es `CATALOGO_URL` en `app/js/bloques/malla/catalogo.js`:
+
+```js
+var CATALOGO_URL = "https://billibu-n.github.io/mallas-mimo/catalogo/";
+```
+
+La vista **Malla → Catálogo** lista el índice, filtra por universidad y carrera, ordena y permite importar una malla. Si no hay red o el catálogo no responde, muestra un estado vacío con el motivo y un botón **Reintentar**; no se rompe ni borra la malla que ya tengas.
+
+La importación descarga el JSON, lo convierte al esquema `mimo.malla` documentado en [`docs/ESQUEMA.md`](https://github.com/billibu-n/Mimo/blob/t/beta-10/docs/ESQUEMA.md) y reemplaza la malla actual después de confirmar y de guardar un respaldo, igual que la importación desde archivo.
+
+## Atribución y derechos
+
+Este catálogo se inspira en el trabajo de **Rodrigo Palacios (“Sbleit”)** en [Mallapp](https://mallapp.cl/), una aplicación chilena para explorar mallas universitarias. Su sitio fue estudiado como referencia de producto y de experiencia de uso.
+
+- Sitio: <https://mallapp.cl/>
+- Contacto del autor: <https://sbleit.net/>
+- GitHub del autor: <https://github.com/SbleitZ>
+
+**No se usaron los datos de Mallapp.** Su `robots.txt` deshabilita `/api/`, no se consumió ese endpoint y no se raspeó el sitio. Los datos de este repositorio son una compilación propia desde las fuentes oficiales que aparecen en `fuente.url` de cada malla. La atribución reconoce la referencia de producto, no una transferencia de datos ni de licencia.
+
+Si eres autor de una malla o de una fuente y detectas un error, abre un issue con la URL oficial y la corrección.
+
+## Licencias
+
+- **Código** (scripts, HTML, CSS, JS): [MIT](LICENSE).
+- **Datos** (JSON, CSV, XLSX y compilación): [CC BY 4.0](LICENSE-DATOS).
+- **Publicación**: el catálogo se publica bajo esos mismos términos. Los derechos de cada plan de estudios siguen siendo de su universidad; la compilación, normalización y metadatos son del repositorio.
+
+Al reutilizar los datos, cita:
+
+```text
+mallas-mimo (2026). Catálogo de mallas universitarias de Chile.
+https://github.com/billibu-n/mallas-mimo · CC BY 4.0
+```

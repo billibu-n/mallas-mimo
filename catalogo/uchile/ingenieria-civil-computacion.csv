@@ -1,0 +1,44 @@
+﻿codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;;obligatorio;Biología
+CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;;obligatorio;Innovación
+EI1090;Examen de Suficiencia en Inglés I;1;0;;;obligatorio;Inglés
+FI1000;Introducción a la Física Clásica;1;6;;;obligatorio;Física
+MA1001;Introducción al Cálculo;1;6;;;obligatorio;Matemática
+MA1101;Introducción al Álgebra;1;6;;;obligatorio;Matemática
+CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;;obligatorio;Computación
+CC1002;Introducción a la Programación;2;6;;;obligatorio;Computación
+CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;;obligatorio;Innovación
+EI2090;Examen de Suficiencia en Inglés II;2;0;;;obligatorio;Inglés
+FI1100;Introducción a la Física Moderna;2;6;;;obligatorio;Física
+MA1002;Cálculo Diferencial e Integral;2;6;;;obligatorio;Matemática
+MA1102;Álgebra Lineal;2;6;;;obligatorio;Matemática
+CC3001;Algoritmos y Estructuras de Datos;3;6;;;obligatorio;Computación
+CC3101;Matemáticas Discretas para la Computación;3;6;;;obligatorio;Computación
+FI2001;Mecánica;3;6;;;obligatorio;Física
+FI2003;Métodos Experimentales;3;6;;;obligatorio;Física
+IQ2211;Química;3;6;;;obligatorio;Química
+MA2001;Cálculo en Varias Variables;3;6;;;obligatorio;Matemática
+MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;;obligatorio;Matemática
+CC3002;Metodologías de Diseño y Programación;4;6;;;obligatorio;Computación
+CC3102;Teoría de la Computación;4;6;;;obligatorio;Computación
+CC3201;Bases de Datos;4;6;;;obligatorio;Computación
+CC3301;Programación de Software de Sistemas;4;6;;;obligatorio;Computación
+CC3501;Modelación y Computación Gráfica para Ingenieros;4;6;;;obligatorio;Computación
+CC5205;Minería de Datos;4;6;;;obligatorio;Computación
+CD2201;Módulo Interdisciplinario;4;3;;;obligatorio;Innovación
+FI2002;Electromagnetismo;4;6;;;obligatorio;Física
+IN2201;Economía;4;6;;;obligatorio;Gestión
+MA2002;Cálculo Avanzado y Aplicaciones;4;6;;;obligatorio;Matemática
+MA3403;Probabilidades y Estadística;4;6;;;obligatorio;Matemática
+CC4101;Lenguajes de Programación;5;6;;;obligatorio;Computación
+CC4102;Diseño y Análisis de Algoritmos;5;6;;;obligatorio;Computación
+CC4302;Sistemas Operativos;5;6;;;obligatorio;Computación
+CC4401;Ingeniería de Software;5;6;;;obligatorio;Computación
+CC4901;Práctica Profesional I;5;7;;;practica;Práctica
+CC4303;Redes;6;6;;;obligatorio;Computación
+CC4402;Formulación, Evaluación y Gestión de Proyectos;6;6;;;obligatorio;Gestión
+CC5901;Práctica Profesional II;6;7;;;practica;Práctica
+CC5402;Proyecto de Software;7;12;;;obligatorio;Computación
+CC6907;Introducción al Trabajo de Título;7;6;;;tesis;Titulación
+CC6910;Trabajo de Memoria de Título;8;21;;;tesis;Titulación
+CC6919;Trabajo de Título;8;24;;;tesis;Titulación

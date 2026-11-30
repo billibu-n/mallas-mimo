@@ -1,0 +1,331 @@
+{
+  "schema": "mallas-cl/catalogo",
+  "version": 1,
+  "id": "uchile-psicologia",
+  "nombre": "Psicología",
+  "universidad": {
+    "id": "uchile",
+    "nombre": "Universidad de Chile",
+    "sigla": "UChile",
+    "pais": "Chile"
+  },
+  "carrera": {
+    "nombre": "Psicología",
+    "grado": "Licenciatura en Psicología",
+    "titulo": "Psicólogo/a"
+  },
+  "plan": {
+    "anio": 2024,
+    "version": "7",
+    "semestres": 5,
+    "jornada": "diurna",
+    "sctTotal": 130
+  },
+  "fuente": {
+    "url": "https://ucampus.uchile.cl/m/facso_catalogo/mallas?carr_codigo=286",
+    "consultado": "2026-11-30",
+    "tipo": "oficial",
+    "nota": "Solo cursos con código de la malla oficial. Quedan fuera las actividades genéricas (formación profesional, prácticas, seminarios, líneas y optativos) que la fuente no individualiza."
+  },
+  "licencia": "CC-BY-4.0",
+  "nota": "Malla parcial: 27 cursos con código; no representa la totalidad de los créditos de la carrera.",
+  "cursos": [
+    {
+      "codigo": "PSI001",
+      "nombre": "Filosofía",
+      "semestre": 1,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI004",
+      "nombre": "Historia Social de Chile",
+      "semestre": 1,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI003",
+      "nombre": "Métodos de la Investigación Social",
+      "semestre": 1,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI005",
+      "nombre": "Psicobiología",
+      "semestre": 1,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI002",
+      "nombre": "Psicología",
+      "semestre": 1,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI006",
+      "nombre": "Epistemología de las Ciencias Sociales",
+      "semestre": 2,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI009",
+      "nombre": "Estadística 1",
+      "semestre": 2,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI010",
+      "nombre": "Procesos Básicos de Aprendizaje",
+      "semestre": 2,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI008",
+      "nombre": "Procesos Psicológicos Básicos",
+      "semestre": 2,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI007",
+      "nombre": "Psicología de la Personalidad",
+      "semestre": 2,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI014",
+      "nombre": "Estadística 2",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI016",
+      "nombre": "Neurofisiología",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI015",
+      "nombre": "Psicología Social 1",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI013",
+      "nombre": "Psicología del Desarrollo 1",
+      "semestre": 3,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI012",
+      "nombre": "Psicopatología",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI011",
+      "nombre": "Teorías y Sistemas Psicológicos",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI017",
+      "nombre": "Introducción a la Evaluación Psicológica",
+      "semestre": 4,
+      "sct": 5,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI020",
+      "nombre": "Metodología Cualitativa",
+      "semestre": 4,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI022",
+      "nombre": "Neurociencia Cognitiva",
+      "semestre": 4,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI021",
+      "nombre": "Psicología Social 2",
+      "semestre": 4,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI019",
+      "nombre": "Psicología del Desarrollo 2",
+      "semestre": 4,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI018",
+      "nombre": "Psiquiatría",
+      "semestre": 4,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI024",
+      "nombre": "Psicología Clínica",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI027",
+      "nombre": "Psicología Comunitaria",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI025",
+      "nombre": "Psicología Educacional",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI026",
+      "nombre": "Psicología Jurídica",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    },
+    {
+      "codigo": "PSI023",
+      "nombre": "Psicología del Trabajo y las Organizaciones",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "No publicado en la malla de origen",
+      "tipo": "obligatorio",
+      "area": "Psicología"
+    }
+  ]
+}

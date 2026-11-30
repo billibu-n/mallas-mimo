@@ -1,0 +1,876 @@
+{
+  "schema": "mallas-cl/catalogo",
+  "version": 1,
+  "id": "uchile-ingenieria-civil-mecanica-2021",
+  "nombre": "Ingeniería Civil Mecánica",
+  "universidad": {
+    "id": "uchile",
+    "nombre": "Universidad de Chile",
+    "sigla": "UChile",
+    "pais": "Chile"
+  },
+  "carrera": {
+    "nombre": "Ingeniería Civil Mecánica",
+    "grado": "Licenciatura en Ciencias de la Ingeniería",
+    "titulo": "Ingeniero Civil Mecánico"
+  },
+  "plan": {
+    "anio": 2021,
+    "version": "Malla 2021",
+    "semestres": 11,
+    "jornada": "diurna",
+    "sctTotal": 354,
+    "cursos": 65,
+    "creditosOficiales": true
+  },
+  "fuente": {
+    "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18&c_plan=5",
+    "url_alterna": "https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica",
+    "consultado": "2026-11-30",
+    "tipo": "oficial",
+    "nota": "Transcripción de la malla 2021 aportada por el dueño (imagen MallaCivilMecanica2021.jpg). Los códigos FI-xx y ELE-xx son internos del catálogo: agrupan actividades de formación integral y electivos que la malla no individualiza."
+  },
+  "licencia": "CC-BY-4.0",
+  "nota": "Malla completa de 11 semestres. Los requisitos se transcribieron de la propia malla; los créditos son SCT-Chile.",
+  "cursos": [
+    {
+      "codigo": "MA1001",
+      "nombre": "Introducción al Cálculo",
+      "semestre": 1,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "MA1101",
+      "nombre": "Introducción al Álgebra",
+      "semestre": 1,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "FI1000",
+      "nombre": "Introducción a la Física Clásica",
+      "semestre": 1,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Física"
+    },
+    {
+      "codigo": "CC1000",
+      "nombre": "Herramientas Computacionales para Ingeniería y Ciencias",
+      "semestre": 1,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Computación"
+    },
+    {
+      "codigo": "CD1100",
+      "nombre": "Desafíos de Innovación en Ingeniería y Ciencias",
+      "semestre": 1,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Innovación"
+    },
+    {
+      "codigo": "BT1211",
+      "nombre": "Aplicaciones de la Biología a la Ingeniería y Ciencias",
+      "semestre": 1,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Biología"
+    },
+    {
+      "codigo": "MA1002",
+      "nombre": "Cálculo Diferencial e Integral",
+      "semestre": 2,
+      "sct": 6,
+      "requisitos": [
+        "MA1001"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "MA1102",
+      "nombre": "Álgebra Lineal",
+      "semestre": 2,
+      "sct": 6,
+      "requisitos": [
+        "MA1101"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "FI1100",
+      "nombre": "Introducción a la Física Moderna",
+      "semestre": 2,
+      "sct": 6,
+      "requisitos": [
+        "FI1000",
+        "MA1101",
+        "MA1001"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Física"
+    },
+    {
+      "codigo": "CC1002",
+      "nombre": "Introducción a la Programación",
+      "semestre": 2,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Computación"
+    },
+    {
+      "codigo": "CD1201",
+      "nombre": "Proyecto de Innovación en Ingeniería y Ciencias",
+      "semestre": 2,
+      "sct": 3,
+      "requisitos": [
+        "CD1100"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Innovación"
+    },
+    {
+      "codigo": "FI-01",
+      "nombre": "Formación Integral DR/EH/FG/EL/FT",
+      "semestre": 2,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "MA2001",
+      "nombre": "Cálculo en Varias Variables",
+      "semestre": 3,
+      "sct": 6,
+      "requisitos": [
+        "MA1002",
+        "MA1102"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "MA2601",
+      "nombre": "Ecuaciones Diferenciales Ordinarias",
+      "semestre": 3,
+      "sct": 6,
+      "requisitos": [
+        "MA1002",
+        "MA1102"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "FI2001",
+      "nombre": "Mecánica",
+      "semestre": 3,
+      "sct": 6,
+      "requisitos": [
+        "FI1100",
+        "MA1102",
+        "MA1002"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Física"
+    },
+    {
+      "codigo": "FI2003",
+      "nombre": "Métodos Experimentales",
+      "semestre": 3,
+      "sct": 6,
+      "requisitos": [
+        "FI1100",
+        "MA1002"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Física"
+    },
+    {
+      "codigo": "IQ2211",
+      "nombre": "Química",
+      "semestre": 3,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Química"
+    },
+    {
+      "codigo": "FI-02",
+      "nombre": "Formación Integral DR/EH/FG/EL/FT",
+      "semestre": 3,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "MA2002",
+      "nombre": "Cálculo Avanzado y Aplicaciones",
+      "semestre": 4,
+      "sct": 6,
+      "requisitos": [
+        "MA2001",
+        "MA2601"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "IN2201",
+      "nombre": "Economía",
+      "semestre": 4,
+      "sct": 6,
+      "requisitos": [
+        "MA2001"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Gestión"
+    },
+    {
+      "codigo": "FI2002",
+      "nombre": "Electromagnetismo",
+      "semestre": 4,
+      "sct": 6,
+      "requisitos": [
+        "MA2001",
+        "MA2601",
+        "FI2003"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Física"
+    },
+    {
+      "codigo": "FI2004",
+      "codigo_alt": "IQ2212",
+      "nombre": "Termodinámica / Termodinámica Química",
+      "semestre": 4,
+      "sct": 6,
+      "requisitos": [
+        "IQ2211",
+        "FI2001",
+        "MA2001"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Física"
+    },
+    {
+      "codigo": "CD2201",
+      "nombre": "Módulo Interdisciplinario",
+      "semestre": 4,
+      "sct": 3,
+      "requisitos": [
+        "CD1201"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Innovación"
+    },
+    {
+      "codigo": "ME3130",
+      "nombre": "Mecánica Estática",
+      "semestre": 4,
+      "sct": 3,
+      "requisitos": [
+        "FI2001"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "MA3403",
+      "nombre": "Probabilidades y Estadística",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [
+        "MA2001"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "MA3701",
+      "codigo_alt": "IN3171",
+      "nombre": "Optimización / Modelamiento y Optimización",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [
+        "MA2002"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Matemática"
+    },
+    {
+      "codigo": "ME3110",
+      "nombre": "Ciencia de los Materiales",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [
+        "FI2004"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME3140",
+      "nombre": "Mecánica de Fluidos",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [
+        "MA2002",
+        "FI2003",
+        "FI2004"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME3120",
+      "nombre": "Dibujo Mecánico",
+      "semestre": 5,
+      "sct": 3,
+      "requisitos": [
+        "CD2201"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "FI-03",
+      "nombre": "Formación Integral EH/FG",
+      "semestre": 5,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "ME3250",
+      "nombre": "Cinemática y Dinámica de Mecanismos",
+      "semestre": 6,
+      "sct": 6,
+      "requisitos": [
+        "MA2601",
+        "FI2001"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME3210",
+      "nombre": "Materiales para la Ingeniería",
+      "semestre": 6,
+      "sct": 6,
+      "requisitos": [
+        "ME3110"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME3240",
+      "nombre": "Termotecnia",
+      "semestre": 6,
+      "sct": 6,
+      "requisitos": [
+        "ME3140"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME3230",
+      "nombre": "Mecánica de Sólidos",
+      "semestre": 6,
+      "sct": 6,
+      "requisitos": [
+        "ME3130",
+        "MA2002"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME3220",
+      "nombre": "Taller Mecánico",
+      "semestre": 6,
+      "sct": 3,
+      "requisitos": [
+        "ME3120"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "FI-04",
+      "nombre": "Formación Integral EH/FG",
+      "semestre": 6,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "ME4160",
+      "nombre": "Gestión de Activos Físicos",
+      "semestre": 7,
+      "sct": 6,
+      "requisitos": [
+        "MA3701",
+        "MA3403"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Gestión"
+    },
+    {
+      "codigo": "ME4110",
+      "nombre": "Procesos de Manufactura",
+      "semestre": 7,
+      "sct": 6,
+      "requisitos": [
+        "ME3210"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME4140",
+      "nombre": "Transferencia de Calor",
+      "semestre": 7,
+      "sct": 6,
+      "requisitos": [
+        "ME3240"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME4150",
+      "nombre": "Automatización y Control",
+      "semestre": 7,
+      "sct": 6,
+      "requisitos": [
+        "ME3250"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME4130",
+      "nombre": "Vibraciones Mecánicas",
+      "semestre": 7,
+      "sct": 6,
+      "requisitos": [
+        "ME3230"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "FI-05",
+      "nombre": "Formación Integral EH/FG",
+      "semestre": 7,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "ME4262",
+      "nombre": "Evaluación de Proyectos en Ingeniería",
+      "semestre": 8,
+      "sct": 6,
+      "requisitos": [
+        "IN2201"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Gestión"
+    },
+    {
+      "codigo": "ME4250",
+      "nombre": "Mecatrónica",
+      "semestre": 8,
+      "sct": 3,
+      "requisitos": [
+        "FI2002",
+        "ME4150"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME4240",
+      "nombre": "Máquinas",
+      "semestre": 8,
+      "sct": 6,
+      "requisitos": [
+        "ME4140"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME4230",
+      "nombre": "Elementos de Máquinas",
+      "semestre": 8,
+      "sct": 6,
+      "requisitos": [
+        "ME3230"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME4220",
+      "nombre": "Planos de Ingeniería",
+      "semestre": 8,
+      "sct": 3,
+      "requisitos": [
+        "ME3220",
+        "ME4150"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "FI-06",
+      "nombre": "Formación Integral EH/FG",
+      "semestre": 8,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "IN4273",
+      "nombre": "Gestión de Operaciones",
+      "semestre": 9,
+      "sct": 6,
+      "requisitos": [
+        "MA3701"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Gestión"
+    },
+    {
+      "codigo": "ME5110",
+      "nombre": "Proyecto en Materiales y Manufactura",
+      "semestre": 9,
+      "sct": 6,
+      "requisitos": [
+        "ME4262",
+        "ME4110"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME5140",
+      "nombre": "Ingeniería en Termofluidos",
+      "semestre": 9,
+      "sct": 6,
+      "requisitos": [
+        "ME4240",
+        "ME4262"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME5150",
+      "nombre": "Robótica",
+      "semestre": 9,
+      "sct": 6,
+      "requisitos": [
+        "ME4150"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME5120",
+      "nombre": "Diseño de Sistemas Mecánicos",
+      "semestre": 9,
+      "sct": 6,
+      "requisitos": [
+        "ME4130",
+        "ME4220",
+        "ME4230"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME4901",
+      "nombre": "Práctica Profesional I",
+      "semestre": 9,
+      "sct": 7,
+      "requisitos": [],
+      "requisitos_o": [
+        [
+          "ME4110",
+          "ME4130",
+          "ME4140",
+          "ME4150",
+          "ME4160"
+        ]
+      ],
+      "requisitos_texto": "",
+      "tipo": "practica",
+      "area": "Práctica"
+    },
+    {
+      "codigo": "ME5210",
+      "nombre": "Manufactura Avanzada",
+      "semestre": 10,
+      "sct": 6,
+      "requisitos": [
+        "IN4273",
+        "ME4110"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME6908",
+      "nombre": "Introducción al Trabajo de Título",
+      "semestre": 10,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "270 créditos aprobados (CR 270)",
+      "tipo": "tesis",
+      "area": "Titulación"
+    },
+    {
+      "codigo": "ME5220",
+      "nombre": "Proyecto en Ingeniería Mecánica",
+      "semestre": 10,
+      "sct": 6,
+      "requisitos": [
+        "ME5120",
+        "ME5140"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ME5240",
+      "nombre": "Laboratorio de Energía",
+      "semestre": 10,
+      "sct": 3,
+      "requisitos": [
+        "ME4240"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Mecánica"
+    },
+    {
+      "codigo": "ELE-01",
+      "nombre": "Electivo de Especialidad",
+      "semestre": 10,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "electivo",
+      "area": "Electivo"
+    },
+    {
+      "codigo": "ELE-02",
+      "nombre": "Electivo de Especialidad",
+      "semestre": 10,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "electivo",
+      "area": "Electivo"
+    },
+    {
+      "codigo": "ME6909",
+      "nombre": "Trabajo de Título",
+      "semestre": 11,
+      "sct": 21,
+      "requisitos": [
+        "ME6908"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "tesis",
+      "area": "Titulación"
+    },
+    {
+      "codigo": "ELE-03",
+      "nombre": "Electivo de Especialidad",
+      "semestre": 11,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "electivo",
+      "area": "Electivo"
+    },
+    {
+      "codigo": "FI-07",
+      "nombre": "Formación Integral de Especialidad",
+      "semestre": 11,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "ME5902",
+      "nombre": "Práctica Profesional II",
+      "semestre": 11,
+      "sct": 14,
+      "requisitos": [
+        "ME4901"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "practica",
+      "area": "Práctica"
+    },
+    {
+      "codigo": "EI2090",
+      "nombre": "Examen de Suficiencia en Inglés II",
+      "semestre": 11,
+      "sct": 0,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Inglés"
+    }
+  ],
+  "archivo": "uchile/ingenieria-civil-mecanica-2021.json"
+}
