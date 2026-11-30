@@ -88,6 +88,29 @@ Cada malla tiene su `.xlsx` con dos hojas: **Malla** (tabla filtrable, fila cong
 
 Los Excel se generan con `openpyxl`; no se editan a mano.
 
+### Excel para Mallapp
+
+El generador de [Mallapp](https://mallapp.cl/generar) importa un `.xlsx` con dos hojas:
+**Cursos** (`id,name,area,directas,sct,semestre,year` obligatorias, más las opcionales
+`selected,preRequisitos,duplex,minSCT,code`) y **Áreas** (`name,backgroundColor`). Para
+Ingeniería Civil Mecánica está publicado:
+
+- <https://billibu-n.github.io/mallas-mimo/catalogo/uchile/ingenieria-civil-mecanica-2021-mallapp.xlsx>
+
+Se genera con:
+
+```bash
+python3 scripts/exportar_mallapp.py \
+  datos/uchile-ingenieria-civil-mecanica-2021.json \
+  catalogo/uchile/ingenieria-civil-mecanica-2021-mallapp.xlsx
+```
+
+Se importó en `mallapp.cl/generar` y quedó con **65 cursos y 13 áreas**. Tres límites del
+formato de Mallapp: `directas` (horas presenciales) va en 0 porque la malla no las publica;
+`year` se calcula como `techo(semestre/2)`; y Mallapp no modela requisitos alternativos, así
+que `ME4901` usa la primera alternativa (`ME4110`). El requisito de 270 créditos de `ME6908`
+tampoco se puede expresar y queda sólo como nota en el JSON de origen.
+
 ## Estructura del repositorio
 
 ```text
@@ -99,6 +122,7 @@ catalogo/              lo que se publica (JSON, CSV y XLSX)
   mallas.xlsx
   <universidad>/<slug>.{json,csv,xlsx}
 scripts/construir.py   valida datos/ y regenera catalogo/
+scripts/exportar_mallapp.py  exporta una malla al Excel de mallapp.cl/generar
 scripts/validar.py     verificación para CI
 assets/                catálogo web (HTML, CSS y JS sin bundler)
 index.html             catálogo navegable de GitHub Pages

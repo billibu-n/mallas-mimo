@@ -65,6 +65,26 @@ def main() -> int:
     except Exception as e:  # pragma: no cover
         fallas.append(f"mallas.xlsx no abre: {e}")
 
+    mallapp = RAIZ / "catalogo" / "uchile" / "ingenieria-civil-mecanica-2021-mallapp.xlsx"
+    if not mallapp.exists():
+        fallas.append("falta el Excel para Mallapp de Civil Mecánica")
+    else:
+        try:
+            from openpyxl import load_workbook
+            wb = load_workbook(mallapp, read_only=True)
+            if wb.sheetnames != ["Cursos", "Áreas"]:
+                fallas.append(f"Mallapp: hojas {wb.sheetnames}")
+            ws = wb["Cursos"]
+            cab = [c.value for c in next(ws.iter_rows(min_row=1, max_row=1))]
+            faltan = [x for x in ("id", "name", "area", "directas", "sct", "semestre", "year", "preRequisitos") if x not in cab]
+            if faltan:
+                fallas.append(f"Mallapp: faltan columnas {faltan}")
+            if ws.max_row < 2:
+                fallas.append("Mallapp: hoja Cursos vacía")
+            wb.close()
+        except Exception as e:  # pragma: no cover
+            fallas.append(f"Mallapp no abre: {e}")
+
     if fallas:
         for f in fallas:
             print(f"ERROR: {f}", file=sys.stderr)
