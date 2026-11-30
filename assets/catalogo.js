@@ -52,7 +52,7 @@
     return '<article class="malla">' +
       '<div class="malla__top"><div><h2>' + esc(m.carrera) + '</h2>' +
       '<p class="malla__uni">' + esc(m.universidad) + '</p></div>' +
-      '<span class="pill' + (referencia ? ' pill--ref' : '') + '">' + (referencia ? "Referencia" : esc(m.anio || "s/a")) + '</span></div>' +
+      '<span class="pill' + (referencia ? ' pill--ref' : '') + '">' + (referencia ? "Referencia" : esc(m.anio || ("v" + (m.planVersion || "?")))) + '</span></div>' +
       '<ul class="malla__meta">' +
       '<li><b>' + esc(m.semestres) + '</b> semestres</li>' +
       '<li><b>' + esc(m.cursos) + '</b> cursos</li>' +

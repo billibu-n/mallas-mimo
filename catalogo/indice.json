@@ -3,14 +3,14 @@
   "version": 1,
   "generado": "2026-11-30",
   "licencia": "CC-BY-4.0",
-  "total": 5,
+  "total": 17,
   "universidades": [
     {
       "id": "uchile",
       "nombre": "Universidad de Chile",
       "sigla": "UChile",
       "pais": "Chile",
-      "mallas": 3
+      "mallas": 15
     },
     {
       "id": "udec",
@@ -29,11 +29,59 @@
   ],
   "carreras": [
     {
+      "nombre": "Geofísica con mención en Atmósfera",
+      "mallas": 1
+    },
+    {
+      "nombre": "Geofísica con mención en Tierra Sólida",
+      "mallas": 1
+    },
+    {
+      "nombre": "Geología",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil Eléctrica",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil Industrial",
+      "mallas": 1
+    },
+    {
       "nombre": "Ingeniería Civil Informática",
       "mallas": 1
     },
     {
+      "nombre": "Ingeniería Civil Matemática",
+      "mallas": 1
+    },
+    {
       "nombre": "Ingeniería Civil Mecánica",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil Química",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil [Estructuras, Construcción y Geotecnia]",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil [Hidráulica, Sanitaria y Ambiental]",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil [Transporte]",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil de Minas",
+      "mallas": 1
+    },
+    {
+      "nombre": "Ingeniería Civil en Biotecnología",
       "mallas": 1
     },
     {
@@ -51,12 +99,151 @@
   ],
   "mallas": [
     {
+      "id": "uchile-geofisica-atmosfera",
+      "nombre": "Geofísica con mención en Atmósfera",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Geofísica con mención en Atmósfera",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 9,
+      "cursos": 56,
+      "sctTotal": 333,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/geofisica-atmosfera.json",
+      "csv": "uchile/geofisica-atmosfera.csv",
+      "xlsx": "uchile/geofisica-atmosfera.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=11032110",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-geofisica-tierra-solida",
+      "nombre": "Geofísica con mención en Tierra Sólida",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Geofísica con mención en Tierra Sólida",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 9,
+      "cursos": 56,
+      "sctTotal": 333,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/geofisica-tierra-solida.json",
+      "csv": "uchile/geofisica-tierra-solida.csv",
+      "xlsx": "uchile/geofisica-tierra-solida.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=11032106",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-geologia",
+      "nombre": "Geología",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Geología",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 11,
+      "cursos": 59,
+      "sctTotal": 375,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/geologia.json",
+      "csv": "uchile/geologia.csv",
+      "xlsx": "uchile/geologia.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=6",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-electrica",
+      "nombre": "Ingeniería Civil Eléctrica",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil Eléctrica",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 10,
+      "cursos": 53,
+      "sctTotal": 396,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-electrica.json",
+      "csv": "uchile/ingenieria-civil-electrica.csv",
+      "xlsx": "uchile/ingenieria-civil-electrica.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=15",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-industrial",
+      "nombre": "Ingeniería Civil Industrial",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil Industrial",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 9,
+      "cursos": 49,
+      "sctTotal": 358,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-industrial.json",
+      "csv": "uchile/ingenieria-civil-industrial.csv",
+      "xlsx": "uchile/ingenieria-civil-industrial.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=16",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-matematica",
+      "nombre": "Ingeniería Civil Matemática",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil Matemática",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 11,
+      "cursos": 48,
+      "sctTotal": 372,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-matematica.json",
+      "csv": "uchile/ingenieria-civil-matematica.csv",
+      "xlsx": "uchile/ingenieria-civil-matematica.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=17",
+        "tipo": "oficial"
+      }
+    },
+    {
       "id": "uchile-ingenieria-civil-mecanica-2021",
       "nombre": "Ingeniería Civil Mecánica",
       "universidad": "Universidad de Chile",
       "universidadId": "uchile",
       "carrera": "Ingeniería Civil Mecánica",
       "anio": 2021,
+      "planVersion": "Malla 2021",
       "semestres": 11,
       "cursos": 65,
       "sctTotal": 354,
@@ -73,12 +260,151 @@
       }
     },
     {
+      "id": "uchile-ingenieria-civil-quimica",
+      "nombre": "Ingeniería Civil Química",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil Química",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 10,
+      "cursos": 57,
+      "sctTotal": 384,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-quimica.json",
+      "csv": "uchile/ingenieria-civil-quimica.csv",
+      "xlsx": "uchile/ingenieria-civil-quimica.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=25",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-estructuras",
+      "nombre": "Ingeniería Civil [Estructuras, Construcción y Geotecnia]",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil [Estructuras, Construcción y Geotecnia]",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 8,
+      "cursos": 59,
+      "sctTotal": 371,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-estructuras.json",
+      "csv": "uchile/ingenieria-civil-estructuras.csv",
+      "xlsx": "uchile/ingenieria-civil-estructuras.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=10",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-hidraulica",
+      "nombre": "Ingeniería Civil [Hidráulica, Sanitaria y Ambiental]",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil [Hidráulica, Sanitaria y Ambiental]",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 9,
+      "cursos": 59,
+      "sctTotal": 371,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-hidraulica.json",
+      "csv": "uchile/ingenieria-civil-hidraulica.csv",
+      "xlsx": "uchile/ingenieria-civil-hidraulica.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=14",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-transporte",
+      "nombre": "Ingeniería Civil [Transporte]",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil [Transporte]",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 9,
+      "cursos": 58,
+      "sctTotal": 357,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-transporte.json",
+      "csv": "uchile/ingenieria-civil-transporte.csv",
+      "xlsx": "uchile/ingenieria-civil-transporte.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=11",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-minas",
+      "nombre": "Ingeniería Civil de Minas",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil de Minas",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 11,
+      "cursos": 59,
+      "sctTotal": 387,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-minas.json",
+      "csv": "uchile/ingenieria-civil-minas.csv",
+      "xlsx": "uchile/ingenieria-civil-minas.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=22",
+        "tipo": "oficial"
+      }
+    },
+    {
+      "id": "uchile-ingenieria-civil-biotecnologia",
+      "nombre": "Ingeniería Civil en Biotecnología",
+      "universidad": "Universidad de Chile",
+      "universidadId": "uchile",
+      "carrera": "Ingeniería Civil en Biotecnología",
+      "anio": null,
+      "planVersion": "5",
+      "semestres": 10,
+      "cursos": 56,
+      "sctTotal": 375,
+      "sctTotalEstimado": null,
+      "creditosOficiales": true,
+      "completa": true,
+      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "archivo": "uchile/ingenieria-civil-biotecnologia.json",
+      "csv": "uchile/ingenieria-civil-biotecnologia.csv",
+      "xlsx": "uchile/ingenieria-civil-biotecnologia.xlsx",
+      "fuente": {
+        "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=124",
+        "tipo": "oficial"
+      }
+    },
+    {
       "id": "uchile-ingenieria-civil-computacion",
       "nombre": "Ingeniería Civil en Computación",
       "universidad": "Universidad de Chile",
       "universidadId": "uchile",
       "carrera": "Ingeniería Civil en Computación",
-      "anio": 2023,
+      "anio": null,
+      "planVersion": "5",
       "semestres": 8,
       "cursos": 50,
       "sctTotal": 365,
@@ -100,7 +426,8 @@
       "universidad": "Universidad de Chile",
       "universidadId": "uchile",
       "carrera": "Psicología",
-      "anio": 2024,
+      "anio": null,
+      "planVersion": "7",
       "semestres": 5,
       "cursos": 42,
       "sctTotal": 288,
@@ -123,6 +450,7 @@
       "universidadId": "udec",
       "carrera": "Ingeniería Civil Informática",
       "anio": 2025,
+      "planVersion": "Malla 2025",
       "semestres": 10,
       "cursos": 53,
       "sctTotal": null,
@@ -145,6 +473,7 @@
       "universidadId": "usach",
       "carrera": "Ingeniería Civil en Informática",
       "anio": 2026,
+      "planVersion": "Plan común",
       "semestres": 10,
       "cursos": 52,
       "sctTotal": null,

@@ -1,0 +1,60 @@
+﻿codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+ELE-01;Ingeniería Electivos Estructura V5;3;15;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+ELE-LIC-01;Licenciatura Electivos Civil V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+INT-01;Ingeniería Integral Estructura V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Industrial
+IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+TH-01;Trabajo de Habilitación Profesional I Civil V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+TH-02;Trabajo de Habilitación Profesional II Civil V5;3;27;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+CI3111;Mecánica Estructural;4;6;;No publicado en la malla de origen;obligatorio;Civil
+FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+GEN-CALC-01;Cálculo Numérico para Ingeniería;4;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Ingeniería
+IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+CI3141;Análisis de Sistemas de Transporte;5;6;;No publicado en la malla de origen;obligatorio;Civil
+CI3162;Mecánica de Fluidos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+CI3211;Ingeniería Estructural;5;6;;No publicado en la malla de origen;obligatorio;Civil
+CI3252;Topografía;5;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4112;Ingeniería de Materiales;5;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4152;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+CI3261;Ingeniería Ambiental;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI3262;Ingeniería Hidráulica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4111;Dinámica de Estructuras;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4121;Ingeniería Geotécnica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4151;Práctica I Topografía;6;7;;No publicado en la malla de origen;practica;Práctica
+CI4212;Diseño Hormigón Armado;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4231;Construcción;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4251;Planificación y Gestión de Proyectos;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI5122;Diseño de Estructuras de Acero;6;6;;No publicado en la malla de origen;obligatorio;Civil
+CI4211;Diseño Sísmico de Estructuras;7;6;;No publicado en la malla de origen;obligatorio;Civil
+CI5121;Diseño Geotécnico;7;6;;No publicado en la malla de origen;obligatorio;Civil
+CI5131;Proyecto de Construcción;7;6;;No publicado en la malla de origen;obligatorio;Civil
+CI5151;Práctica II;7;14;;No publicado en la malla de origen;practica;Práctica
+CI5123;Proyecto de Hormigón Armado;8;6;;No publicado en la malla de origen;obligatorio;Civil
+CI5321;Mecánica de Suelos Avanzada;8;6;;No publicado en la malla de origen;obligatorio;Civil
+CI5322;Proyectos de Estructuras de Acero;8;6;;No publicado en la malla de origen;obligatorio;Civil
+CI5323;Ingeniería Estructural Avanzada;8;6;;No publicado en la malla de origen;obligatorio;Civil
+CI6161;Práctica III;8;14;;No publicado en la malla de origen;practica;Práctica

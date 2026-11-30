@@ -354,7 +354,7 @@ def construir() -> int:
         ("mallas", [OrderedDict([
             ("id", d["id"]), ("nombre", d["nombre"]), ("universidad", d["universidad"]["nombre"]),
             ("universidadId", d["universidad"]["id"]), ("carrera", d["carrera"]["nombre"]),
-            ("anio", d["plan"].get("anio")), ("semestres", d["plan"]["semestres"]),
+            ("anio", d["plan"].get("anio")), ("planVersion", d["plan"].get("version")), ("semestres", d["plan"]["semestres"]),
             ("cursos", len(d["cursos"])), ("sctTotal", d["plan"].get("sctTotal")),
             ("sctTotalEstimado", d["plan"].get("sctTotalEstimado")),
             ("creditosOficiales", bool(d["plan"].get("creditosOficiales"))),

@@ -15,7 +15,7 @@
     "titulo": "Psicólogo/a"
   },
   "plan": {
-    "anio": 2024,
+    "anio": null,
     "version": "7",
     "semestres": 5,
     "jornada": "diurna",

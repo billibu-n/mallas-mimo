@@ -1,0 +1,58 @@
+﻿codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+IQ3211;Termodinámica Aplicada;1;6;;No publicado en la malla de origen;obligatorio;Química
+IQ3214;Química Inorgánica;1;6;;No publicado en la malla de origen;obligatorio;Química
+IQ3215;Ciencia de los Materiales;1;6;;No publicado en la malla de origen;obligatorio;Química
+MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+IQ6930;Trabajo de Memoria de Título;2;24;;No publicado en la malla de origen;tesis;Titulación
+MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+ELE-01;Ingeniería Electivos Química, V5;3;27;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+ELE-LIC-01;Licenciatura Electivos Química V5;3;9;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+IQ3213;Química Orgánica;4;6;;No publicado en la malla de origen;obligatorio;Química
+IQ3311;Análisis de Procesos;4;6;;No publicado en la malla de origen;obligatorio;Química
+MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+IQ3111;Modelamiento y Optimización para Ingeniería de Procesos;5;6;;No publicado en la malla de origen;obligatorio;Química
+IQ3212;Fisicoquímica;5;6;;No publicado en la malla de origen;obligatorio;Química
+IQ3312;Fenómenos de Transporte;5;6;;No publicado en la malla de origen;obligatorio;Química
+IQ3711;Sustentabilidad en Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Química
+IQ4911;Práctica Profesional I;5;7;;No publicado en la malla de origen;practica;Práctica
+ME4262;Evaluación de Proyectos en Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Mecánica
+IN4273;Gestión de Operaciones;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+IQ4112;Métodos Matemáticos para Procesos;6;6;;No publicado en la malla de origen;obligatorio;Química
+IQ4313;Operaciones de Transferencia de Calor;6;6;;No publicado en la malla de origen;obligatorio;Química
+IQ4314;Diseño de Reactores;6;6;;No publicado en la malla de origen;obligatorio;Química
+IQ4315;Operaciones de Transferencia de Masa y Separación;6;6;;No publicado en la malla de origen;obligatorio;Química
+IQ4316;Operaciones Mecánicas;6;6;;No publicado en la malla de origen;obligatorio;Química
+IQ4712;Innovación en Ingeniería y Ciencias;6;3;;No publicado en la malla de origen;obligatorio;Química
+IQ5912;Práctica Profesional II;6;14;;No publicado en la malla de origen;practica;Práctica
+IQ4713;Taller de Diseño e Innovación en Proyectos;7;6;;No publicado en la malla de origen;obligatorio;Química
+IQ5113;Dinámica y Control de Procesos;7;6;;No publicado en la malla de origen;obligatorio;Química
+IQ5317;Reactores Avanzados;7;6;;No publicado en la malla de origen;obligatorio;Química
+IQ5811;Laboratorio de Ingeniería de Procesos;7;6;;No publicado en la malla de origen;obligatorio;Química
+IQ5714;Taller de Implementación de Proyectos;8;6;;No publicado en la malla de origen;obligatorio;Química
+IQ6906;Introducción al Trabajo de Título;8;3;;No publicado en la malla de origen;tesis;Titulación
+IQ5715;Taller de Proyectos en Ingeniería o Ciencias;9;9;;No publicado en la malla de origen;obligatorio;Química
+IQ6920;Trabajo de Título;10;24;;No publicado en la malla de origen;tesis;Titulación

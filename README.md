@@ -7,23 +7,39 @@ Catálogo estático de mallas universitarias chilenas, en JSON, CSV y Excel, pub
 - **Excel de todo el catálogo:** <https://billibu-n.github.io/mallas-mimo/catalogo/mallas.xlsx>
 - **CSV de todo el catálogo:** <https://billibu-n.github.io/mallas-mimo/catalogo/mallas.csv>
 
-## Qué hay en esta primera versión
+## Cobertura actual
 
 | Universidad | Carrera | Plan | Semestres | Entradas | SCT | Calidad |
 |---|---|---|---:|---:|---:|---|
+| Universidad de Chile | Geofísica con mención en Atmósfera | v5 | 9 | 56 | 333 | completa |
+| Universidad de Chile | Geofísica con mención en Tierra Sólida | v5 | 9 | 56 | 333 | completa |
+| Universidad de Chile | Geología | v5 | 11 | 59 | 375 | completa |
+| Universidad de Chile | Ingeniería Civil Eléctrica | v5 | 10 | 53 | 396 | completa |
+| Universidad de Chile | Ingeniería Civil Industrial | v5 | 9 | 49 | 358 | completa |
+| Universidad de Chile | Ingeniería Civil Matemática | v5 | 11 | 48 | 372 | completa |
 | Universidad de Chile | Ingeniería Civil Mecánica | 2021 | 11 | 65 | 354 | completa |
-| Universidad de Chile | Ingeniería Civil en Computación | 2023 (v5) | 8 | 50 | 365 | completa |
-| Universidad de Chile | Psicología | 2024 (v7) | 5 | 42 | 288 | completa |
-| Universidad de Concepción | Ingeniería Civil Informática | 2025 | 10 | 53 | 318 | referencia |
-| Universidad de Santiago de Chile | Ingeniería Civil en Informática | 2026 | 10 | 52 | 312 | referencia |
+| Universidad de Chile | Ingeniería Civil Química | v5 | 10 | 57 | 384 | completa |
+| Universidad de Chile | Ingeniería Civil [Estructuras, Construcción y Geotecnia] | v5 | 8 | 59 | 371 | completa |
+| Universidad de Chile | Ingeniería Civil [Hidráulica, Sanitaria y Ambiental] | v5 | 9 | 59 | 371 | completa |
+| Universidad de Chile | Ingeniería Civil [Transporte] | v5 | 9 | 58 | 357 | completa |
+| Universidad de Chile | Ingeniería Civil de Minas | v5 | 11 | 59 | 387 | completa |
+| Universidad de Chile | Ingeniería Civil en Biotecnología | v5 | 10 | 56 | 375 | completa |
+| Universidad de Chile | Ingeniería Civil en Computación | v5 | 8 | 50 | 365 | completa |
+| Universidad de Chile | Psicología | v7 | 5 | 42 | 288 | completa |
+| Universidad de Concepción | Ingeniería Civil Informática | 2025 (Malla 2025) | 10 | 53 | 318 | referencia |
+| Universidad de Santiago de Chile | Ingeniería Civil en Informática | 2026 (Plan común) | 10 | 52 | 312 | referencia |
 
-Esta es una **muestra mínima representativa**, no un censo. Se eligieron tres universidades y cuatro carreras para probar el catálogo, los filtros y la importación. La idea es ampliarla con nuevos planes y universidades; el procedimiento está en [Cómo agregar una malla](#cómo-agregar-una-malla).
+El catálogo cubre **17 mallas**: las **14 de Título Profesional de la FCFM** (incluidas Geofísica y Geología, que están en el mismo apartado), **Psicología** de la FACSO, y dos mallas de **referencia** de UdeC y USACH.
+
+Las 12 mallas nuevas de la FCFM se transcriben de la **versión 5** del catálogo Ucampus. Esa fuente no publica el año de cada plan ni los prerrequisitos por curso: el año queda en `null` y la versión se guarda en `plan.version`.
 
 ### Límites que conviene saber
 
 - **Ingeniería Civil Mecánica (UChile)** es la malla completa de la imagen 2021 aportada por el dueño del repositorio: 11 semestres, requisitos explícitos y actividades de formación integral y electivos agrupados con códigos internos `FI-xx` y `ELE-xx`.
 - **Ingeniería Civil en Computación (UChile)** tiene 43 cursos con código y 7 entradas agregadas que representan los grupos de electivos, formación integral y núcleo de gestión de la malla de Título Profesional (50 entradas, 365 SCT). No son cursos individuales: agrupan los SCT que Ucampus no detalla.
 - **Psicología (UChile)** tiene 27 cursos con código y 15 bloques agregados (formación profesional, actividades prácticas, líneas, seminarios, práctica y transversal) que la malla lista sin individualizar (42 entradas, 288 SCT). Tampoco son cursos individuales.
+- **Los 12 planes nuevos de la FCFM** (Geofísica, Geología y las ingenierías civiles) tienen cursos, niveles y SCT oficiales, pero **no publican prerrequisitos**. Se dejan vacíos y `requisitos_texto` lo advierte.
+- **Ucampus ubica algunos trabajos de título o memoria en niveles iniciales** (por ejemplo, Eléctrica). Se conserva la posición de la fuente para no inventar; si tienes la malla oficial en PDF, se puede corregir.
 - **UdeC y USACH** publican la malla como PDF con nombres y semestres, pero **sin códigos de curso ni créditos SCT**. Los códigos `UDEC-ICI-xx` y `USACH-ICI-xx` son internos de este catálogo y los 6 SCT por curso son una **estimación**. Se marcan como **referencia** (`"completa": false`) y el Excel lo advierte.
 - Las entradas agregadas usan códigos internos (`ELE-*`, `FI-*`, `PSI-*`) y un campo `requisitos_texto` que aclara que no son cursos individuales. Sirven para que el total de SCT del plan cuadre y para que Mimo dibuje el bloque; si la universidad publica el detalle, se reemplazan por los cursos reales.
 
@@ -167,6 +183,8 @@ entradas agregadas, con su código interno y sus SCT.
 |---|---|
 | UChile · Ingeniería Civil Mecánica 2021 | [Ficha de la carrera](https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica) · [catálogo Ucampus](https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18) · imagen `MallaCivilMecanica2021.jpg` aportada por el dueño |
 | UChile · Ingeniería Civil en Computación | [Ucampus FCFM, plan 5](https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=41&c_plan=5) |
+| UChile · Psicología | [Ucampus FACSO, plan 7](https://ucampus.uchile.cl/m/facso_catalogo/mallas?carr_codigo=286) |
+| UChile · Título Profesional FCFM (12 planes) | [Catálogo por carrera](https://ucampus.uchile.cl/m/fcfm_catalogo/cursos_por_carreras), versión 5; cada JSON guarda su `carr_codigo` exacto en `fuente.url` |
 | UChile · Psicología | [Ucampus FACSO, plan 7](https://ucampus.uchile.cl/m/facso_catalogo/mallas?carr_codigo=286) |
 | UdeC · Ingeniería Civil Informática | [Malla de la Facultad de Ingeniería](https://fi.udec.cl/pregrado/ingenieria-civil-informatica/malla/) · [PDF 2025](https://admision.udec.cl/wp-content/uploads/2025/09/Ing-Civil-Informatica.pdf) |
 | USACH · Ingeniería Civil en Informática | [PDF oficial 2026](https://informatica.usach.cl/wp-content/uploads/2026/10/16113_ING-CIVIL-INFORMATICA-PLAN-COMUN_.pdf) |

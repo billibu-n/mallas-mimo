@@ -1,4 +1,325 @@
 ﻿malla_id;universidad;carrera;codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;ELE-01;Electivos Especialidad Geofísica V5;3;18;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;ELE-LIC-01;Licenciatura Electivos Geofísica V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;TH-01;Trabajo de Habilitación Profesional I Geofísica V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;TH-02;Trabajo de Habilitación Profesional II Geofísica V5;3;12;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA3401;Probabilidades;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI3001;Vibraciones y Ondas;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;FI3104;Métodos Numéricos para la Ciencia e Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF3001;Geofísica General;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF3103;Introducción a la Meteorología;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4005;Matemáticas Aplicadas a la Geociencia;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GL3101;Geología General;5;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF3004;Sistema Climático;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4001;Sismología;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4022;Mecánica de Fluidos Aplicada a la Geociencia;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4029;Análisis de Señales;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4004;Geodinámica;7;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4006;Métodos de Exploración Geofísica;7;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4024;Sistemas de Observación;7;3;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF4901;Práctica Profesional I;7;7;;No publicado en la malla de origen;practica;Práctica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF5013;Métodos Inversos Aplicados a la Geofísica;7;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF3005;Contaminación Atmosférica;8;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF3024;Peligros Naturales;8;3;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF5901;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF5019;Radiación y percepción remota;9;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF5022;Dinámica de la Atmósfera;9;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF5023;Termodinámica Atmosférica;9;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-atmosfera;Universidad de Chile;Geofísica con mención en Atmósfera;GF5030;Quimica Atmosférica y Clima;9;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;ELE-01;Electivos Especialidad Geofísica V5;3;18;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;ELE-LIC-01;Licenciatura Electivos Geofísica V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;TH-01;Trabajo de Habilitación Profesional I Geofísica V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;TH-02;Trabajo de Habilitación Profesional II Geofísica V5;3;12;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA3401;Probabilidades;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI3001;Vibraciones y Ondas;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;FI3104;Métodos Numéricos para la Ciencia e Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF3001;Geofísica General;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF3103;Introducción a la Meteorología;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4005;Matemáticas Aplicadas a la Geociencia;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GL3101;Geología General;5;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF3004;Sistema Climático;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4001;Sismología;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4022;Mecánica de Fluidos Aplicada a la Geociencia;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4029;Análisis de Señales;6;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4004;Geodinámica;7;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4006;Métodos de Exploración Geofísica;7;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4024;Sistemas de Observación;7;3;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF4901;Práctica Profesional I;7;7;;No publicado en la malla de origen;practica;Práctica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF5013;Métodos Inversos Aplicados a la Geofísica;7;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF3005;Contaminación Atmosférica;8;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF3024;Peligros Naturales;8;3;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF5009;Exploración por métodos sísmicos;8;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF5015;Exploración por métodos de potencial;8;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF5016;Exploración por Métodos Electromagnéticos;8;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF5901;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
+uchile-geofisica-tierra-solida;Universidad de Chile;Geofísica con mención en Tierra Sólida;GF5021;Geofísica de Campo;9;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geologia;Universidad de Chile;Geología;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-geologia;Universidad de Chile;Geología;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geologia;Universidad de Chile;Geología;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geologia;Universidad de Chile;Geología;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-geologia;Universidad de Chile;Geología;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-geologia;Universidad de Chile;Geología;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geologia;Universidad de Chile;Geología;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geologia;Universidad de Chile;Geología;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geologia;Universidad de Chile;Geología;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geologia;Universidad de Chile;Geología;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-geologia;Universidad de Chile;Geología;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geologia;Universidad de Chile;Geología;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geologia;Universidad de Chile;Geología;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geologia;Universidad de Chile;Geología;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-geologia;Universidad de Chile;Geología;FI-01;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-geologia;Universidad de Chile;Geología;FI-02;Formación Integral Licenciatura (FG/EH);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-geologia;Universidad de Chile;Geología;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-geologia;Universidad de Chile;Geología;GF3001;Geofísica General;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+uchile-geologia;Universidad de Chile;Geología;GL3101;Geología General;5;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL3103;Ciencia de los Minerales I;5;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-geologia;Universidad de Chile;Geología;GL3201;Sedimentología;6;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL3203;Ciencia de los Minerales II;6;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL3204;Energía de Procesos Geológicos;6;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL3205;Sistemas de Información Geográfica para Geología;6;3;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4101;Geología Estructural;7;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4202;Petrología Ignea;7;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4203;Geomorfología Dinámica;7;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4204;Estratigrafía;7;3;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4205;Geoquímica;7;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4206;Paleontología;7;3;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4403;Petrología Metamórfica;7;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4901;Práctica Profesional I;7;7;;No publicado en la malla de origen;practica;Práctica
+uchile-geologia;Universidad de Chile;Geología;EI1090;Examen de Suficiencia en Inglés I;8;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geologia;Universidad de Chile;Geología;ELE-LIC-01;Licenciatura Electivos Geología V5;8;9;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-geologia;Universidad de Chile;Geología;GL4212;Volcanología Física;8;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4401;Introducción a Yacimientos Minerales;8;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL4402;Geología de Campo I;8;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL5213;Hidrogeología;8;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL5902;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
+uchile-geologia;Universidad de Chile;Geología;GL6908;Introducción al Trabajo de Título;8;3;;No publicado en la malla de origen;tesis;Titulación
+uchile-geologia;Universidad de Chile;Geología;GL5301;Geotectónica;9;3;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL5311;Metalogénesis;9;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL5314;Geología Andina;9;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL5321;Geología Aplicada a la Ingeniería;9;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;EI2090;Examen de Suficiencia en Inglés II;10;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-geologia;Universidad de Chile;Geología;ELE-01;Geología V5, Electivos;10;18;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-geologia;Universidad de Chile;Geología;GL6101;Geología de Campo II;10;9;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL6301;Geología Económica;10;6;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL6302;Geología Ambiental;10;3;;No publicado en la malla de origen;obligatorio;Geología
+uchile-geologia;Universidad de Chile;Geología;GL6919;Trabajo de Título;11;24;;No publicado en la malla de origen;tesis;Titulación
+uchile-geologia;Universidad de Chile;Geología;GL6930;Trabajo de Memoria de Título;11;24;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6930;Trabajo de Memoria de Título;2;27;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ELE-01;Ingeniería Electivos Eléctrica, V5;3;36;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ELE-LIC-01;Licenciatura Electivos Eléctrica V5;3;12;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3104;Probabilidad y Procesos Estocásticos;4;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ELE-02;Electivos Otros Departamentos;4;18;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ESP-01;Laboratorio de Línea de Especialización Eléctrica V5;4;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Especialidad
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ESP-02;Núcleo Línea de Especialización Eléctrica V5;4;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Especialidad
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3101;Análisis y Diseño de Circuitos Eléctricos;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3102;Sistemas Digitales;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3103;Electromagnetismo Aplicado;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3105;Seminario de Ingeniería Eléctrica e innovación tecnológica;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3204;Análisis de Sistemas Dinámicos y Estimación;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4114;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3201;Laboratorio de Ingeniería Eléctrica;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3202;Circuitos Eléctricos Analógicos;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3203;Análisis de Señales;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4111;Conversión de la Energía y Sistemas Eléctricos;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4115;Práctica Profesional I;6;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4203;Programación Avanzada;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4112;Principios de Comunicaciones;7;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4113;Fundamentos de Control de Sistemas;7;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4204;Formulación y Evaluación de Proyectos;7;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL5115;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6101;Taller de Proyectos Tecnológicos;8;12;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6201;Taller de Emprendimiento e Innovación;9;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6301;Taller de Desempeño Profesional;9;3;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6908;Introducción al Trabajo de Título;9;6;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6919;Trabajo de Título;10;27;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3231;Análisis Financiero y Evaluación de Proyectos;1;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN6193;Proyecto de Título;2;15;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN6930;Proyecto de Memoria de título;2;15;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;ELE-01;Ingeniería Electivos Industrial, V5;3;24;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;ELE-LIC-01;Licenciatura Electivos Industrial V5;3;30;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;ESP-01;Especialización Industrial V5;3;24;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Especialidad
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3141;Probabilidades;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3101;Taller de Liderazgo e Innovación Social;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3221;Teoría de Juegos y Estrategia;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3242;Estadística;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4123;Macroeconomía;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN3272;Decisiones Bajo Incertidumbre;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4102;Taller de Concepción y Diseño de Proyectos;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4143;Análisis de Datos e Inferencia Causal;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4151;Ingeniería de la Información;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4232;Finanzas;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4261;Marketing;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4273;Gestión de Operaciones;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN4191;Práctica Profesional;7;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN5112;Dirección Estratégica;7;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN5111;Comportamiento Organizacional;8;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;IN6192;Práctica Profesional Extendida;9;15;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;ELE-01;Ingeniería Electivos Matemáticas, V5;3;12;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;ELE-LIC-01;Licenciatura Electivos Matemáticas V5;3;30;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;ESP-01;Especialización Matemáticas V5;3;36;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Especialidad
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI-01;Formación Integral Especialidad Matemáticas V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA6909;Trabajo de Título;3;21;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA6930;Trabajo de Memoria de Título;3;21;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI-02;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA3401;Probabilidades;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI-03;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA3402;Estadística;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA3711;Optimización Matemática;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA3801;Análisis;5;9;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA3705;Algoritmos Combinatoriales;6;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA3802;Teoría de la Medida;6;9;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA4902;Práctica Profesional I;6;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA4401;Procesos de Markov;7;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA4702;Programación Lineal Mixta: Teoría y Laboratorio;7;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA4801;Análisis Funcional;7;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA4402;Simulación Estocástica: Teoría y Laboratorio;8;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA4703;Control Óptimo: Teoría y Laboratorio;8;9;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA4802;Ecuaciones en Derivadas Parciales;8;9;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA5307;Análisis Numérico de Ecuaciones en Derivadas Parciales:Teoría y Laboratorio;9;9;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA5902;Práctica Profesional II;10;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA6906;Introducción al Trabajo de Título;10;6;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-matematica;Universidad de Chile;Ingeniería Civil Matemática;MA5903;Práctica Profesional III;11;7;;No publicado en la malla de origen;practica;Práctica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;Sin requisitos;obligatorio;Biología
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;1;3;;Sin requisitos;obligatorio;Computación
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;Sin requisitos;obligatorio;Innovación
@@ -64,6 +385,354 @@ uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mec
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-07;Formación Integral de Especialidad;11;3;;;formacion-integral;Formación integral
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5902;Práctica Profesional II;11;14;;ME4901;practica;Práctica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME6909;Trabajo de Título;11;21;;ME6908;tesis;Titulación
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3211;Termodinámica Aplicada;1;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3214;Química Inorgánica;1;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3215;Ciencia de los Materiales;1;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ6930;Trabajo de Memoria de Título;2;24;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;ELE-01;Ingeniería Electivos Química, V5;3;27;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;ELE-LIC-01;Licenciatura Electivos Química V5;3;9;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3213;Química Orgánica;4;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3311;Análisis de Procesos;4;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3111;Modelamiento y Optimización para Ingeniería de Procesos;5;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3212;Fisicoquímica;5;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3312;Fenómenos de Transporte;5;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ3711;Sustentabilidad en Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4911;Práctica Profesional I;5;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;ME4262;Evaluación de Proyectos en Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Mecánica
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IN4273;Gestión de Operaciones;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4112;Métodos Matemáticos para Procesos;6;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4313;Operaciones de Transferencia de Calor;6;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4314;Diseño de Reactores;6;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4315;Operaciones de Transferencia de Masa y Separación;6;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4316;Operaciones Mecánicas;6;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4712;Innovación en Ingeniería y Ciencias;6;3;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ5912;Práctica Profesional II;6;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ4713;Taller de Diseño e Innovación en Proyectos;7;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ5113;Dinámica y Control de Procesos;7;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ5317;Reactores Avanzados;7;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ5811;Laboratorio de Ingeniería de Procesos;7;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ5714;Taller de Implementación de Proyectos;8;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ6906;Introducción al Trabajo de Título;8;3;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ5715;Taller de Proyectos en Ingeniería o Ciencias;9;9;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;IQ6920;Trabajo de Título;10;24;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];ELE-01;Ingeniería Electivos Estructura V5;3;15;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];ELE-LIC-01;Licenciatura Electivos Civil V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];INT-01;Ingeniería Integral Estructura V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Industrial
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];TH-01;Trabajo de Habilitación Profesional I Civil V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];TH-02;Trabajo de Habilitación Profesional II Civil V5;3;27;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI3111;Mecánica Estructural;4;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];GEN-CALC-01;Cálculo Numérico para Ingeniería;4;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Ingeniería
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI3141;Análisis de Sistemas de Transporte;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI3162;Mecánica de Fluidos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI3211;Ingeniería Estructural;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI3252;Topografía;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4112;Ingeniería de Materiales;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4152;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI3261;Ingeniería Ambiental;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI3262;Ingeniería Hidráulica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4111;Dinámica de Estructuras;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4121;Ingeniería Geotécnica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4151;Práctica I Topografía;6;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4212;Diseño Hormigón Armado;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4231;Construcción;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4251;Planificación y Gestión de Proyectos;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5122;Diseño de Estructuras de Acero;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI4211;Diseño Sísmico de Estructuras;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5121;Diseño Geotécnico;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5131;Proyecto de Construcción;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5151;Práctica II;7;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5123;Proyecto de Hormigón Armado;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5321;Mecánica de Suelos Avanzada;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5322;Proyectos de Estructuras de Acero;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI5323;Ingeniería Estructural Avanzada;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-estructuras;Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];CI6161;Práctica III;8;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];ELE-01;Ingeniería Electivos Hidráulica V5;3;15;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];ELE-LIC-01;Licenciatura Electivos Civil V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];INT-01;Ingeniería Integral Hidráulica V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Industrial
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];TH-01;Trabajo de Habilitación Profesional I Civil V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];TH-02;Trabajo de Habilitación Profesional II Civil V5;3;27;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI3111;Mecánica Estructural;4;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];GEN-01;Formación Especializada de Licenciatura;4;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Ingeniería
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI3141;Análisis de Sistemas de Transporte;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI3162;Mecánica de Fluidos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI3211;Ingeniería Estructural;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI3252;Topografía;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4152;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI3261;Ingeniería Ambiental;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI3262;Ingeniería Hidráulica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4121;Ingeniería Geotécnica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4151;Práctica I Topografía;6;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4231;Construcción;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4251;Planificación y Gestión de Proyectos;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4164;Hidráulica;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4165;Calidad de Agua;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4262;Hidráulica de Aguas Subterráneas y Aprovechamiento;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5151;Práctica II;7;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5163;Análisis de Sistemas Ambientales;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5261;Proyecto de Sistemas Hidráulicos Sanitarios y Ambientales;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI4261;Hidrología;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5162;Diseño de Sistemas de Tratamiento de Aguas;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5164;Procesos de Transporte en Sistemas Acuáticos;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI6161;Práctica III;8;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5161;Hidráulica Aplicada al Diseño de Obras;9;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5165;Diseño Hidroambiental;9;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-hidraulica;Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];CI5262;Proyecto Integrado de Recursos Hídricos;9;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];ELE-01;Ingeniería Electivos Transporte V5;3;15;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];ELE-LIC-01;Licenciatura Electivos Civil V5;3;6;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];INT-01;Ingeniería Integral Transporte V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Industrial
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];TH-01;Trabajo de Habilitación Profesional I Civil V5;3;3;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];TH-02;Trabajo de Habilitación Profesional II Civil V5;3;27;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3111;Mecánica Estructural;4;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3141;Análisis de Sistemas de Transporte;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3162;Mecánica de Fluidos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3211;Ingeniería Estructural;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3242;Análisis de Datos para Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3252;Topografía;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4152;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3261;Ingeniería Ambiental;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI3262;Ingeniería Hidráulica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4121;Ingeniería Geotécnica;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4144;Teoría de Flujos Vehiculares;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4146;Economía de Transporte;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4151;Práctica I Topografía;6;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4231;Construcción;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4242;Diseño de Sistemas de Transporte;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4251;Planificación y Gestión de Proyectos;6;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI4246;Ingeniería de Transito;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5142;Diseño Vial;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5146;Redes de Transporte;7;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5151;Práctica II;7;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5144;Demanda de Transporte;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5243;Proyecto de Diseño Tecnológico;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5244;Competencia y Regulación en Transporte;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5247;Economía Urbana;8;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-transporte;Universidad de Chile;Ingeniería Civil [Transporte];CI5143;Logística y Producción;9;6;;No publicado en la malla de origen;obligatorio;Civil
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3230;Fisicoquímica Metalúrgica;1;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3235;Fenómenos de Transporte;1;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI6930;Trabajo de Memoria de Título;2;30;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;ELE-01;Ingeniería Electivos Minas, V5;3;21;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3100;Química Mineralógica;4;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3115;Mecánica de Rocas I;4;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3105;Geología para Ingenieros;5;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3110;Minería y Sustentabilidad;5;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4040;Análisis Estadístico y Geoestadístico de Datos;5;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4135;Metalurgia Extractiva;5;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3210;Introducción a Yacimientos Minerales;6;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI3215;Mecánica de Rocas II;6;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4150;Procesamiento de Minerales I;6;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4260;Economía de Minerales;6;3;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4265;Legislación Minera;6;3;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4901;Práctica Profesional I;6;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4070;Fundamentos de Tecnología Minera;7;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4240;Evaluación de Yacimientos;7;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI4250;Procesamiento de Minerales II;7;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5110;Gestión de Operaciones Mineras;8;3;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5160;Medio Ambiente y Comunidades;8;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5170;Agua y Relaves;8;3;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5265;Evaluación y Gestión de Proyectos Mineros;8;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5902;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5115;Diseño y Planificación de Minas a Cielo Abierto;9;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5120;Diseño y Planificación de Minas Subterráneas;9;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5260;Seguridad Minera;9;3;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI6907;Introducción al Trabajo de Título;9;6;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI5210;Taller de Proyecto Minero;10;6;;No publicado en la malla de origen;obligatorio;Minería
+uchile-ingenieria-civil-minas;Universidad de Chile;Ingeniería Civil de Minas;MI6919;Trabajo de Título;11;30;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ3211;Termodinámica Aplicada;1;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT6930;Trabajo de Memoria de Título;2;24;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;ELE-01;Ingeniería Electivos Biotecnología, V5;3;24;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;ELE-LIC-01;Licenciatura Electivos Biotecnología V5;3;9;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT3210;Química Orgánica;4;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ3311;Análisis de Procesos;4;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT3111;Biología y Metabolismo Celular;5;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ3111;Modelamiento y Optimización para Ingeniería de Procesos;5;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ3312;Fenómenos de Transporte;5;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;ME4262;Evaluación de Proyectos en Ingeniería;5;6;;No publicado en la malla de origen;obligatorio;Mecánica
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT3112;Biología y Metabolismo de Microorganismos;6;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT3113;Biología Molecular;6;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT3711;Bioética, Legislación e Innovación;6;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT4315;Operaciones de Transferencia de Masa y Separación;6;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT4911;Práctica Profesional I;6;7;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IN4273;Gestión de Operaciones;6;6;;No publicado en la malla de origen;obligatorio;Industrial
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ4112;Métodos Matemáticos para Procesos;6;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ4314;Diseño de Reactores;6;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT4114;Biotecnología Molecular;7;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT4713;Taller de Diseño e Innovación en Proyectos;7;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT5312;Ingeniería Metabólica y Biorreactores;7;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT5316;Procesos de Separación en Biotecnología;7;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT5912;Práctica Profesional II;7;14;;No publicado en la malla de origen;practica;Práctica
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;IQ5113;Dinámica y Control de Procesos;7;6;;No publicado en la malla de origen;obligatorio;Química
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT4712;Biotecnología en Agricultura, Salud, Ambiente e Industria;8;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT5311;Ingeniería de Enzimas y Proteínas;8;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT5714;Taller de Implementación de Proyectos;8;6;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT5715;Taller de Proyectos en Ingeniería o Ciencias;9;9;;No publicado en la malla de origen;obligatorio;Biotecnología
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT6906;Introducción al Trabajo de Título;9;3;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-biotecnologia;Universidad de Chile;Ingeniería Civil en Biotecnología;BT6920;Trabajo de Título;10;24;;No publicado en la malla de origen;tesis;Titulación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;;obligatorio;Biología
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;;obligatorio;Innovación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;EI1090;Examen de Suficiencia en Inglés I;1;0;;;obligatorio;Inglés

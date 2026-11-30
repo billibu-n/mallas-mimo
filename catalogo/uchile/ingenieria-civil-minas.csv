@@ -1,0 +1,60 @@
+﻿codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+MI3230;Fisicoquímica Metalúrgica;1;6;;No publicado en la malla de origen;obligatorio;Minería
+MI3235;Fenómenos de Transporte;1;6;;No publicado en la malla de origen;obligatorio;Minería
+CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+MI6930;Trabajo de Memoria de Título;2;30;;No publicado en la malla de origen;tesis;Titulación
+ELE-01;Ingeniería Electivos Minas, V5;3;21;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+MI3100;Química Mineralógica;4;6;;No publicado en la malla de origen;obligatorio;Minería
+MI3115;Mecánica de Rocas I;4;6;;No publicado en la malla de origen;obligatorio;Minería
+FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+IN3171;Modelamiento y Optimización;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+MA3701;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Matemática
+MI3105;Geología para Ingenieros;5;6;;No publicado en la malla de origen;obligatorio;Minería
+MI3110;Minería y Sustentabilidad;5;6;;No publicado en la malla de origen;obligatorio;Minería
+MI4040;Análisis Estadístico y Geoestadístico de Datos;5;6;;No publicado en la malla de origen;obligatorio;Minería
+MI4135;Metalurgia Extractiva;5;6;;No publicado en la malla de origen;obligatorio;Minería
+MI3210;Introducción a Yacimientos Minerales;6;6;;No publicado en la malla de origen;obligatorio;Minería
+MI3215;Mecánica de Rocas II;6;6;;No publicado en la malla de origen;obligatorio;Minería
+MI4150;Procesamiento de Minerales I;6;6;;No publicado en la malla de origen;obligatorio;Minería
+MI4260;Economía de Minerales;6;3;;No publicado en la malla de origen;obligatorio;Minería
+MI4265;Legislación Minera;6;3;;No publicado en la malla de origen;obligatorio;Minería
+MI4901;Práctica Profesional I;6;7;;No publicado en la malla de origen;practica;Práctica
+MI4070;Fundamentos de Tecnología Minera;7;6;;No publicado en la malla de origen;obligatorio;Minería
+MI4240;Evaluación de Yacimientos;7;6;;No publicado en la malla de origen;obligatorio;Minería
+MI4250;Procesamiento de Minerales II;7;6;;No publicado en la malla de origen;obligatorio;Minería
+MI5110;Gestión de Operaciones Mineras;8;3;;No publicado en la malla de origen;obligatorio;Minería
+MI5160;Medio Ambiente y Comunidades;8;6;;No publicado en la malla de origen;obligatorio;Minería
+MI5170;Agua y Relaves;8;3;;No publicado en la malla de origen;obligatorio;Minería
+MI5265;Evaluación y Gestión de Proyectos Mineros;8;6;;No publicado en la malla de origen;obligatorio;Minería
+MI5902;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
+MI5115;Diseño y Planificación de Minas a Cielo Abierto;9;6;;No publicado en la malla de origen;obligatorio;Minería
+MI5120;Diseño y Planificación de Minas Subterráneas;9;6;;No publicado en la malla de origen;obligatorio;Minería
+MI5260;Seguridad Minera;9;3;;No publicado en la malla de origen;obligatorio;Minería
+MI6907;Introducción al Trabajo de Título;9;6;;No publicado en la malla de origen;tesis;Titulación
+MI5210;Taller de Proyecto Minero;10;6;;No publicado en la malla de origen;obligatorio;Minería
+MI6919;Trabajo de Título;11;30;;No publicado en la malla de origen;tesis;Titulación

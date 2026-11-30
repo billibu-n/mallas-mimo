@@ -15,7 +15,7 @@
     "titulo": "Ingeniero Civil en Computación"
   },
   "plan": {
-    "anio": 2023,
+    "anio": null,
     "version": "5",
     "semestres": 8,
     "jornada": "diurna",

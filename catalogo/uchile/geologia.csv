@@ -1,0 +1,60 @@
+﻿codigo;nombre;semestre;sct;sct_estimado;requisitos;tipo;area
+BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
+CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
+MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
+CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
+CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
+CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
+MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
+FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
+IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
+MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
+CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
+FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
+IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
+MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+MA3403;Probabilidades y Estadística;4;6;;No publicado en la malla de origen;obligatorio;Matemática
+FI-01;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI-02;Formación Integral Licenciatura (FG/EH);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
+GF3001;Geofísica General;5;6;;No publicado en la malla de origen;obligatorio;Geofísica
+GL3101;Geología General;5;6;;No publicado en la malla de origen;obligatorio;Geología
+GL3103;Ciencia de los Minerales I;5;6;;No publicado en la malla de origen;obligatorio;Geología
+IN3301;Evaluación de Proyectos;5;6;;No publicado en la malla de origen;obligatorio;Industrial
+GL3201;Sedimentología;6;6;;No publicado en la malla de origen;obligatorio;Geología
+GL3203;Ciencia de los Minerales II;6;6;;No publicado en la malla de origen;obligatorio;Geología
+GL3204;Energía de Procesos Geológicos;6;6;;No publicado en la malla de origen;obligatorio;Geología
+GL3205;Sistemas de Información Geográfica para Geología;6;3;;No publicado en la malla de origen;obligatorio;Geología
+GL4101;Geología Estructural;7;6;;No publicado en la malla de origen;obligatorio;Geología
+GL4202;Petrología Ignea;7;6;;No publicado en la malla de origen;obligatorio;Geología
+GL4203;Geomorfología Dinámica;7;6;;No publicado en la malla de origen;obligatorio;Geología
+GL4204;Estratigrafía;7;3;;No publicado en la malla de origen;obligatorio;Geología
+GL4205;Geoquímica;7;6;;No publicado en la malla de origen;obligatorio;Geología
+GL4206;Paleontología;7;3;;No publicado en la malla de origen;obligatorio;Geología
+GL4403;Petrología Metamórfica;7;6;;No publicado en la malla de origen;obligatorio;Geología
+GL4901;Práctica Profesional I;7;7;;No publicado en la malla de origen;practica;Práctica
+EI1090;Examen de Suficiencia en Inglés I;8;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+ELE-LIC-01;Licenciatura Electivos Geología V5;8;9;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+GL4212;Volcanología Física;8;6;;No publicado en la malla de origen;obligatorio;Geología
+GL4401;Introducción a Yacimientos Minerales;8;6;;No publicado en la malla de origen;obligatorio;Geología
+GL4402;Geología de Campo I;8;6;;No publicado en la malla de origen;obligatorio;Geología
+GL5213;Hidrogeología;8;6;;No publicado en la malla de origen;obligatorio;Geología
+GL5902;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
+GL6908;Introducción al Trabajo de Título;8;3;;No publicado en la malla de origen;tesis;Titulación
+GL5301;Geotectónica;9;3;;No publicado en la malla de origen;obligatorio;Geología
+GL5311;Metalogénesis;9;6;;No publicado en la malla de origen;obligatorio;Geología
+GL5314;Geología Andina;9;6;;No publicado en la malla de origen;obligatorio;Geología
+GL5321;Geología Aplicada a la Ingeniería;9;6;;No publicado en la malla de origen;obligatorio;Geología
+EI2090;Examen de Suficiencia en Inglés II;10;0;;No publicado en la malla de origen;obligatorio;Ingeniería
+ELE-01;Geología V5, Electivos;10;18;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+GL6101;Geología de Campo II;10;9;;No publicado en la malla de origen;obligatorio;Geología
+GL6301;Geología Económica;10;6;;No publicado en la malla de origen;obligatorio;Geología
+GL6302;Geología Ambiental;10;3;;No publicado en la malla de origen;obligatorio;Geología
+GL6919;Trabajo de Título;11;24;;No publicado en la malla de origen;tesis;Titulación
+GL6930;Trabajo de Memoria de Título;11;24;;No publicado en la malla de origen;tesis;Titulación

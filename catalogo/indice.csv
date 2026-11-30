@@ -1,6 +1,18 @@
 ﻿universidad;carrera;anio;semestres;cursos;sct_total;creditos_oficiales;json;csv;xlsx
+Universidad de Chile;Geofísica con mención en Atmósfera;;9;56;333;Sí;uchile/geofisica-atmosfera.json;uchile/geofisica-atmosfera.csv;uchile/geofisica-atmosfera.xlsx
+Universidad de Chile;Geofísica con mención en Tierra Sólida;;9;56;333;Sí;uchile/geofisica-tierra-solida.json;uchile/geofisica-tierra-solida.csv;uchile/geofisica-tierra-solida.xlsx
+Universidad de Chile;Geología;;11;59;375;Sí;uchile/geologia.json;uchile/geologia.csv;uchile/geologia.xlsx
+Universidad de Chile;Ingeniería Civil Eléctrica;;10;53;396;Sí;uchile/ingenieria-civil-electrica.json;uchile/ingenieria-civil-electrica.csv;uchile/ingenieria-civil-electrica.xlsx
+Universidad de Chile;Ingeniería Civil Industrial;;9;49;358;Sí;uchile/ingenieria-civil-industrial.json;uchile/ingenieria-civil-industrial.csv;uchile/ingenieria-civil-industrial.xlsx
+Universidad de Chile;Ingeniería Civil Matemática;;11;48;372;Sí;uchile/ingenieria-civil-matematica.json;uchile/ingenieria-civil-matematica.csv;uchile/ingenieria-civil-matematica.xlsx
 Universidad de Chile;Ingeniería Civil Mecánica;2021;11;65;354;Sí;uchile/ingenieria-civil-mecanica-2021.json;uchile/ingenieria-civil-mecanica-2021.csv;uchile/ingenieria-civil-mecanica-2021.xlsx
-Universidad de Chile;Ingeniería Civil en Computación;2023;8;50;365;Sí;uchile/ingenieria-civil-computacion.json;uchile/ingenieria-civil-computacion.csv;uchile/ingenieria-civil-computacion.xlsx
-Universidad de Chile;Psicología;2024;5;42;288;Sí;uchile/psicologia.json;uchile/psicologia.csv;uchile/psicologia.xlsx
+Universidad de Chile;Ingeniería Civil Química;;10;57;384;Sí;uchile/ingenieria-civil-quimica.json;uchile/ingenieria-civil-quimica.csv;uchile/ingenieria-civil-quimica.xlsx
+Universidad de Chile;Ingeniería Civil [Estructuras, Construcción y Geotecnia];;8;59;371;Sí;uchile/ingenieria-civil-estructuras.json;uchile/ingenieria-civil-estructuras.csv;uchile/ingenieria-civil-estructuras.xlsx
+Universidad de Chile;Ingeniería Civil [Hidráulica, Sanitaria y Ambiental];;9;59;371;Sí;uchile/ingenieria-civil-hidraulica.json;uchile/ingenieria-civil-hidraulica.csv;uchile/ingenieria-civil-hidraulica.xlsx
+Universidad de Chile;Ingeniería Civil [Transporte];;9;58;357;Sí;uchile/ingenieria-civil-transporte.json;uchile/ingenieria-civil-transporte.csv;uchile/ingenieria-civil-transporte.xlsx
+Universidad de Chile;Ingeniería Civil de Minas;;11;59;387;Sí;uchile/ingenieria-civil-minas.json;uchile/ingenieria-civil-minas.csv;uchile/ingenieria-civil-minas.xlsx
+Universidad de Chile;Ingeniería Civil en Biotecnología;;10;56;375;Sí;uchile/ingenieria-civil-biotecnologia.json;uchile/ingenieria-civil-biotecnologia.csv;uchile/ingenieria-civil-biotecnologia.xlsx
+Universidad de Chile;Ingeniería Civil en Computación;;8;50;365;Sí;uchile/ingenieria-civil-computacion.json;uchile/ingenieria-civil-computacion.csv;uchile/ingenieria-civil-computacion.xlsx
+Universidad de Chile;Psicología;;5;42;288;Sí;uchile/psicologia.json;uchile/psicologia.csv;uchile/psicologia.xlsx
 Universidad de Concepción;Ingeniería Civil Informática;2025;10;53;318;No;udec/ingenieria-civil-informatica.json;udec/ingenieria-civil-informatica.csv;udec/ingenieria-civil-informatica.xlsx
 Universidad de Santiago de Chile;Ingeniería Civil en Informática;2026;10;52;312;No;usach/ingenieria-civil-informatica.json;usach/ingenieria-civil-informatica.csv;usach/ingenieria-civil-informatica.xlsx
