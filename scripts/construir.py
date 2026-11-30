@@ -271,7 +271,7 @@ def libro_global(docs) -> Workbook:
             cel.border = BORDE
             cel.alignment = Alignment(vertical="top", wrap_text=i in (1, 2))
             if i >= 8:
-                cel.hyperlink = f"catalogo/{v}"
+                cel.hyperlink = v
                 cel.font = Font(color="0563C1", underline="single", size=9)
         idx.row_dimensions[r].height = 30
     anchos(idx, [38, 42, 8, 11, 9, 8, 18, 52, 52, 52])
