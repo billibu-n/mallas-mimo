@@ -76,13 +76,25 @@
     $("#lista").setAttribute("aria-busy", "false");
   }
 
+  function carrerasDeLaUniversidad() {
+    var cuenta = {};
+    (estado.datos.mallas || []).forEach(function (m) {
+      if (estado.universidad && m.universidadId !== estado.universidad) return;
+      cuenta[m.carrera] = (cuenta[m.carrera] || 0) + 1;
+    });
+    return Object.keys(cuenta).sort(function (a, b) { return a.localeCompare(b, "es"); }).map(function (nombre) {
+      return { nombre: nombre, mallas: cuenta[nombre] };
+    });
+  }
+
   function opciones() {
     var us = (estado.datos.universidades || []).slice().sort(function (a, b) { return a.nombre.localeCompare(b.nombre, "es"); });
     $("#universidad").innerHTML = '<option value="">Todas</option>' + us.map(function (u) {
       return '<option value="' + esc(u.id) + '">' + esc(u.nombre) + " (" + u.mallas + ")</option>";
     }).join("");
     $("#universidad").value = estado.universidad;
-    var cs = (estado.datos.carreras || []).slice().sort(function (a, b) { return a.nombre.localeCompare(b.nombre, "es"); });
+    var cs = carrerasDeLaUniversidad();
+    if (estado.carrera && !cs.some(function (c) { return c.nombre === estado.carrera; })) estado.carrera = "";
     $("#carrera").innerHTML = '<option value="">Todas</option>' + cs.map(function (c) {
       return '<option value="' + esc(c.nombre) + '">' + esc(c.nombre) + " (" + c.mallas + ")</option>";
     }).join("");
@@ -145,6 +157,7 @@
     });
     $("#universidad").addEventListener("change", function (e) {
       estado.universidad = e.target.value;
+      opciones();
       pintar();
     });
     $("#carrera").addEventListener("change", function (e) {
