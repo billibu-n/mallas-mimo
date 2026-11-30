@@ -19,20 +19,38 @@
     "version": "Malla 2021",
     "semestres": 11,
     "jornada": "diurna",
-    "sctTotal": 354,
+    "sctTotal": 351,
     "completa": true,
     "cursos": 65,
     "creditosOficiales": true
   },
+  "etapas": [
+    {
+      "nombre": "Plan común",
+      "desde": 1,
+      "hasta": 4
+    },
+    {
+      "nombre": "Licenciatura",
+      "desde": 5,
+      "hasta": 8
+    },
+    {
+      "nombre": "Especialidad",
+      "desde": 9,
+      "hasta": 11
+    }
+  ],
   "fuente": {
     "url": "https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica",
     "url_alterna": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18",
+    "documento": "Malla Ingeniería Civil Mecánica, FCFM Universidad de Chile, junio 2026 (JPG aportado por el dueño del repositorio)",
     "consultado": "2026-11-30",
     "tipo": "oficial",
-    "nota": "Transcripción de la malla 2021 aportada por el dueño (imagen MallaCivilMecanica2021.jpg). La ficha oficial de la carrera y el catálogo Ucampus se usan como referencia; la imagen no se redistribuye. Los códigos FI-xx y ELE-xx son internos del catálogo: agrupan actividades de formación integral y electivos que la malla no individualiza."
+    "nota": "Transcripción literal de la malla oficial, semestre por semestre, con los requisitos tal como aparecen en cada tarjeta. Los códigos FI-xx y ELE-xx son internos del catálogo: agrupan actividades de formación integral y electivos que la malla no individualiza. La imagen no se redistribuye."
   },
   "licencia": "CC-BY-4.0",
-  "nota": "Malla completa de 11 semestres. Los requisitos se transcribieron de la propia malla; los créditos son SCT-Chile.",
+  "nota": "Malla de 11 semestres en tres etapas: plan común (I-IV), licenciatura (V-VIII) y especialidad (IX-XI). Los 351 SCT son la suma de las tarjetas de la malla; los exámenes de suficiencia de inglés no otorgan créditos. Los requisitos con alternativas (por ejemplo MA3701/IN3171/IN3701) se conservan en requisitos_texto y se reducen a los códigos que existen en esta malla.",
   "cursos": [
     {
       "codigo": "MA1001",
@@ -167,12 +185,12 @@
     },
     {
       "codigo": "FI-01",
-      "nombre": "Formación Integral DR/EH/FG/EL/FT",
+      "nombre": "Formación Integral DR/EH/FG/EI/FT",
       "semestre": 2,
       "sct": 3,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "Actividad de formación integral; la malla no individualiza el curso",
       "tipo": "formacion-integral",
       "area": "Formación integral"
     },
@@ -211,8 +229,8 @@
       "sct": 6,
       "requisitos": [
         "FI1100",
-        "MA1102",
-        "MA1002"
+        "MA1002",
+        "MA1102"
       ],
       "requisitos_o": [],
       "requisitos_texto": "",
@@ -225,8 +243,8 @@
       "semestre": 3,
       "sct": 6,
       "requisitos": [
-        "FI1100",
-        "MA1002"
+        "MA1002",
+        "FI1100"
       ],
       "requisitos_o": [],
       "requisitos_texto": "",
@@ -238,22 +256,14 @@
       "nombre": "Química",
       "semestre": 3,
       "sct": 6,
-      "requisitos": [],
-      "requisitos_o": [],
-      "requisitos_texto": "Sin requisitos",
-      "tipo": "obligatorio",
-      "area": "Química"
-    },
-    {
-      "codigo": "FI-02",
-      "nombre": "Formación Integral DR/EH/FG/EL/FT",
-      "semestre": 3,
-      "sct": 3,
-      "requisitos": [],
+      "requisitos": [
+        "FI1100",
+        "CC1002"
+      ],
       "requisitos_o": [],
       "requisitos_texto": "",
-      "tipo": "formacion-integral",
-      "area": "Formación integral"
+      "tipo": "obligatorio",
+      "area": "Química"
     },
     {
       "codigo": "MA2002",
@@ -290,7 +300,7 @@
       "requisitos": [
         "MA2001",
         "MA2601",
-        "FI2003"
+        "FI2001"
       ],
       "requisitos_o": [],
       "requisitos_texto": "",
@@ -299,19 +309,19 @@
     },
     {
       "codigo": "FI2004",
-      "codigo_alt": "IQ2212",
       "nombre": "Termodinámica / Termodinámica Química",
       "semestre": 4,
       "sct": 6,
       "requisitos": [
         "IQ2211",
-        "FI2001",
-        "MA2001"
+        "MA2001",
+        "FI2001"
       ],
       "requisitos_o": [],
       "requisitos_texto": "",
       "tipo": "obligatorio",
-      "area": "Física"
+      "area": "Física",
+      "codigo_alt": "IQ2212"
     },
     {
       "codigo": "CD2201",
@@ -319,7 +329,8 @@
       "semestre": 4,
       "sct": 3,
       "requisitos": [
-        "CD1201"
+        "CD1201",
+        "FI2003"
       ],
       "requisitos_o": [],
       "requisitos_texto": "",
@@ -327,17 +338,15 @@
       "area": "Innovación"
     },
     {
-      "codigo": "ME3130",
-      "nombre": "Mecánica Estática",
+      "codigo": "FI-02",
+      "nombre": "Formación Integral DR/EH/FG/EI/FT",
       "semestre": 4,
       "sct": 3,
-      "requisitos": [
-        "FI2001"
-      ],
+      "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
-      "tipo": "obligatorio",
-      "area": "Mecánica"
+      "requisitos_texto": "Actividad de formación integral; la malla no individualiza el curso",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
     },
     {
       "codigo": "MA3403",
@@ -354,8 +363,7 @@
     },
     {
       "codigo": "MA3701",
-      "codigo_alt": "IN3171",
-      "nombre": "Optimización / Modelamiento y Optimización",
+      "nombre": "Optimización / Modelamiento y Optimización / Optimización Matemática",
       "semestre": 5,
       "sct": 6,
       "requisitos": [
@@ -364,7 +372,8 @@
       "requisitos_o": [],
       "requisitos_texto": "",
       "tipo": "obligatorio",
-      "area": "Matemática"
+      "area": "Matemática",
+      "codigo_alt": "IN3171/MA3711"
     },
     {
       "codigo": "ME3110",
@@ -375,7 +384,7 @@
         "FI2004"
       ],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "FI2004/IQ2212",
       "tipo": "obligatorio",
       "area": "Mecánica"
     },
@@ -390,7 +399,7 @@
         "FI2004"
       ],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "MA2002, FI2003, (FI2004/IQ2212)",
       "tipo": "obligatorio",
       "area": "Mecánica"
     },
@@ -408,15 +417,17 @@
       "area": "Mecánica"
     },
     {
-      "codigo": "FI-03",
-      "nombre": "Formación Integral EH/FG",
+      "codigo": "ME3130",
+      "nombre": "Mecánica Estática",
       "semestre": 5,
       "sct": 3,
-      "requisitos": [],
+      "requisitos": [
+        "FI2001"
+      ],
       "requisitos_o": [],
       "requisitos_texto": "",
-      "tipo": "formacion-integral",
-      "area": "Formación integral"
+      "tipo": "obligatorio",
+      "area": "Mecánica"
     },
     {
       "codigo": "ME3250",
@@ -486,13 +497,13 @@
       "area": "Mecánica"
     },
     {
-      "codigo": "FI-04",
+      "codigo": "FI-03",
       "nombre": "Formación Integral EH/FG",
       "semestre": 6,
       "sct": 3,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "Actividad de formación integral; la malla no individualiza el curso",
       "tipo": "formacion-integral",
       "area": "Formación integral"
     },
@@ -502,11 +513,14 @@
       "semestre": 7,
       "sct": 6,
       "requisitos": [
-        "MA3701",
         "MA3403"
       ],
-      "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_o": [
+        [
+          "MA3701"
+        ]
+      ],
+      "requisitos_texto": "(MA3701/IN3171/IN3701), MA3403",
       "tipo": "obligatorio",
       "area": "Gestión"
     },
@@ -563,26 +577,30 @@
       "area": "Mecánica"
     },
     {
-      "codigo": "FI-05",
-      "nombre": "Formación Integral EH/FG",
+      "codigo": "EI1090",
+      "nombre": "Examen de Suficiencia en Inglés I",
       "semestre": 7,
-      "sct": 3,
+      "sct": 0,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
-      "tipo": "formacion-integral",
-      "area": "Formación integral"
+      "requisitos_texto": "Sin requisitos",
+      "tipo": "obligatorio",
+      "area": "Inglés"
     },
     {
-      "codigo": "ME4262",
-      "nombre": "Evaluación de Proyectos en Ingeniería",
+      "codigo": "IN3301",
+      "nombre": "Evaluación de Proyectos",
       "semestre": 8,
       "sct": 6,
       "requisitos": [
         "IN2201"
       ],
-      "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_o": [
+        [
+          "MA3403"
+        ]
+      ],
+      "requisitos_texto": "IN2201, (IN3141/MA3403/MA3401)",
       "tipo": "obligatorio",
       "area": "Gestión"
     },
@@ -632,8 +650,7 @@
       "semestre": 8,
       "sct": 3,
       "requisitos": [
-        "ME3220",
-        "ME4150"
+        "ME3220"
       ],
       "requisitos_o": [],
       "requisitos_texto": "",
@@ -641,13 +658,24 @@
       "area": "Mecánica"
     },
     {
-      "codigo": "FI-06",
+      "codigo": "FI-04",
       "nombre": "Formación Integral EH/FG",
       "semestre": 8,
       "sct": 3,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "Actividad de formación integral; la malla no individualiza el curso",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "FI-05",
+      "nombre": "Formación Integral de Especialidad",
+      "semestre": 8,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Actividad de formación integral de especialidad; la malla no individualiza el curso",
       "tipo": "formacion-integral",
       "area": "Formación integral"
     },
@@ -656,11 +684,16 @@
       "nombre": "Gestión de Operaciones",
       "semestre": 9,
       "sct": 6,
-      "requisitos": [
-        "MA3701"
+      "requisitos": [],
+      "requisitos_o": [
+        [
+          "MA3701"
+        ],
+        [
+          "MA3403"
+        ]
       ],
-      "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "(IN3171/IQ3111/MA3701), (IN3242/MA3403)",
       "tipo": "obligatorio",
       "area": "Gestión"
     },
@@ -670,7 +703,7 @@
       "semestre": 9,
       "sct": 6,
       "requisitos": [
-        "ME4262",
+        "IN3301",
         "ME4110"
       ],
       "requisitos_o": [],
@@ -684,8 +717,8 @@
       "semestre": 9,
       "sct": 6,
       "requisitos": [
-        "ME4240",
-        "ME4262"
+        "IN3301",
+        "ME4240"
       ],
       "requisitos_o": [],
       "requisitos_texto": "",
@@ -735,9 +768,20 @@
           "ME4160"
         ]
       ],
-      "requisitos_texto": "",
+      "requisitos_texto": "ME4110 / ME4130 / ME4140 / ME4150 / ME4160",
       "tipo": "practica",
       "area": "Práctica"
+    },
+    {
+      "codigo": "ME6908",
+      "nombre": "Introducción al Trabajo de Título",
+      "semestre": 10,
+      "sct": 3,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "270 créditos aprobados (CR 270)",
+      "tipo": "tesis",
+      "area": "Titulación"
     },
     {
       "codigo": "ME5210",
@@ -752,17 +796,6 @@
       "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Mecánica"
-    },
-    {
-      "codigo": "ME6908",
-      "nombre": "Introducción al Trabajo de Título",
-      "semestre": 10,
-      "sct": 3,
-      "requisitos": [],
-      "requisitos_o": [],
-      "requisitos_texto": "270 créditos aprobados (CR 270)",
-      "tipo": "tesis",
-      "area": "Titulación"
     },
     {
       "codigo": "ME5220",
@@ -798,7 +831,7 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "Electivo de especialidad; la malla no individualiza el curso",
       "tipo": "electivo",
       "area": "Electivo"
     },
@@ -809,9 +842,22 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "Electivo de especialidad; la malla no individualiza el curso",
       "tipo": "electivo",
       "area": "Electivo"
+    },
+    {
+      "codigo": "EI2090",
+      "nombre": "Examen de Suficiencia en Inglés II",
+      "semestre": 10,
+      "sct": 0,
+      "requisitos": [
+        "EI1090"
+      ],
+      "requisitos_o": [],
+      "requisitos_texto": "",
+      "tipo": "obligatorio",
+      "area": "Inglés"
     },
     {
       "codigo": "ME6909",
@@ -833,18 +879,18 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "Electivo de especialidad; la malla no individualiza el curso",
       "tipo": "electivo",
       "area": "Electivo"
     },
     {
-      "codigo": "FI-07",
+      "codigo": "FI-06",
       "nombre": "Formación Integral de Especialidad",
       "semestre": 11,
       "sct": 3,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "",
+      "requisitos_texto": "Actividad de formación integral de especialidad; la malla no individualiza el curso",
       "tipo": "formacion-integral",
       "area": "Formación integral"
     },
@@ -860,17 +906,6 @@
       "requisitos_texto": "",
       "tipo": "practica",
       "area": "Práctica"
-    },
-    {
-      "codigo": "EI2090",
-      "nombre": "Examen de Suficiencia en Inglés II",
-      "semestre": 11,
-      "sct": 0,
-      "requisitos": [],
-      "requisitos_o": [],
-      "requisitos_texto": "Sin requisitos",
-      "tipo": "obligatorio",
-      "area": "Inglés"
     }
   ],
   "archivo": "uchile/ingenieria-civil-mecanica-2021.json"

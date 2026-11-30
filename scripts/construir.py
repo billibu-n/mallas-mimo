@@ -143,13 +143,20 @@ def escribir_json(ruta: Path, doc) -> None:
 
 
 def requisitos_texto(c) -> str:
+    """Texto de requisitos para CSV y Excel.
+
+    Si la malla trae el requisito escrito a mano, ese texto manda: los códigos de
+    `requisitos`/`requisitos_o` son la versión evaluable por Mimo y pueden estar
+    reducidos a los cursos que existen en la propia malla.
+    """
+    literal = (c.get("requisitos_texto") or "").strip()
+    if literal:
+        return literal
     partes = []
     if c.get("requisitos"):
         partes.append(", ".join(c["requisitos"]))
     for grupo in c.get("requisitos_o", []):
         partes.append(" o ".join(grupo))
-    if c.get("requisitos_texto"):
-        partes.append(c["requisitos_texto"])
     return " · ".join(partes)
 
 

@@ -17,7 +17,7 @@ Catálogo estático de mallas universitarias chilenas, en JSON, CSV y Excel, pub
 | Universidad de Chile | Ingeniería Civil Eléctrica | v5 | 10 | 53 | 396 | completa |
 | Universidad de Chile | Ingeniería Civil Industrial | v5 | 9 | 49 | 358 | completa |
 | Universidad de Chile | Ingeniería Civil Matemática | v5 | 11 | 48 | 372 | completa |
-| Universidad de Chile | Ingeniería Civil Mecánica | 2021 | 11 | 65 | 354 | completa |
+| Universidad de Chile | Ingeniería Civil Mecánica | 2021 | 11 | 65 | 351 | completa |
 | Universidad de Chile | Ingeniería Civil Química | v5 | 10 | 57 | 384 | completa |
 | Universidad de Chile | Ingeniería Civil [Estructuras, Construcción y Geotecnia] | v5 | 8 | 59 | 371 | completa |
 | Universidad de Chile | Ingeniería Civil [Hidráulica, Sanitaria y Ambiental] | v5 | 9 | 59 | 371 | completa |
@@ -35,7 +35,7 @@ Las 12 mallas nuevas de la FCFM se transcriben de la **versión 5** del catálog
 
 ### Límites que conviene saber
 
-- **Ingeniería Civil Mecánica (UChile)** es la malla completa de la imagen 2021 aportada por el dueño del repositorio: 11 semestres, requisitos explícitos y actividades de formación integral y electivos agrupados con códigos internos `FI-xx` y `ELE-xx`.
+- **Ingeniería Civil Mecánica (UChile)** es la transcripción completa de la malla oficial (imagen de junio de 2026 aportada por el dueño del repositorio): 11 semestres en tres etapas —plan común I-IV, licenciatura V-VIII y especialidad IX-XI—, 65 entradas, 351 SCT, requisitos explícitos tarjeta por tarjeta y actividades de formación integral y electivos agrupados con códigos internos `FI-xx` y `ELE-xx`. Los requisitos con alternativas se guardan literales en `requisitos_texto` y, para que Mimo pueda evaluarlos, se reducen en `requisitos`/`requisitos_o` a los códigos que existen en la misma malla.
 - **Ingeniería Civil en Computación (UChile)** tiene 43 cursos con código y 7 entradas agregadas que representan los grupos de electivos, formación integral y núcleo de gestión de la malla de Título Profesional (50 entradas, 365 SCT). No son cursos individuales: agrupan los SCT que Ucampus no detalla.
 - **Psicología (UChile)** tiene 27 cursos con código y 15 bloques agregados (formación profesional, actividades prácticas, líneas, seminarios, práctica y transversal) que la malla lista sin individualizar (42 entradas, 288 SCT). Tampoco son cursos individuales.
 - **Los 12 planes nuevos de la FCFM** (Geofísica, Geología y las ingenierías civiles) tienen cursos, niveles y SCT oficiales, pero **no publican prerrequisitos**. Se dejan vacíos y `requisitos_texto` lo advierte.
@@ -57,7 +57,8 @@ Ninguna malla reemplaza a la malla oficial de la universidad. Si hay diferencias
   "nombre": "Ingeniería Civil Mecánica",
   "universidad": {"id": "uchile", "nombre": "Universidad de Chile", "sigla": "UChile", "pais": "Chile"},
   "carrera": {"nombre": "Ingeniería Civil Mecánica", "grado": "Licenciatura en Ciencias de la Ingeniería", "titulo": "Ingeniero Civil Mecánico"},
-  "plan": {"anio": 2021, "version": "Malla 2021", "semestres": 11, "jornada": "diurna", "sctTotal": 354, "creditosOficiales": true},
+  "plan": {"anio": 2021, "version": "Malla 2021", "semestres": 11, "jornada": "diurna", "sctTotal": 351, "creditosOficiales": true},
+  "etapas": [{"nombre": "Plan común", "desde": 1, "hasta": 4}, {"nombre": "Licenciatura", "desde": 5, "hasta": 8}, {"nombre": "Especialidad", "desde": 9, "hasta": 11}],
   "fuente": {"url": "https://...", "consultado": "2026-11-30", "tipo": "oficial", "nota": "..."},
   "licencia": "CC-BY-4.0",
   "cursos": [{
@@ -89,6 +90,8 @@ Campos de curso:
 | `requisitos_texto` | texto | requisito no ligado a un curso (por ejemplo, “270 créditos”) |
 | `tipo` | texto | `obligatorio`, `electivo`, `practica`, `tesis`, `formacion-integral`, `complementario` |
 | `area` | texto | agrupación para el CSV y el resumen |
+
+`plan` puede traer `etapas`: una lista de `{nombre, desde, hasta}` que describe los tramos de la malla (plan común, licenciatura, especialidad). Es informativa: Mimo dibuja por `semestre`.
 
 ### CSV
 
@@ -124,8 +127,9 @@ python3 scripts/exportar_mallapp.py \
 Se importó en `mallapp.cl/generar` y quedó con **65 cursos y 13 áreas**. Tres límites del
 formato de Mallapp: `directas` (horas presenciales) va en 0 porque la malla no las publica;
 `year` se calcula como `techo(semestre/2)`; y Mallapp no modela requisitos alternativos, así
-que `ME4901` usa la primera alternativa (`ME4110`). El requisito de 270 créditos de `ME6908`
-tampoco se puede expresar y queda sólo como nota en el JSON de origen.
+que se usa la primera alternativa de cada grupo (`ME4160 → MA3701`, `IN3301 → MA3403`,
+`IN4273 → MA3701` y `ME4901 → ME4110`). El requisito de 270 créditos de `ME6908` tampoco se
+puede expresar y queda sólo como nota en el JSON de origen.
 
 ## Estructura del repositorio
 
@@ -181,7 +185,7 @@ entradas agregadas, con su código interno y sus SCT.
 
 | Malla | Fuente |
 |---|---|
-| UChile · Ingeniería Civil Mecánica 2021 | [Ficha de la carrera](https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica) · [catálogo Ucampus](https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18) · imagen `MallaCivilMecanica2021.jpg` aportada por el dueño |
+| UChile · Ingeniería Civil Mecánica 2021 | [Ficha de la carrera](https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica) · [catálogo Ucampus](https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=18) · malla oficial en JPG (junio de 2026) aportada por el dueño del repositorio |
 | UChile · Ingeniería Civil en Computación | [Ucampus FCFM, plan 5](https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=41&c_plan=5) |
 | UChile · Psicología | [Ucampus FACSO, plan 7](https://ucampus.uchile.cl/m/facso_catalogo/mallas?carr_codigo=286) |
 | UChile · Título Profesional FCFM (12 planes) | [Catálogo por carrera](https://ucampus.uchile.cl/m/fcfm_catalogo/cursos_por_carreras), versión 5; cada JSON guarda su `carr_codigo` exacto en `fuente.url` |

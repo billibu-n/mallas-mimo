@@ -328,61 +328,61 @@ uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mec
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA1101;Introducción al Álgebra;1;6;;Sin requisitos;obligatorio;Matemática
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CC1002;Introducción a la Programación;2;6;;Sin requisitos;obligatorio;Computación
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;CD1100;obligatorio;Innovación
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-01;Formación Integral DR/EH/FG/EL/FT;2;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-01;Formación Integral DR/EH/FG/EI/FT;2;3;;"Actividad de formación integral; la malla no individualiza el curso";formacion-integral;Formación integral
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI1100;Introducción a la Física Moderna;2;6;;FI1000, MA1101, MA1001;obligatorio;Física
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA1002;Cálculo Diferencial e Integral;2;6;;MA1001;obligatorio;Matemática
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA1102;Álgebra Lineal;2;6;;MA1101;obligatorio;Matemática
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-02;Formación Integral DR/EH/FG/EL/FT;3;3;;;formacion-integral;Formación integral
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2001;Mecánica;3;6;;FI1100, MA1102, MA1002;obligatorio;Física
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2003;Métodos Experimentales;3;6;;FI1100, MA1002;obligatorio;Física
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IQ2211;Química;3;6;;Sin requisitos;obligatorio;Química
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2001;Mecánica;3;6;;FI1100, MA1002, MA1102;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2003;Métodos Experimentales;3;6;;MA1002, FI1100;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IQ2211;Química;3;6;;FI1100, CC1002;obligatorio;Química
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA2001;Cálculo en Varias Variables;3;6;;MA1002, MA1102;obligatorio;Matemática
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;MA1002, MA1102;obligatorio;Matemática
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CD2201;Módulo Interdisciplinario;4;3;;CD1201;obligatorio;Innovación
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2002;Electromagnetismo;4;6;;MA2001, MA2601, FI2003;obligatorio;Física
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2004;Termodinámica / Termodinámica Química;4;6;;IQ2211, FI2001, MA2001;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;CD2201;Módulo Interdisciplinario;4;3;;CD1201, FI2003;obligatorio;Innovación
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-02;Formación Integral DR/EH/FG/EI/FT;4;3;;"Actividad de formación integral; la malla no individualiza el curso";formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2002;Electromagnetismo;4;6;;MA2001, MA2601, FI2001;obligatorio;Física
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI2004;Termodinámica / Termodinámica Química;4;6;;IQ2211, MA2001, FI2001;obligatorio;Física
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IN2201;Economía;4;6;;MA2001;obligatorio;Gestión
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;MA2001, MA2601;obligatorio;Matemática
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3130;Mecánica Estática;4;3;;FI2001;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-03;Formación Integral EH/FG;5;3;;;formacion-integral;Formación integral
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA3403;Probabilidades y Estadística;5;6;;MA2001;obligatorio;Matemática
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA3701;Optimización / Modelamiento y Optimización;5;6;;MA2002;obligatorio;Matemática
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3110;Ciencia de los Materiales;5;6;;FI2004;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;MA3701;Optimización / Modelamiento y Optimización / Optimización Matemática;5;6;;MA2002;obligatorio;Matemática
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3110;Ciencia de los Materiales;5;6;;FI2004/IQ2212;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3120;Dibujo Mecánico;5;3;;CD2201;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3140;Mecánica de Fluidos;5;6;;MA2002, FI2003, FI2004;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-04;Formación Integral EH/FG;6;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3130;Mecánica Estática;5;3;;FI2001;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3140;Mecánica de Fluidos;5;6;;MA2002, FI2003, (FI2004/IQ2212);obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-03;Formación Integral EH/FG;6;3;;"Actividad de formación integral; la malla no individualiza el curso";formacion-integral;Formación integral
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3210;Materiales para la Ingeniería;6;6;;ME3110;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3220;Taller Mecánico;6;3;;ME3120;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3230;Mecánica de Sólidos;6;6;;ME3130, MA2002;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3240;Termotecnia;6;6;;ME3140;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME3250;Cinemática y Dinámica de Mecanismos;6;6;;MA2601, FI2001;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-05;Formación Integral EH/FG;7;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;EI1090;Examen de Suficiencia en Inglés I;7;0;;Sin requisitos;obligatorio;Inglés
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4110;Procesos de Manufactura;7;6;;ME3210;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4130;Vibraciones Mecánicas;7;6;;ME3230;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4140;Transferencia de Calor;7;6;;ME3240;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4150;Automatización y Control;7;6;;ME3250;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4160;Gestión de Activos Físicos;7;6;;MA3701, MA3403;obligatorio;Gestión
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-06;Formación Integral EH/FG;8;3;;;formacion-integral;Formación integral
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4220;Planos de Ingeniería;8;3;;ME3220, ME4150;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4160;Gestión de Activos Físicos;7;6;;(MA3701/IN3171/IN3701), MA3403;obligatorio;Gestión
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-04;Formación Integral EH/FG;8;3;;"Actividad de formación integral; la malla no individualiza el curso";formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-05;Formación Integral de Especialidad;8;3;;"Actividad de formación integral de especialidad; la malla no individualiza el curso";formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IN3301;Evaluación de Proyectos;8;6;;IN2201, (IN3141/MA3403/MA3401);obligatorio;Gestión
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4220;Planos de Ingeniería;8;3;;ME3220;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4230;Elementos de Máquinas;8;6;;ME3230;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4240;Máquinas;8;6;;ME4140;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4250;Mecatrónica;8;3;;FI2002, ME4150;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4262;Evaluación de Proyectos en Ingeniería;8;6;;IN2201;obligatorio;Gestión
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IN4273;Gestión de Operaciones;9;6;;MA3701;obligatorio;Gestión
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4901;Práctica Profesional I;9;7;;ME4110 o ME4130 o ME4140 o ME4150 o ME4160;practica;Práctica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5110;Proyecto en Materiales y Manufactura;9;6;;ME4262, ME4110;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;IN4273;Gestión de Operaciones;9;6;;(IN3171/IQ3111/MA3701), (IN3242/MA3403);obligatorio;Gestión
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME4901;Práctica Profesional I;9;7;;ME4110 / ME4130 / ME4140 / ME4150 / ME4160;practica;Práctica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5110;Proyecto en Materiales y Manufactura;9;6;;IN3301, ME4110;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5120;Diseño de Sistemas Mecánicos;9;6;;ME4130, ME4220, ME4230;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5140;Ingeniería en Termofluidos;9;6;;ME4240, ME4262;obligatorio;Mecánica
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5140;Ingeniería en Termofluidos;9;6;;IN3301, ME4240;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5150;Robótica;9;6;;ME4150;obligatorio;Mecánica
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-01;Electivo de Especialidad;10;6;;;electivo;Electivo
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-02;Electivo de Especialidad;10;6;;;electivo;Electivo
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;EI2090;Examen de Suficiencia en Inglés II;10;0;;EI1090;obligatorio;Inglés
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-01;Electivo de Especialidad;10;6;;"Electivo de especialidad; la malla no individualiza el curso";electivo;Electivo
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-02;Electivo de Especialidad;10;6;;"Electivo de especialidad; la malla no individualiza el curso";electivo;Electivo
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5210;Manufactura Avanzada;10;6;;IN4273, ME4110;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5220;Proyecto en Ingeniería Mecánica;10;6;;ME5120, ME5140;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5240;Laboratorio de Energía;10;3;;ME4240;obligatorio;Mecánica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME6908;Introducción al Trabajo de Título;10;3;;270 créditos aprobados (CR 270);tesis;Titulación
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;EI2090;Examen de Suficiencia en Inglés II;11;0;;Sin requisitos;obligatorio;Inglés
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-03;Electivo de Especialidad;11;6;;;electivo;Electivo
-uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-07;Formación Integral de Especialidad;11;3;;;formacion-integral;Formación integral
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ELE-03;Electivo de Especialidad;11;6;;"Electivo de especialidad; la malla no individualiza el curso";electivo;Electivo
+uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;FI-06;Formación Integral de Especialidad;11;3;;"Actividad de formación integral de especialidad; la malla no individualiza el curso";formacion-integral;Formación integral
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME5902;Práctica Profesional II;11;14;;ME4901;practica;Práctica
 uchile-ingenieria-civil-mecanica-2021;Universidad de Chile;Ingeniería Civil Mecánica;ME6909;Trabajo de Título;11;21;;ME6908;tesis;Titulación
 uchile-ingenieria-civil-quimica;Universidad de Chile;Ingeniería Civil Química;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
