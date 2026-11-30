@@ -19,8 +19,10 @@
     "version": "7",
     "semestres": 5,
     "jornada": "diurna",
-    "sctTotal": 130,
-    "cursos": 27,
+    "sctTotal": 288,
+    "completa": true,
+    "nota": "Incluye las actividades, líneas y seminarios que la malla lista como bloques agregados; no son cursos individuales. La fuente no publica prerrequisitos.",
+    "cursos": 42,
     "creditosOficiales": true
   },
   "fuente": {
@@ -30,7 +32,7 @@
     "nota": "Solo cursos con código de la malla oficial. Quedan fuera las actividades genéricas (formación profesional, prácticas, seminarios, líneas y optativos) que la fuente no individualiza."
   },
   "licencia": "CC-BY-4.0",
-  "nota": "Malla parcial: 27 cursos con código; no representa la totalidad de los créditos de la carrera.",
+  "nota": "Malla completa a nivel de plan; los bloques agregados no son cursos individuales.",
   "cursos": [
     {
       "codigo": "PSI001",
@@ -328,6 +330,171 @@
       "requisitos_texto": "No publicado en la malla de origen",
       "tipo": "obligatorio",
       "area": "Psicología"
+    },
+    {
+      "codigo": "PSI-FP",
+      "nombre": "Formación Profesional",
+      "semestre": 2,
+      "sct": 24,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "obligatorio",
+      "area": "Formación profesional"
+    },
+    {
+      "codigo": "PSI-AP",
+      "nombre": "Actividades Prácticas",
+      "semestre": 3,
+      "sct": 36,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "practica",
+      "area": "Práctica"
+    },
+    {
+      "codigo": "PSI-AD",
+      "nombre": "Artístico/Deportivo",
+      "semestre": 3,
+      "sct": 2,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "PSI-DC",
+      "nombre": "Desarrollo de Competencias de Diagnóstico y Evaluación",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "obligatorio",
+      "area": "Formación profesional"
+    },
+    {
+      "codigo": "PSI-FG",
+      "nombre": "Formación General",
+      "semestre": 3,
+      "sct": 2,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "PSI-ING",
+      "nombre": "Inglés",
+      "semestre": 3,
+      "sct": 12,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "obligatorio",
+      "area": "Inglés"
+    },
+    {
+      "codigo": "PSI-LC",
+      "nombre": "Línea Clínica y Salud Mental",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "electivo",
+      "area": "Línea"
+    },
+    {
+      "codigo": "PSI-LE",
+      "nombre": "Línea Psicología Educacional",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "electivo",
+      "area": "Línea"
+    },
+    {
+      "codigo": "PSI-LJ",
+      "nombre": "Línea Psicología Jurídica",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "electivo",
+      "area": "Línea"
+    },
+    {
+      "codigo": "PSI-LS",
+      "nombre": "Línea Psicología Social Comunitaria",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "electivo",
+      "area": "Línea"
+    },
+    {
+      "codigo": "PSI-LT",
+      "nombre": "Línea Psicología del Trabajo y las Organizaciones",
+      "semestre": 3,
+      "sct": 4,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "electivo",
+      "area": "Línea"
+    },
+    {
+      "codigo": "PSI-PP",
+      "nombre": "Práctica Profesional",
+      "semestre": 3,
+      "sct": 28,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "practica",
+      "area": "Práctica"
+    },
+    {
+      "codigo": "PSI-SG",
+      "nombre": "Seminario de Grado",
+      "semestre": 3,
+      "sct": 14,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "tesis",
+      "area": "Titulación"
+    },
+    {
+      "codigo": "PSI-SP",
+      "nombre": "Seminario de Práctica",
+      "semestre": 3,
+      "sct": 8,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "practica",
+      "area": "Práctica"
+    },
+    {
+      "codigo": "PSI-TR",
+      "nombre": "Transversal FACSO",
+      "semestre": 3,
+      "sct": 8,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
     }
   ],
   "archivo": "uchile/psicologia.json"

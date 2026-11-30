@@ -20,7 +20,9 @@
     "semestres": 10,
     "jornada": "diurna",
     "sctTotal": null,
-    "sctTotalEstimado": 318
+    "sctTotalEstimado": 318,
+    "completa": false,
+    "nota": "Malla de referencia: cursos y semestres completos, pero sin códigos, SCT ni prerrequisitos oficiales."
   },
   "fuente": {
     "url": "https://fi.udec.cl/pregrado/ingenieria-civil-informatica/malla/",

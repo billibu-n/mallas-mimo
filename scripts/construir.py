@@ -358,6 +358,8 @@ def construir() -> int:
             ("cursos", len(d["cursos"])), ("sctTotal", d["plan"].get("sctTotal")),
             ("sctTotalEstimado", d["plan"].get("sctTotalEstimado")),
             ("creditosOficiales", bool(d["plan"].get("creditosOficiales"))),
+            ("completa", bool(d["plan"].get("completa", True))),
+            ("notaPlan", d["plan"].get("nota", "")),
             ("archivo", d["archivo"]), ("csv", d["archivo"].replace(".json", ".csv")),
             ("xlsx", d["archivo"].replace(".json", ".xlsx")),
             ("fuente", {"url": d["fuente"].get("url", ""), "tipo": d["fuente"].get("tipo", "")}),

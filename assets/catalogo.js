@@ -47,17 +47,18 @@
 
   function tarjeta(m) {
     var estimado = !m.creditosOficiales;
+    var referencia = m.completa === false;
     var sctTxt = num.format(sct(m)) + " SCT" + (estimado ? " (est.)" : "");
     return '<article class="malla">' +
       '<div class="malla__top"><div><h2>' + esc(m.carrera) + '</h2>' +
       '<p class="malla__uni">' + esc(m.universidad) + '</p></div>' +
-      '<span class="pill">' + esc(m.anio || "s/a") + '</span></div>' +
+      '<span class="pill' + (referencia ? ' pill--ref' : '') + '">' + (referencia ? "Referencia" : esc(m.anio || "s/a")) + '</span></div>' +
       '<ul class="malla__meta">' +
       '<li><b>' + esc(m.semestres) + '</b> semestres</li>' +
       '<li><b>' + esc(m.cursos) + '</b> cursos</li>' +
       '<li><b>' + esc(sctTxt) + '</b></li>' +
       '</ul>' +
-      '<p class="malla__fuente">Fuente: ' + esc(m.fuente && m.fuente.url ? m.fuente.url.replace(/^https?:\/\//, "").split("/")[0] : "oficial") + (estimado ? " · créditos estimados" : " · créditos oficiales") + '</p>' +
+      '<p class="malla__fuente">Fuente: ' + esc(m.fuente && m.fuente.url ? m.fuente.url.replace(/^https?:\/\//, "").split("/")[0] : "oficial") + (referencia ? " · malla de referencia" : (estimado ? " · créditos estimados" : " · créditos oficiales")) + '</p>' +
       '<div class="malla__acciones">' +
       '<a class="boton principal" href="' + esc(m.archivo) + '" download>JSON</a>' +
       '<a class="boton" href="' + esc(m.csv) + '" download>CSV</a>' +

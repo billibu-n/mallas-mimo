@@ -14,11 +14,15 @@ MA1002;Cálculo Diferencial e Integral;2;6;;;obligatorio;Matemática
 MA1102;Álgebra Lineal;2;6;;;obligatorio;Matemática
 CC3001;Algoritmos y Estructuras de Datos;3;6;;;obligatorio;Computación
 CC3101;Matemáticas Discretas para la Computación;3;6;;;obligatorio;Computación
+ELE-ING-01;Electivos de Ingeniería (36 SCT);3;36;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+ELE-LIC-01;Electivos de Licenciatura (24 SCT);3;24;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+FI-ESP-01;Formación Integral de Especialidad Computación;3;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
 FI2001;Mecánica;3;6;;;obligatorio;Física
 FI2003;Métodos Experimentales;3;6;;;obligatorio;Física
 IQ2211;Química;3;6;;;obligatorio;Química
 MA2001;Cálculo en Varias Variables;3;6;;;obligatorio;Matemática
 MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;;obligatorio;Matemática
+NUC-01;Núcleo de Gestión para Ingenieros;3;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Gestión
 CC3002;Metodologías de Diseño y Programación;4;6;;;obligatorio;Computación
 CC3102;Teoría de la Computación;4;6;;;obligatorio;Computación
 CC3201;Bases de Datos;4;6;;;obligatorio;Computación
@@ -26,6 +30,7 @@ CC3301;Programación de Software de Sistemas;4;6;;;obligatorio;Computación
 CC3501;Modelación y Computación Gráfica para Ingenieros;4;6;;;obligatorio;Computación
 CC5205;Minería de Datos;4;6;;;obligatorio;Computación
 CD2201;Módulo Interdisciplinario;4;3;;;obligatorio;Innovación
+FI-LIC-01;Formación Integral de Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
 FI2002;Electromagnetismo;4;6;;;obligatorio;Física
 IN2201;Economía;4;6;;;obligatorio;Gestión
 MA2002;Cálculo Avanzado y Aplicaciones;4;6;;;obligatorio;Matemática
@@ -35,6 +40,8 @@ CC4102;Diseño y Análisis de Algoritmos;5;6;;;obligatorio;Computación
 CC4302;Sistemas Operativos;5;6;;;obligatorio;Computación
 CC4401;Ingeniería de Software;5;6;;;obligatorio;Computación
 CC4901;Práctica Profesional I;5;7;;;practica;Práctica
+FI-GEN-01;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+FI2004;Termodinámica / Termodinámica Química;5;6;;"Curso de la malla; código alternativo IQ2212";obligatorio;Física
 CC4303;Redes;6;6;;;obligatorio;Computación
 CC4402;Formulación, Evaluación y Gestión de Proyectos;6;6;;;obligatorio;Gestión
 CC5901;Práctica Profesional II;6;7;;;practica;Práctica

@@ -1,6 +1,6 @@
 ﻿universidad;carrera;anio;semestres;cursos;sct_total;creditos_oficiales;json;csv;xlsx
 Universidad de Chile;Ingeniería Civil Mecánica;2021;11;65;354;Sí;uchile/ingenieria-civil-mecanica-2021.json;uchile/ingenieria-civil-mecanica-2021.csv;uchile/ingenieria-civil-mecanica-2021.xlsx
-Universidad de Chile;Ingeniería Civil en Computación;2023;8;43;275;Sí;uchile/ingenieria-civil-computacion.json;uchile/ingenieria-civil-computacion.csv;uchile/ingenieria-civil-computacion.xlsx
-Universidad de Chile;Psicología;2024;5;27;130;Sí;uchile/psicologia.json;uchile/psicologia.csv;uchile/psicologia.xlsx
+Universidad de Chile;Ingeniería Civil en Computación;2023;8;50;365;Sí;uchile/ingenieria-civil-computacion.json;uchile/ingenieria-civil-computacion.csv;uchile/ingenieria-civil-computacion.xlsx
+Universidad de Chile;Psicología;2024;5;42;288;Sí;uchile/psicologia.json;uchile/psicologia.csv;uchile/psicologia.xlsx
 Universidad de Concepción;Ingeniería Civil Informática;2025;10;53;318;No;udec/ingenieria-civil-informatica.json;udec/ingenieria-civil-informatica.csv;udec/ingenieria-civil-informatica.xlsx
 Universidad de Santiago de Chile;Ingeniería Civil en Informática;2026;10;52;312;No;usach/ingenieria-civil-informatica.json;usach/ingenieria-civil-informatica.csv;usach/ingenieria-civil-informatica.xlsx

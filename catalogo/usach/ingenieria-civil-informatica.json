@@ -21,6 +21,8 @@
     "jornada": "diurna",
     "sctTotal": null,
     "sctTotalEstimado": 312,
+    "completa": false,
+    "nota": "Malla de referencia: cursos y semestres completos, pero sin códigos, SCT ni prerrequisitos oficiales.",
     "cursos": 52,
     "creditosOficiales": false
   },

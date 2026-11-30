@@ -19,8 +19,10 @@
     "version": "5",
     "semestres": 8,
     "jornada": "diurna",
-    "sctTotal": 275,
-    "cursos": 43,
+    "sctTotal": 365,
+    "completa": true,
+    "nota": "Incluye los grupos de electivos y formación integral de la malla de Título Profesional como entradas agregadas (no son cursos individuales). La fuente no publica los prerrequisitos por curso.",
+    "cursos": 50,
     "creditosOficiales": true
   },
   "fuente": {
@@ -503,6 +505,83 @@
       "requisitos_texto": "",
       "tipo": "tesis",
       "area": "Titulación"
+    },
+    {
+      "codigo": "NUC-01",
+      "nombre": "Núcleo de Gestión para Ingenieros",
+      "semestre": 3,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "obligatorio",
+      "area": "Gestión"
+    },
+    {
+      "codigo": "FI-ESP-01",
+      "nombre": "Formación Integral de Especialidad Computación",
+      "semestre": 3,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "ELE-ING-01",
+      "nombre": "Electivos de Ingeniería (36 SCT)",
+      "semestre": 3,
+      "sct": 36,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "electivo",
+      "area": "Electivo"
+    },
+    {
+      "codigo": "ELE-LIC-01",
+      "nombre": "Electivos de Licenciatura (24 SCT)",
+      "semestre": 3,
+      "sct": 24,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "electivo",
+      "area": "Electivo"
+    },
+    {
+      "codigo": "FI-LIC-01",
+      "nombre": "Formación Integral de Licenciatura (FG/EH)",
+      "semestre": 4,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
+    },
+    {
+      "codigo": "FI2004",
+      "nombre": "Termodinámica / Termodinámica Química",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Curso de la malla; código alternativo IQ2212",
+      "tipo": "obligatorio",
+      "area": "Física"
+    },
+    {
+      "codigo": "FI-GEN-01",
+      "nombre": "Formación Integral (FG/EH/EI/DR/FT)",
+      "semestre": 5,
+      "sct": 6,
+      "requisitos": [],
+      "requisitos_o": [],
+      "requisitos_texto": "Grupo de requisitos de la malla; no es un curso individual",
+      "tipo": "formacion-integral",
+      "area": "Formación integral"
     }
   ],
   "archivo": "uchile/ingenieria-civil-computacion.json"

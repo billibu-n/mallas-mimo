@@ -79,11 +79,15 @@ uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Co
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA1102;Álgebra Lineal;2;6;;;obligatorio;Matemática
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3001;Algoritmos y Estructuras de Datos;3;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3101;Matemáticas Discretas para la Computación;3;6;;;obligatorio;Computación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;ELE-ING-01;Electivos de Ingeniería (36 SCT);3;36;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;ELE-LIC-01;Electivos de Licenciatura (24 SCT);3;24;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI-ESP-01;Formación Integral de Especialidad Computación;3;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI2001;Mecánica;3;6;;;obligatorio;Física
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI2003;Métodos Experimentales;3;6;;;obligatorio;Física
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;IQ2211;Química;3;6;;;obligatorio;Química
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA2001;Cálculo en Varias Variables;3;6;;;obligatorio;Matemática
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;;obligatorio;Matemática
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;NUC-01;Núcleo de Gestión para Ingenieros;3;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Gestión
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3002;Metodologías de Diseño y Programación;4;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3102;Teoría de la Computación;4;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3201;Bases de Datos;4;6;;;obligatorio;Computación
@@ -91,6 +95,7 @@ uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Co
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC3501;Modelación y Computación Gráfica para Ingenieros;4;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC5205;Minería de Datos;4;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CD2201;Módulo Interdisciplinario;4;3;;;obligatorio;Innovación
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI-LIC-01;Formación Integral de Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI2002;Electromagnetismo;4;6;;;obligatorio;Física
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;IN2201;Economía;4;6;;;obligatorio;Gestión
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;;obligatorio;Matemática
@@ -100,6 +105,8 @@ uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Co
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4302;Sistemas Operativos;5;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4401;Ingeniería de Software;5;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4901;Práctica Profesional I;5;7;;;practica;Práctica
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI-GEN-01;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;FI2004;Termodinámica / Termodinámica Química;5;6;;"Curso de la malla; código alternativo IQ2212";obligatorio;Física
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4303;Redes;6;6;;;obligatorio;Computación
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC4402;Formulación, Evaluación y Gestión de Proyectos;6;6;;;obligatorio;Gestión
 uchile-ingenieria-civil-computacion;Universidad de Chile;Ingeniería Civil en Computación;CC5901;Práctica Profesional II;6;7;;;practica;Práctica
@@ -112,11 +119,26 @@ uchile-psicologia;Universidad de Chile;Psicología;PSI002;Psicología;1;5;;No pu
 uchile-psicologia;Universidad de Chile;Psicología;PSI003;Métodos de la Investigación Social;1;5;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI004;Historia Social de Chile;1;5;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI005;Psicobiología;1;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI-FP;Formación Profesional;2;24;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Formación profesional
 uchile-psicologia;Universidad de Chile;Psicología;PSI006;Epistemología de las Ciencias Sociales;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI007;Psicología de la Personalidad;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI008;Procesos Psicológicos Básicos;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI009;Estadística 1;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI010;Procesos Básicos de Aprendizaje;2;5;;No publicado en la malla de origen;obligatorio;Psicología
+uchile-psicologia;Universidad de Chile;Psicología;PSI-AD;Artístico/Deportivo;3;2;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-psicologia;Universidad de Chile;Psicología;PSI-AP;Actividades Prácticas;3;36;;"Grupo de requisitos de la malla; no es un curso individual";practica;Práctica
+uchile-psicologia;Universidad de Chile;Psicología;PSI-DC;Desarrollo de Competencias de Diagnóstico y Evaluación;3;4;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Formación profesional
+uchile-psicologia;Universidad de Chile;Psicología;PSI-FG;Formación General;3;2;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+uchile-psicologia;Universidad de Chile;Psicología;PSI-ING;Inglés;3;12;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Inglés
+uchile-psicologia;Universidad de Chile;Psicología;PSI-LC;Línea Clínica y Salud Mental;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+uchile-psicologia;Universidad de Chile;Psicología;PSI-LE;Línea Psicología Educacional;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+uchile-psicologia;Universidad de Chile;Psicología;PSI-LJ;Línea Psicología Jurídica;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+uchile-psicologia;Universidad de Chile;Psicología;PSI-LS;Línea Psicología Social Comunitaria;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+uchile-psicologia;Universidad de Chile;Psicología;PSI-LT;Línea Psicología del Trabajo y las Organizaciones;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+uchile-psicologia;Universidad de Chile;Psicología;PSI-PP;Práctica Profesional;3;28;;"Grupo de requisitos de la malla; no es un curso individual";practica;Práctica
+uchile-psicologia;Universidad de Chile;Psicología;PSI-SG;Seminario de Grado;3;14;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+uchile-psicologia;Universidad de Chile;Psicología;PSI-SP;Seminario de Práctica;3;8;;"Grupo de requisitos de la malla; no es un curso individual";practica;Práctica
+uchile-psicologia;Universidad de Chile;Psicología;PSI-TR;Transversal FACSO;3;8;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
 uchile-psicologia;Universidad de Chile;Psicología;PSI011;Teorías y Sistemas Psicológicos;3;4;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI012;Psicopatología;3;4;;No publicado en la malla de origen;obligatorio;Psicología
 uchile-psicologia;Universidad de Chile;Psicología;PSI013;Psicología del Desarrollo 1;3;5;;No publicado en la malla de origen;obligatorio;Psicología

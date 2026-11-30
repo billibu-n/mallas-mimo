@@ -20,7 +20,9 @@
     "semestres": 10,
     "jornada": "diurna",
     "sctTotal": null,
-    "sctTotalEstimado": 312
+    "sctTotalEstimado": 312,
+    "completa": false,
+    "nota": "Malla de referencia: cursos y semestres completos, pero sin códigos, SCT ni prerrequisitos oficiales."
   },
   "fuente": {
     "url": "https://informatica.usach.cl/wp-content/uploads/2026/10/16113_ING-CIVIL-INFORMATICA-PLAN-COMUN_.pdf",

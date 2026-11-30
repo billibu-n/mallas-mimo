@@ -19,7 +19,8 @@
     "version": "Malla 2021",
     "semestres": 11,
     "jornada": "diurna",
-    "sctTotal": 354
+    "sctTotal": 354,
+    "completa": true
   },
   "fuente": {
     "url": "https://ingcivil.uchile.cl/carreras/4976/ingenieria-civil-mecanica",

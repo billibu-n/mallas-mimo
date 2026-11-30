@@ -9,23 +9,25 @@ Catálogo estático de mallas universitarias chilenas, en JSON, CSV y Excel, pub
 
 ## Qué hay en esta primera versión
 
-| Universidad | Carrera | Plan | Semestres | Cursos | SCT | Créditos |
+| Universidad | Carrera | Plan | Semestres | Entradas | SCT | Calidad |
 |---|---|---|---:|---:|---:|---|
-| Universidad de Chile | Ingeniería Civil Mecánica | 2021 | 11 | 65 | 354 | oficiales |
-| Universidad de Chile | Ingeniería Civil en Computación | 2023 (v5) | 8 | 43 | 275 | oficiales |
-| Universidad de Chile | Psicología | 2024 (v7) | 5 | 27 | 130 | oficiales, malla parcial |
-| Universidad de Concepción | Ingeniería Civil Informática | 2025 | 10 | 53 | 318 | estimados |
-| Universidad de Santiago de Chile | Ingeniería Civil en Informática | 2026 | 10 | 52 | 312 | estimados |
+| Universidad de Chile | Ingeniería Civil Mecánica | 2021 | 11 | 65 | 354 | completa |
+| Universidad de Chile | Ingeniería Civil en Computación | 2023 (v5) | 8 | 50 | 365 | completa |
+| Universidad de Chile | Psicología | 2024 (v7) | 5 | 42 | 288 | completa |
+| Universidad de Concepción | Ingeniería Civil Informática | 2025 | 10 | 53 | 318 | referencia |
+| Universidad de Santiago de Chile | Ingeniería Civil en Informática | 2026 | 10 | 52 | 312 | referencia |
 
 Esta es una **muestra mínima representativa**, no un censo. Se eligieron tres universidades y cuatro carreras para probar el catálogo, los filtros y la importación. La idea es ampliarla con nuevos planes y universidades; el procedimiento está en [Cómo agregar una malla](#cómo-agregar-una-malla).
 
 ### Límites que conviene saber
 
 - **Ingeniería Civil Mecánica (UChile)** es la malla completa de la imagen 2021 aportada por el dueño del repositorio: 11 semestres, requisitos explícitos y actividades de formación integral y electivos agrupados con códigos internos `FI-xx` y `ELE-xx`.
-- **Ingeniería Civil en Computación (UChile)** incluye solo los 43 cursos obligatorios con código. La fuente oficial no publica los prerrequisitos por curso y no se incluyen electivos ni formación integral.
-- **Psicología (UChile)** incluye solo los 27 cursos con código. Quedan fuera las actividades genéricas (formación profesional, prácticas, seminarios, líneas y optativos) que la malla no individualiza; por eso los 130 SCT no son el total de la carrera.
-- **UdeC y USACH** publican la malla como PDF con nombres y semestres, pero **sin códigos de curso ni créditos SCT**. Los códigos `UDEC-ICI-xx` y `USACH-ICI-xx` son internos de este catálogo y los 6 SCT por curso son una **estimación**, marcada como tal en el JSON (`sct: null`, `sct_estimado: 6`) y en el Excel.
-- Ninguna malla reemplaza a la malla oficial de la universidad. Si hay diferencias, manda la fuente oficial.
+- **Ingeniería Civil en Computación (UChile)** tiene 43 cursos con código y 7 entradas agregadas que representan los grupos de electivos, formación integral y núcleo de gestión de la malla de Título Profesional (50 entradas, 365 SCT). No son cursos individuales: agrupan los SCT que Ucampus no detalla.
+- **Psicología (UChile)** tiene 27 cursos con código y 15 bloques agregados (formación profesional, actividades prácticas, líneas, seminarios, práctica y transversal) que la malla lista sin individualizar (42 entradas, 288 SCT). Tampoco son cursos individuales.
+- **UdeC y USACH** publican la malla como PDF con nombres y semestres, pero **sin códigos de curso ni créditos SCT**. Los códigos `UDEC-ICI-xx` y `USACH-ICI-xx` son internos de este catálogo y los 6 SCT por curso son una **estimación**. Se marcan como **referencia** (`"completa": false`) y el Excel lo advierte.
+- Las entradas agregadas usan códigos internos (`ELE-*`, `FI-*`, `PSI-*`) y un campo `requisitos_texto` que aclara que no son cursos individuales. Sirven para que el total de SCT del plan cuadre y para que Mimo dibuje el bloque; si la universidad publica el detalle, se reemplazan por los cursos reales.
+
+Ninguna malla reemplaza a la malla oficial de la universidad. Si hay diferencias, manda la fuente oficial.
 
 ## Formato
 
@@ -131,6 +133,11 @@ La vista **Malla → Catálogo** lista el índice, filtra por universidad y carr
 La importación descarga el JSON, lo convierte al esquema `mimo.malla` documentado en [`docs/ESQUEMA.md`](https://github.com/billibu-n/Mimo/blob/t/beta-10/docs/ESQUEMA.md) y reemplaza la malla actual después de confirmar y de guardar un respaldo, igual que la importación desde archivo.
 
 ## Fuentes oficiales
+
+Para los planes de la FCFM se usó la sección **Título Profesional** del
+[catálogo de cursos por carrera](https://ucampus.uchile.cl/m/fcfm_catalogo/cursos_por_carreras).
+Los grupos de electivos y formación integral que Ucampus no individualiza se representan como
+entradas agregadas, con su código interno y sus SCT.
 
 | Malla | Fuente |
 |---|---|

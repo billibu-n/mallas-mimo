@@ -20,6 +20,7 @@
     "semestres": 11,
     "jornada": "diurna",
     "sctTotal": 354,
+    "completa": true,
     "cursos": 65,
     "creditosOficiales": true
   },

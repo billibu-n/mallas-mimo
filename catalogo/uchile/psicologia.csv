@@ -4,11 +4,26 @@ PSI002;Psicología;1;5;;No publicado en la malla de origen;obligatorio;Psicolog�
 PSI003;Métodos de la Investigación Social;1;5;;No publicado en la malla de origen;obligatorio;Psicología
 PSI004;Historia Social de Chile;1;5;;No publicado en la malla de origen;obligatorio;Psicología
 PSI005;Psicobiología;1;5;;No publicado en la malla de origen;obligatorio;Psicología
+PSI-FP;Formación Profesional;2;24;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Formación profesional
 PSI006;Epistemología de las Ciencias Sociales;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 PSI007;Psicología de la Personalidad;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 PSI008;Procesos Psicológicos Básicos;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 PSI009;Estadística 1;2;5;;No publicado en la malla de origen;obligatorio;Psicología
 PSI010;Procesos Básicos de Aprendizaje;2;5;;No publicado en la malla de origen;obligatorio;Psicología
+PSI-AD;Artístico/Deportivo;3;2;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+PSI-AP;Actividades Prácticas;3;36;;"Grupo de requisitos de la malla; no es un curso individual";practica;Práctica
+PSI-DC;Desarrollo de Competencias de Diagnóstico y Evaluación;3;4;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Formación profesional
+PSI-FG;Formación General;3;2;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
+PSI-ING;Inglés;3;12;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Inglés
+PSI-LC;Línea Clínica y Salud Mental;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+PSI-LE;Línea Psicología Educacional;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+PSI-LJ;Línea Psicología Jurídica;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+PSI-LS;Línea Psicología Social Comunitaria;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+PSI-LT;Línea Psicología del Trabajo y las Organizaciones;3;4;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Línea
+PSI-PP;Práctica Profesional;3;28;;"Grupo de requisitos de la malla; no es un curso individual";practica;Práctica
+PSI-SG;Seminario de Grado;3;14;;"Grupo de requisitos de la malla; no es un curso individual";tesis;Titulación
+PSI-SP;Seminario de Práctica;3;8;;"Grupo de requisitos de la malla; no es un curso individual";practica;Práctica
+PSI-TR;Transversal FACSO;3;8;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
 PSI011;Teorías y Sistemas Psicológicos;3;4;;No publicado en la malla de origen;obligatorio;Psicología
 PSI012;Psicopatología;3;4;;No publicado en la malla de origen;obligatorio;Psicología
 PSI013;Psicología del Desarrollo 1;3;5;;No publicado en la malla de origen;obligatorio;Psicología
