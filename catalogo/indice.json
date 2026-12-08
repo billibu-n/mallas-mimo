@@ -1,7 +1,7 @@
 {
   "schema": "mallas-cl/indice",
   "version": 1,
-  "generado": "2026-11-30",
+  "generado": "2026-12-08",
   "licencia": "CC-BY-4.0",
   "total": 17,
   "universidades": [
@@ -181,7 +181,7 @@
       "sctTotalEstimado": null,
       "creditosOficiales": true,
       "completa": true,
-      "notaPlan": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados.",
+      "notaPlan": "Versión 5 del catálogo Ucampus. Los prerrequisitos se leen del grafo de la malla (atributos data-src de cada tarjeta) y se contrastaron con los programas de curso. Los electivos y la formación integral se representan como bloques agregados.",
       "archivo": "uchile/ingenieria-civil-electrica.json",
       "csv": "uchile/ingenieria-civil-electrica.csv",
       "xlsx": "uchile/ingenieria-civil-electrica.xlsx",

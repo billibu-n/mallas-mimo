@@ -31,17 +31,38 @@ Catálogo estático de mallas universitarias chilenas, en JSON, CSV y Excel, pub
 
 El catálogo cubre **17 mallas**: las **14 de Título Profesional de la FCFM** (incluidas Geofísica y Geología, que están en el mismo apartado), **Psicología** de la FACSO, y dos mallas de **referencia** de UdeC y USACH.
 
-Las 12 mallas nuevas de la FCFM se transcriben de la **versión 5** del catálogo Ucampus. Esa fuente no publica el año de cada plan ni los prerrequisitos por curso: el año queda en `null` y la versión se guarda en `plan.version`.
+Las 12 mallas nuevas de la FCFM se transcriben de la **versión 5** del catálogo Ucampus. Esa fuente no publica el año de cada plan: queda en `null` y la versión se guarda en `plan.version`. Los prerrequisitos de curso a curso **sí están publicados**: viven en los atributos `data-src`/`data-dst` de cada tarjeta de la malla y son los que dibujan sus líneas (ver [Prerrequisitos](#prerrequisitos)).
 
 ### Límites que conviene saber
 
 - **Ingeniería Civil Mecánica (UChile)** es la transcripción completa de la malla oficial (imagen de junio de 2026 aportada por el dueño del repositorio): 11 semestres en tres etapas —plan común I-IV, licenciatura V-VIII y especialidad IX-XI—, 65 entradas, 351 SCT, requisitos explícitos tarjeta por tarjeta y actividades de formación integral y electivos agrupados con códigos internos `FI-xx` y `ELE-xx`. Los requisitos con alternativas se guardan literales en `requisitos_texto` y, para que Mimo pueda evaluarlos, se reducen en `requisitos`/`requisitos_o` a los códigos que existen en la misma malla.
 - **Ingeniería Civil en Computación (UChile)** tiene 43 cursos con código y 7 entradas agregadas que representan los grupos de electivos, formación integral y núcleo de gestión de la malla de Título Profesional (50 entradas, 365 SCT). No son cursos individuales: agrupan los SCT que Ucampus no detalla.
 - **Psicología (UChile)** tiene 27 cursos con código y 15 bloques agregados (formación profesional, actividades prácticas, líneas, seminarios, práctica y transversal) que la malla lista sin individualizar (42 entradas, 288 SCT). Tampoco son cursos individuales.
-- **Los 12 planes nuevos de la FCFM** (Geofísica, Geología y las ingenierías civiles) tienen cursos, niveles y SCT oficiales, pero **no publican prerrequisitos**. Se dejan vacíos y `requisitos_texto` lo advierte.
+- **Los 12 planes nuevos de la FCFM** (Geofísica, Geología y las ingenierías civiles) tienen cursos, niveles y SCT oficiales. Sus prerrequisitos se leen del grafo de la malla y se van incorporando por carrera: hoy solo **Ingeniería Civil Eléctrica** los trae completos (36 cursos con requisitos y 60 aristas); el resto sigue con `requisitos` vacío hasta su tanda.
 - **Ucampus ubica algunos trabajos de título o memoria en niveles iniciales** (por ejemplo, Eléctrica). Se conserva la posición de la fuente para no inventar; si tienes la malla oficial en PDF, se puede corregir.
 - **UdeC y USACH** publican la malla como PDF con nombres y semestres, pero **sin códigos de curso ni créditos SCT**. Los códigos `UDEC-ICI-xx` y `USACH-ICI-xx` son internos de este catálogo y los 6 SCT por curso son una **estimación**. Se marcan como **referencia** (`"completa": false`) y el Excel lo advierte.
 - Las entradas agregadas usan códigos internos (`ELE-*`, `FI-*`, `PSI-*`) y un campo `requisitos_texto` que aclara que no son cursos individuales. Sirven para que el total de SCT del plan cuadre y para que Mimo dibuje el bloque; si la universidad publica el detalle, se reemplazan por los cursos reales.
+
+## Prerrequisitos
+
+La malla de Ucampus dibuja una línea por cada requisito, pero no las escribe: cada tarjeta
+lleva `data-codigo`, `data-src` (lo que necesita) y `data-dst` (lo que habilita), y su script
+incrustado convierte esos atributos en flechas con `LeaderLine`. Leerlos entrega el grafo
+exacto, sin interpretar la imagen.
+
+- **Lo que el grafo sí da**: qué cursos exigen cuáles, todos a la vez (varias entradas en
+  `data-src` = se exigen todas), y la referencia bidireccional ya resuelta.
+- **Lo que no da**: las alternativas («A o B»). Cuando la malla las colapsa en un solo
+  código, la forma oficial está en el PDF de cada programa, en la línea **Requisitos**, con
+  las opciones separadas por `/`.
+- **Tampoco da los umbrales por créditos** (por ejemplo, «270 créditos aprobados»): esos
+  solo aparecen en el PDF del programa.
+- **Los niveles de Ucampus no son de fiar para ubicar ramos** (pone memorias de título en
+  niveles iniciales). Sirven para los requisitos, no para el orden de la malla.
+
+Cada carrera se contrasta con los PDF de sus cursos: de 41 programas disponibles en
+Eléctrica, 37 coinciden literalmente con el grafo y el resto coincide al leer la línea
+(los códigos suelen venir antes de la palabra «Requisitos»); ninguno lo contradice.
 
 Ninguna malla reemplaza a la malla oficial de la universidad. Si hay diferencias, manda la fuente oficial.
 

@@ -170,59 +170,59 @@ uchile-geologia;Universidad de Chile;Geología;GL6301;Geología Económica;10;6;
 uchile-geologia;Universidad de Chile;Geología;GL6302;Geología Ambiental;10;3;;No publicado en la malla de origen;obligatorio;Geología
 uchile-geologia;Universidad de Chile;Geología;GL6919;Trabajo de Título;11;24;;No publicado en la malla de origen;tesis;Titulación
 uchile-geologia;Universidad de Chile;Geología;GL6930;Trabajo de Memoria de Título;11;24;;No publicado en la malla de origen;tesis;Titulación
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI1000;Introducción a la Física Clásica;1;6;;No publicado en la malla de origen;obligatorio;Física
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1001;Introducción al Cálculo;1;6;;No publicado en la malla de origen;obligatorio;Matemática
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1101;Introducción al Álgebra;1;6;;No publicado en la malla de origen;obligatorio;Matemática
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Computación
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CC1002;Introducción a la Programación;2;6;;No publicado en la malla de origen;obligatorio;Computación
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;No publicado en la malla de origen;obligatorio;Ingeniería
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EI2090;Examen de Suficiencia en Inglés II;2;0;;No publicado en la malla de origen;obligatorio;Ingeniería
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6930;Trabajo de Memoria de Título;2;27;;No publicado en la malla de origen;tesis;Titulación
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI1100;Introducción a la Física Moderna;2;6;;No publicado en la malla de origen;obligatorio;Física
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1002;Cálculo Diferencial e Integral;2;6;;No publicado en la malla de origen;obligatorio;Matemática
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1102;Álgebra Lineal;2;6;;No publicado en la malla de origen;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;Sin requisitos;obligatorio;Biotecnología
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;Sin requisitos;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EI1090;Examen de Suficiencia en Inglés I;1;0;;Sin requisitos;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI1000;Introducción a la Física Clásica;1;6;;Sin requisitos;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1001;Introducción al Cálculo;1;6;;Sin requisitos;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1101;Introducción al Álgebra;1;6;;Sin requisitos;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CC1000;Herramientas Computacionales para Ingeniería y Ciencias;2;3;;Sin requisitos;obligatorio;Computación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CC1002;Introducción a la Programación;2;6;;Sin requisitos;obligatorio;Computación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD1201;Proyecto de Innovación en Ingeniería y Ciencias;2;3;;CD1100;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EI2090;Examen de Suficiencia en Inglés II;2;0;;EI1090;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6930;Trabajo de Memoria de Título;2;27;;Sin requisitos;tesis;Titulación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI1100;Introducción a la Física Moderna;2;6;;FI1000, MA1001, MA1101;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1002;Cálculo Diferencial e Integral;2;6;;MA1001;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA1102;Álgebra Lineal;2;6;;MA1101;obligatorio;Matemática
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ELE-01;Ingeniería Electivos Eléctrica, V5;3;36;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ELE-LIC-01;Licenciatura Electivos Eléctrica V5;3;12;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2001;Mecánica;3;6;;No publicado en la malla de origen;obligatorio;Física
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2003;Métodos Experimentales;3;6;;No publicado en la malla de origen;obligatorio;Física
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;IQ2211;Química;3;6;;No publicado en la malla de origen;obligatorio;Química
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2001;Cálculo en Varias Variables;3;6;;No publicado en la malla de origen;obligatorio;Matemática
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;No publicado en la malla de origen;obligatorio;Matemática
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD2201;Módulo Interdisciplinario;4;3;;No publicado en la malla de origen;obligatorio;Ingeniería
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3104;Probabilidad y Procesos Estocásticos;4;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2001;Mecánica;3;6;;FI1100, MA1002, MA1102;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2003;Métodos Experimentales;3;6;;FI1100, MA1002;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;IQ2211;Química;3;6;;CC1002, FI1100;obligatorio;Química
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2001;Cálculo en Varias Variables;3;6;;MA1002, MA1102;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2601;Ecuaciones Diferenciales Ordinarias;3;6;;MA1002, MA1102;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;CD2201;Módulo Interdisciplinario;4;3;;CD1201, FI2003;obligatorio;Ingeniería
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3104;Probabilidad y Procesos Estocásticos;4;6;;MA2001;obligatorio;Eléctrica
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ELE-02;Electivos Otros Departamentos;4;18;;"Grupo de requisitos de la malla; no es un curso individual";electivo;Electivo
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ESP-01;Laboratorio de Línea de Especialización Eléctrica V5;4;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Especialidad
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;ESP-02;Núcleo Línea de Especialización Eléctrica V5;4;6;;"Grupo de requisitos de la malla; no es un curso individual";obligatorio;Especialidad
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI-01;Formación Integral Licenciatura (FG/EH);4;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2002;Electromagnetismo;4;6;;No publicado en la malla de origen;obligatorio;Física
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;IN2201;Economía;4;6;;No publicado en la malla de origen;obligatorio;Industrial
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;No publicado en la malla de origen;obligatorio;Matemática
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3101;Análisis y Diseño de Circuitos Eléctricos;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3102;Sistemas Digitales;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3103;Electromagnetismo Aplicado;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3105;Seminario de Ingeniería Eléctrica e innovación tecnológica;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3204;Análisis de Sistemas Dinámicos y Estimación;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4114;Optimización;5;6;;No publicado en la malla de origen;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2002;Electromagnetismo;4;6;;FI2001, MA2001, MA2601;obligatorio;Física
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;IN2201;Economía;4;6;;MA2001;obligatorio;Industrial
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;MA2002;Cálculo Avanzado y Aplicaciones;4;6;;MA2001, MA2601;obligatorio;Matemática
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3101;Análisis y Diseño de Circuitos Eléctricos;5;6;;FI2002, MA2002;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3102;Sistemas Digitales;5;6;;CD2201, FI2002;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3103;Electromagnetismo Aplicado;5;6;;FI2002;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3105;Seminario de Ingeniería Eléctrica e innovación tecnológica;5;6;;CD2201;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3204;Análisis de Sistemas Dinámicos y Estimación;5;6;;EL3104;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4114;Optimización;5;6;;EL3104;obligatorio;Eléctrica
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI-02;Formación Integral (FG/EH/EI/DR/FT);5;6;;"Grupo de requisitos de la malla; no es un curso individual";formacion-integral;Formación integral
 uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;FI2004;Termodinámica / Termodinámica Química;5;6;;No publicado en la malla de origen;obligatorio;Física
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3201;Laboratorio de Ingeniería Eléctrica;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3202;Circuitos Eléctricos Analógicos;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3203;Análisis de Señales;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4111;Conversión de la Energía y Sistemas Eléctricos;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4115;Práctica Profesional I;6;7;;No publicado en la malla de origen;practica;Práctica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4203;Programación Avanzada;6;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4112;Principios de Comunicaciones;7;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4113;Fundamentos de Control de Sistemas;7;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4204;Formulación y Evaluación de Proyectos;7;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL5115;Práctica Profesional II;8;14;;No publicado en la malla de origen;practica;Práctica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6101;Taller de Proyectos Tecnológicos;8;12;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6201;Taller de Emprendimiento e Innovación;9;6;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6301;Taller de Desempeño Profesional;9;3;;No publicado en la malla de origen;obligatorio;Eléctrica
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6908;Introducción al Trabajo de Título;9;6;;No publicado en la malla de origen;tesis;Titulación
-uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6919;Trabajo de Título;10;27;;No publicado en la malla de origen;tesis;Titulación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3201;Laboratorio de Ingeniería Eléctrica;6;6;;EL3101, EL3103;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3202;Circuitos Eléctricos Analógicos;6;6;;EL3101;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL3203;Análisis de Señales;6;6;;EL3101;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4111;Conversión de la Energía y Sistemas Eléctricos;6;6;;EL3101;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4115;Práctica Profesional I;6;7;;EL3101, EL3102, EL3105;practica;Práctica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4203;Programación Avanzada;6;6;;EL3102, EL4114;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4112;Principios de Comunicaciones;7;6;;EL3104, EL3203;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4113;Fundamentos de Control de Sistemas;7;6;;EL3203, EL3204;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL4204;Formulación y Evaluación de Proyectos;7;6;;EL4115;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL5115;Práctica Profesional II;8;14;;EL4111, EL4112, EL4113, EL4204;practica;Práctica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6101;Taller de Proyectos Tecnológicos;8;12;;EL4203, EL4204;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6201;Taller de Emprendimiento e Innovación;9;6;;EL6101;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6301;Taller de Desempeño Profesional;9;3;;EL6101;obligatorio;Eléctrica
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6908;Introducción al Trabajo de Título;9;6;;EL5115;tesis;Titulación
+uchile-ingenieria-civil-electrica;Universidad de Chile;Ingeniería Civil Eléctrica;EL6919;Trabajo de Título;10;27;;EL6908;tesis;Titulación
 uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;BT1211;Aplicaciones de la Biología a la Ingeniería y Ciencias;1;3;;No publicado en la malla de origen;obligatorio;Biotecnología
 uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;CD1100;Desafíos de Innovación en Ingeniería y Ciencias;1;6;;No publicado en la malla de origen;obligatorio;Ingeniería
 uchile-ingenieria-civil-industrial;Universidad de Chile;Ingeniería Civil Industrial;EI1090;Examen de Suficiencia en Inglés I;1;0;;No publicado en la malla de origen;obligatorio;Ingeniería

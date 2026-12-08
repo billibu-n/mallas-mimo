@@ -21,13 +21,13 @@
     "jornada": "diurna",
     "sctTotal": 396,
     "completa": true,
-    "nota": "Versión del catálogo Ucampus. No publica año ni prerrequisitos; los electivos y la formación integral se representan como bloques agregados."
+    "nota": "Versión 5 del catálogo Ucampus. Los prerrequisitos se leen del grafo de la malla (atributos data-src de cada tarjeta) y se contrastaron con los programas de curso. Los electivos y la formación integral se representan como bloques agregados."
   },
   "fuente": {
     "url": "https://ucampus.uchile.cl/m/fcfm_catalogo/mallas?carr_codigo=15",
-    "consultado": "2026-11-30",
+    "consultado": "2026-12-08",
     "tipo": "oficial",
-    "nota": "Malla oficial de Título Profesional. La fuente no publica el año ni los prerrequisitos por curso; se registra la versión."
+    "nota": "Malla oficial de Título Profesional, versión 5, con prerrequisitos tomados del grafo de la malla de Ucampus y verificados contra los programas de curso. La fuente no publica el año del plan."
   },
   "licencia": "CC-BY-4.0",
   "cursos": [
@@ -38,7 +38,7 @@
       "sct": 3,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Biotecnología"
     },
@@ -49,7 +49,7 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Ingeniería"
     },
@@ -60,7 +60,7 @@
       "sct": 0,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Ingeniería"
     },
@@ -71,7 +71,7 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Física"
     },
@@ -82,7 +82,7 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Matemática"
     },
@@ -93,7 +93,7 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Matemática"
     },
@@ -104,7 +104,7 @@
       "sct": 3,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Computación"
     },
@@ -115,7 +115,7 @@
       "sct": 6,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "obligatorio",
       "area": "Computación"
     },
@@ -124,9 +124,11 @@
       "nombre": "Proyecto de Innovación en Ingeniería y Ciencias",
       "semestre": 2,
       "sct": 3,
-      "requisitos": [],
+      "requisitos": [
+        "CD1100"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Ingeniería"
     },
@@ -135,9 +137,11 @@
       "nombre": "Examen de Suficiencia en Inglés II",
       "semestre": 2,
       "sct": 0,
-      "requisitos": [],
+      "requisitos": [
+        "EI1090"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Ingeniería"
     },
@@ -148,7 +152,7 @@
       "sct": 27,
       "requisitos": [],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "Sin requisitos",
       "tipo": "tesis",
       "area": "Titulación"
     },
@@ -157,9 +161,13 @@
       "nombre": "Introducción a la Física Moderna",
       "semestre": 2,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "FI1000",
+        "MA1001",
+        "MA1101"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Física"
     },
@@ -168,9 +176,11 @@
       "nombre": "Cálculo Diferencial e Integral",
       "semestre": 2,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "MA1001"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Matemática"
     },
@@ -179,9 +189,11 @@
       "nombre": "Álgebra Lineal",
       "semestre": 2,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "MA1101"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Matemática"
     },
@@ -212,9 +224,13 @@
       "nombre": "Mecánica",
       "semestre": 3,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "FI1100",
+        "MA1002",
+        "MA1102"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Física"
     },
@@ -223,9 +239,12 @@
       "nombre": "Métodos Experimentales",
       "semestre": 3,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "FI1100",
+        "MA1002"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Física"
     },
@@ -234,9 +253,12 @@
       "nombre": "Química",
       "semestre": 3,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "CC1002",
+        "FI1100"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Química"
     },
@@ -245,9 +267,12 @@
       "nombre": "Cálculo en Varias Variables",
       "semestre": 3,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "MA1002",
+        "MA1102"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Matemática"
     },
@@ -256,9 +281,12 @@
       "nombre": "Ecuaciones Diferenciales Ordinarias",
       "semestre": 3,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "MA1002",
+        "MA1102"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Matemática"
     },
@@ -267,9 +295,12 @@
       "nombre": "Módulo Interdisciplinario",
       "semestre": 4,
       "sct": 3,
-      "requisitos": [],
+      "requisitos": [
+        "CD1201",
+        "FI2003"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Ingeniería"
     },
@@ -278,9 +309,11 @@
       "nombre": "Probabilidad y Procesos Estocásticos",
       "semestre": 4,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "MA2001"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -333,9 +366,13 @@
       "nombre": "Electromagnetismo",
       "semestre": 4,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "FI2001",
+        "MA2001",
+        "MA2601"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Física"
     },
@@ -344,9 +381,11 @@
       "nombre": "Economía",
       "semestre": 4,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "MA2001"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Industrial"
     },
@@ -355,9 +394,12 @@
       "nombre": "Cálculo Avanzado y Aplicaciones",
       "semestre": 4,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "MA2001",
+        "MA2601"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Matemática"
     },
@@ -366,9 +408,12 @@
       "nombre": "Análisis y Diseño de Circuitos Eléctricos",
       "semestre": 5,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "FI2002",
+        "MA2002"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -377,9 +422,12 @@
       "nombre": "Sistemas Digitales",
       "semestre": 5,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "CD2201",
+        "FI2002"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -388,9 +436,11 @@
       "nombre": "Electromagnetismo Aplicado",
       "semestre": 5,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "FI2002"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -399,9 +449,11 @@
       "nombre": "Seminario de Ingeniería Eléctrica e innovación tecnológica",
       "semestre": 5,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "CD2201"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -410,9 +462,11 @@
       "nombre": "Análisis de Sistemas Dinámicos y Estimación",
       "semestre": 5,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3104"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -421,9 +475,11 @@
       "nombre": "Optimización",
       "semestre": 5,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3104"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -455,9 +511,12 @@
       "nombre": "Laboratorio de Ingeniería Eléctrica",
       "semestre": 6,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3101",
+        "EL3103"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -466,9 +525,11 @@
       "nombre": "Circuitos Eléctricos Analógicos",
       "semestre": 6,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3101"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -477,9 +538,11 @@
       "nombre": "Análisis de Señales",
       "semestre": 6,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3101"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -488,9 +551,11 @@
       "nombre": "Conversión de la Energía y Sistemas Eléctricos",
       "semestre": 6,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3101"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -499,9 +564,13 @@
       "nombre": "Práctica Profesional I",
       "semestre": 6,
       "sct": 7,
-      "requisitos": [],
+      "requisitos": [
+        "EL3101",
+        "EL3102",
+        "EL3105"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "practica",
       "area": "Práctica"
     },
@@ -510,9 +579,12 @@
       "nombre": "Programación Avanzada",
       "semestre": 6,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3102",
+        "EL4114"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -521,9 +593,12 @@
       "nombre": "Principios de Comunicaciones",
       "semestre": 7,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3104",
+        "EL3203"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -532,9 +607,12 @@
       "nombre": "Fundamentos de Control de Sistemas",
       "semestre": 7,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL3203",
+        "EL3204"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -543,9 +621,11 @@
       "nombre": "Formulación y Evaluación de Proyectos",
       "semestre": 7,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL4115"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -554,9 +634,14 @@
       "nombre": "Práctica Profesional II",
       "semestre": 8,
       "sct": 14,
-      "requisitos": [],
+      "requisitos": [
+        "EL4111",
+        "EL4112",
+        "EL4113",
+        "EL4204"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "practica",
       "area": "Práctica"
     },
@@ -565,9 +650,12 @@
       "nombre": "Taller de Proyectos Tecnológicos",
       "semestre": 8,
       "sct": 12,
-      "requisitos": [],
+      "requisitos": [
+        "EL4203",
+        "EL4204"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -576,9 +664,11 @@
       "nombre": "Taller de Emprendimiento e Innovación",
       "semestre": 9,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL6101"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -587,9 +677,11 @@
       "nombre": "Taller de Desempeño Profesional",
       "semestre": 9,
       "sct": 3,
-      "requisitos": [],
+      "requisitos": [
+        "EL6101"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "obligatorio",
       "area": "Eléctrica"
     },
@@ -598,9 +690,11 @@
       "nombre": "Introducción al Trabajo de Título",
       "semestre": 9,
       "sct": 6,
-      "requisitos": [],
+      "requisitos": [
+        "EL5115"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "tesis",
       "area": "Titulación"
     },
@@ -609,9 +703,11 @@
       "nombre": "Trabajo de Título",
       "semestre": 10,
       "sct": 27,
-      "requisitos": [],
+      "requisitos": [
+        "EL6908"
+      ],
       "requisitos_o": [],
-      "requisitos_texto": "No publicado en la malla de origen",
+      "requisitos_texto": "",
       "tipo": "tesis",
       "area": "Titulación"
     }
